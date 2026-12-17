@@ -1,0 +1,1467 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SENSE MODULAR | Bespoke Modular Kitchens · Sector 116, Noida</title>
+  <meta name="description" content="SENSE MODULAR is a bespoke modular kitchen and wardrobe studio located at BL-36, Second Floor, Sector 116, Noida. Open daily 10 AM – 7 PM. Trusted by 62+ Noida homeowners." />
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#F7F5F0',
+            surface: '#FFFFFF',
+            espresso: '#1E1C1A',
+            taupe: '#6B645C',
+            bronze: '#A68A64',
+            'bronze-dark': '#8C724F',
+            hairline: '#E4DFD6',
+            slatefooter: '#1A1816',
+            whatsapp: '#1F8E55',
+            'whatsapp-dark': '#187545',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Editorial Architectural Base Styles */
+    :root {
+      --bg: #F7F5F0;
+      --surface: #FFFFFF;
+      --ink: #1E1C1A;
+      --muted: #6B645C;
+      --accent: #A68A64;
+      --line: #E4DFD6;
+    }
+
+    html {
+      scroll-padding-top: 84px;
+      background-color: var(--bg);
+      color: var(--ink);
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Sticky Header Scroll Transition */
+    #site-header.scrolled {
+      background-color: rgba(247, 245, 240, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+      box-shadow: 0 4px 24px rgba(30, 28, 26, 0.04);
+    }
+
+    #site-header:not(.scrolled) {
+      background: linear-gradient(180deg, rgba(20, 18, 16, 0.55) 0%, rgba(20, 18, 16, 0) 100%);
+      color: #FFFFFF;
+    }
+
+    #site-header:not(.scrolled) .nav-link {
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    #site-header:not(.scrolled) .nav-link:hover {
+      color: #FFFFFF;
+    }
+
+    #site-header.scrolled .nav-link {
+      color: var(--muted);
+    }
+
+    #site-header.scrolled .nav-link:hover {
+      color: var(--ink);
+    }
+
+    #site-header.scrolled .brand-wordmark {
+      color: var(--ink);
+    }
+
+    #site-header.scrolled .brand-sub {
+      color: var(--accent);
+    }
+
+    #site-header.scrolled #mobile-menu-btn {
+      color: var(--ink);
+    }
+
+    /* Image Fallback Gradients */
+    .img-shell {
+      background: linear-gradient(135deg, #2D2925 0%, #4A433C 50%, #342F2A 100%);
+    }
+
+    /* Gentle Scroll Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom Range Slider Styling */
+    input[type="range"].editorial-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 2px;
+      background: #D8D1C6;
+      outline: none;
+      border-radius: 999px;
+    }
+
+    input[type="range"].editorial-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #1E1C1A;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 10px rgba(30, 28, 26, 0.25);
+      cursor: pointer;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    input[type="range"].editorial-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.12);
+      background: #A68A64;
+    }
+
+    input[type="range"].editorial-slider::-moz-range-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #1E1C1A;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 10px rgba(30, 28, 26, 0.25);
+      cursor: pointer;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    /* Realistic CSS Material Swatch Textures */
+    .swatch-charcoal {
+      background: radial-gradient(circle at 30% 30%, #3E3B38 0%, #262422 65%, #1D1B19 100%);
+    }
+    .swatch-champagne-oak {
+      background:
+        repeating-linear-gradient(92deg, rgba(255,255,255,0.06) 0px, rgba(255,255,255,0.06) 1px, transparent 1px, transparent 7px),
+        linear-gradient(135deg, #D9C6AA 0%, #C2A987 48%, #AE926F 100%);
+    }
+    .swatch-alabaster {
+      background: linear-gradient(145deg, #FAF8F4 0%, #EDE8DF 55%, #E0D9CD 100%);
+    }
+    .swatch-smoked-walnut {
+      background:
+        repeating-linear-gradient(88deg, rgba(0,0,0,0.14) 0px, rgba(0,0,0,0.14) 2px, transparent 2px, transparent 9px),
+        linear-gradient(135deg, #634D3C 0%, #463528 52%, #33251C 100%);
+    }
+    .swatch-muted-sage {
+      background: radial-gradient(circle at 25% 25%, #9CA694 0%, #7F8977 58%, #6B7564 100%);
+    }
+    .swatch-fluted-bronze {
+      background:
+        repeating-linear-gradient(90deg, #5C4936 0px, #5C4936 4px, #8E7457 5px, #B49A79 7px, #68533E 9px);
+    }
+
+    /* Project Card Image Zoom */
+    .project-card:hover .project-img {
+      transform: scale(1.05);
+    }
+
+    /* Lightbox Transition */
+    #lightbox-modal {
+      transition: opacity 0.3s ease;
+    }
+    #lightbox-modal.hidden {
+      display: none;
+      opacity: 0;
+    }
+    #lightbox-modal:not(.hidden) {
+      display: flex;
+      opacity: 1;
+    }
+
+    /* Subtle pulse on Floating WhatsApp */
+    @keyframes gentleRing {
+      0% { box-shadow: 0 8px 28px rgba(31, 142, 85, 0.30), 0 0 0 0 rgba(31, 142, 85, 0.35); }
+      70% { box-shadow: 0 8px 28px rgba(31, 142, 85, 0.30), 0 0 0 12px rgba(31, 142, 85, 0); }
+      100% { box-shadow: 0 8px 28px rgba(31, 142, 85, 0.30), 0 0 0 0 rgba(31, 142, 85, 0); }
+    }
+    .wa-float {
+      animation: gentleRing 3.6s infinite;
+    }
+  </style>
+</head>
+<body class="bg-alabaster text-espresso antialiased selection:bg-bronze/20 selection:text-espresso">
+
+  <!-- 1. STICKY MINIMAL HEADER -->
+  <header id="site-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 h-20 flex items-center justify-between">
+      <!-- Left: Wordmark -->
+      <a href="#top" class="flex flex-col leading-none group">
+        <span class="brand-wordmark font-serif text-xl sm:text-2xl tracking-[0.14em] font-semibold transition-colors">
+          SENSE MODULAR
+        </span>
+        <span class="brand-sub text-[10px] tracking-[0.26em] uppercase text-white/80 mt-1 transition-colors">
+          Sector 116 · Noida
+        </span>
+      </a>
+
+      <!-- Center: Desktop Nav -->
+      <nav class="hidden lg:flex items-center gap-8 text-[13px] tracking-[0.06em] uppercase font-medium" aria-label="Primary Navigation">
+        <a href="#collections" class="nav-link transition-colors">Collections</a>
+        <a href="#finishes" class="nav-link transition-colors">Finishes</a>
+        <a href="#process" class="nav-link transition-colors">Process</a>
+        <a href="#estimate" class="nav-link transition-colors">Estimate</a>
+        <a href="#showroom" class="nav-link transition-colors">Showroom</a>
+      </nav>
+
+      <!-- Right: WhatsApp Quote CTA + Mobile Hamburger -->
+      <div class="flex items-center gap-3">
+        <a
+          href="https://wa.me/919310617101?text=Hello%20SENSE%20MODULAR%2C%20I%20would%20like%20to%20request%20a%20modular%20kitchen%20quote."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hidden sm:inline-flex items-center gap-2 bg-whatsapp hover:bg-whatsapp-dark text-white text-xs tracking-[0.08em] uppercase font-semibold px-4 py-2.5 rounded-full transition-all shadow-sm"
+        >
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564c.173.087.289.129.332.202.043.073.043.423-.101.827z"/>
+            <path d="M12 2C6.486 2 2 6.486 2 12c0 1.841.503 3.635 1.454 5.207L2.126 22l4.943-1.296A9.936 9.936 0 0012 22c5.514 0 10-4.486 10-10S17.514 2 12 2zm0 18.181a8.15 8.15 0 01-4.16-1.137l-.298-.177-3.095.812.826-3.015-.194-.309A8.133 8.133 0 013.818 12c0-4.511 3.671-8.182 8.182-8.182S20.182 7.489 20.182 12 16.511 20.181 12 20.181z"/>
+          </svg>
+          WhatsApp Quote
+        </a>
+
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          class="lg:hidden p-2 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-bronze"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+        >
+          <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Slide-Down Drawer -->
+    <div id="mobile-drawer" class="hidden lg:hidden bg-alabaster/98 backdrop-blur-md border-b border-hairline shadow-xl">
+      <div class="px-6 py-6 flex flex-col gap-4 text-sm tracking-[0.06em] uppercase font-medium text-espresso">
+        <a href="#collections" class="mobile-nav-link py-2 border-b border-hairline/70">Collections</a>
+        <a href="#finishes" class="mobile-nav-link py-2 border-b border-hairline/70">Finishes</a>
+        <a href="#process" class="mobile-nav-link py-2 border-b border-hairline/70">Process</a>
+        <a href="#estimate" class="mobile-nav-link py-2 border-b border-hairline/70">Quick Estimate</a>
+        <a href="#showroom" class="mobile-nav-link py-2 border-b border-hairline/70">Visit Showroom</a>
+        <a
+          href="https://wa.me/919310617101?text=Hello%20SENSE%20MODULAR%2C%20I%20would%20like%20to%20request%20a%20modular%20kitchen%20quote."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mt-2 inline-flex items-center justify-center gap-2 bg-whatsapp text-white text-xs tracking-[0.08em] uppercase font-semibold px-5 py-3.5 rounded-full"
+        >
+          Get Free Quote on WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. EDITORIAL FULL-BLEED HERO -->
+  <section id="top" class="relative min-h-[92vh] sm:min-h-screen flex flex-col justify-between overflow-hidden img-shell">
+    <!-- Hero Background Photo -->
+    <!-- NOTE: Replace hero src with 'images/hero-kitchen.jpg' when adding local showroom photography -->
+    <img
+      src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=85"
+      alt="Architectural modular kitchen designed by SENSE MODULAR Sector 116 Noida"
+      class="absolute inset-0 w-full h-full object-cover object-center scale-[1.01]"
+      onerror="this.style.opacity='0'"
+    />
+    <!-- Tasteful Dark Architectural Gradient Scrim -->
+    <div class="absolute inset-0 bg-gradient-to-t from-[#161412]/90 via-[#161412]/45 to-[#161412]/50"></div>
+
+    <!-- Center Hero Content -->
+    <div class="relative z-10 max-w-7xl mx-auto w-full px-5 sm:px-8 lg:px-10 pt-36 sm:pt-44 pb-16 flex-1 flex flex-col justify-center">
+      <div class="max-w-3xl">
+        <p class="inline-flex items-center gap-3 text-[11px] sm:text-xs tracking-[0.26em] uppercase text-[#E7D8C2] font-medium mb-6">
+          <span class="w-8 h-px bg-bronze"></span>
+          Sector 116, Noida · Bespoke Kitchens
+        </p>
+
+        <h1 class="font-serif text-4xl sm:text-6xl lg:text-[72px] font-medium text-white leading-[1.06] tracking-[-0.01em] mb-6">
+          Crafted Spaces.<br class="hidden sm:block" />
+          <span class="italic font-normal text-[#F2E8D8]">Effortless Culinary Living.</span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-white/85 max-w-xl leading-relaxed font-light mb-9">
+          Gallery-worthy modular kitchens, precision cabinetry, and turnkey installations designed around your Noida home.
+        </p>
+
+        <!-- Dual CTAs -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+          <a
+            href="https://wa.me/919310617101?text=Hello%20SENSE%20MODULAR%2C%20I%20saw%20your%20website%20and%20would%20like%20a%20free%20quote%20for%20my%20kitchen."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2.5 bg-whatsapp hover:bg-whatsapp-dark text-white text-xs sm:text-[13px] tracking-[0.08em] uppercase font-semibold px-7 py-4 rounded-full transition-all shadow-lg"
+          >
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564c.173.087.289.129.332.202.043.073.043.423-.101.827z"/>
+              <path d="M12 2C6.486 2 2 6.486 2 12c0 1.841.503 3.635 1.454 5.207L2.126 22l4.943-1.296A9.936 9.936 0 0012 22c5.514 0 10-4.486 10-10S17.514 2 12 2zm0 18.181a8.15 8.15 0 01-4.16-1.137l-.298-.177-3.095.812.826-3.015-.194-.309A8.133 8.133 0 013.818 12c0-4.511 3.671-8.182 8.182-8.182S20.182 7.489 20.182 12 16.511 20.181 12 20.181z"/>
+            </svg>
+            Get Free Quote on WhatsApp
+          </a>
+          <a
+            href="#collections"
+            class="inline-flex items-center justify-center gap-2 border border-white/45 hover:border-white hover:bg-white/10 text-white text-xs sm:text-[13px] tracking-[0.08em] uppercase font-medium px-7 py-4 rounded-full transition-all backdrop-blur-sm"
+          >
+            Explore Collections
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Architectural Trust Bar -->
+    <div class="relative z-10 border-t border-white/15 bg-[#161412]/60 backdrop-blur-md">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 py-4 grid grid-cols-2 lg:grid-cols-4 gap-4 text-[12px] sm:text-[13px] text-white/90">
+        <div class="flex items-center gap-2.5">
+          <span class="w-1.5 h-1.5 rounded-full bg-bronze"></span>
+          <span class="font-medium">62 Google Reviews</span>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <span class="w-1.5 h-1.5 rounded-full bg-bronze"></span>
+          <span>BL-36, Sector 116, Noida</span>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <span class="w-1.5 h-1.5 rounded-full bg-bronze"></span>
+          <span>Open Daily: 10 AM – 7 PM</span>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <span class="w-1.5 h-1.5 rounded-full bg-bronze"></span>
+          <a href="tel:+919310617101" class="hover:text-[#E7D8C2] transition-colors font-medium">Call 093106 17101</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. GALLERY-FIRST COLLECTIONS / PORTFOLIO -->
+  <section id="collections" class="py-20 sm:py-28 px-5 sm:px-8 lg:px-10 max-w-7xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+      <div class="max-w-xl">
+        <p class="text-[11px] tracking-[0.24em] uppercase text-bronze font-semibold mb-3">Curated Portfolio</p>
+        <h2 class="font-serif text-3xl sm:text-5xl font-medium text-espresso leading-tight">
+          Signature Kitchen &amp; Wardrobe Collections
+        </h2>
+      </div>
+      <p class="text-sm text-taupe max-w-sm leading-relaxed">
+        Trusted by 62+ Noida homeowners. Click any installation to inspect layout specifications, finish pairings, and turnaround timelines.
+      </p>
+    </div>
+
+    <!-- Category Filter Pills -->
+    <div id="filter-bar" class="flex flex-wrap items-center gap-2.5 mb-12 reveal" role="tablist" aria-label="Filter kitchen collections">
+      <button type="button" data-filter="All" class="filter-pill px-5 py-2 rounded-full text-xs tracking-[0.08em] uppercase font-medium transition-all border border-espresso bg-espresso text-white">All</button>
+      <button type="button" data-filter="L-Shaped" class="filter-pill px-5 py-2 rounded-full text-xs tracking-[0.08em] uppercase font-medium transition-all border border-hairline bg-surface text-taupe hover:border-bronze hover:text-espresso">L-Shaped</button>
+      <button type="button" data-filter="Island" class="filter-pill px-5 py-2 rounded-full text-xs tracking-[0.08em] uppercase font-medium transition-all border border-hairline bg-surface text-taupe hover:border-bronze hover:text-espresso">Island</button>
+      <button type="button" data-filter="Parallel" class="filter-pill px-5 py-2 rounded-full text-xs tracking-[0.08em] uppercase font-medium transition-all border border-hairline bg-surface text-taupe hover:border-bronze hover:text-espresso">Parallel</button>
+      <button type="button" data-filter="Acrylic & PU" class="filter-pill px-5 py-2 rounded-full text-xs tracking-[0.08em] uppercase font-medium transition-all border border-hairline bg-surface text-taupe hover:border-bronze hover:text-espresso">Acrylic &amp; PU</button>
+      <button type="button" data-filter="Wardrobes" class="filter-pill px-5 py-2 rounded-full text-xs tracking-[0.08em] uppercase font-medium transition-all border border-hairline bg-surface text-taupe hover:border-bronze hover:text-espresso">Wardrobes</button>
+    </div>
+
+    <!-- Gallery Grid (Rendered dynamically via JS from PROJECTS array) -->
+    <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 lg:gap-8"></div>
+  </section>
+
+  <!-- 4. INTERACTIVE MATERIAL & FINISH SWATCHES -->
+  <section id="finishes" class="py-20 sm:py-28 bg-surface border-y border-hairline">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+      <div class="max-w-xl mb-14 reveal">
+        <p class="text-[11px] tracking-[0.24em] uppercase text-bronze font-semibold mb-3">Material Library</p>
+        <h2 class="font-serif text-3xl sm:text-5xl font-medium text-espresso leading-tight">
+          Tactile Surfaces &amp; Curated Finishes
+        </h2>
+        <p class="text-sm text-taupe mt-4 leading-relaxed">
+          Select a surface sample below to preview its texture profile, maintenance guidance, and ideal architectural pairing inside our Sector 116 studio.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start reveal">
+        <!-- Swatch Selector Grid -->
+        <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-5" id="swatches-grid"></div>
+
+        <!-- Editorial Spec Panel -->
+        <div class="lg:col-span-5 bg-alabaster border border-hairline rounded-2xl p-7 sm:p-9 shadow-sm">
+          <div class="flex items-center gap-4 pb-6 border-b border-hairline">
+            <div id="spec-swatch-preview" class="w-16 h-16 rounded-xl shadow-inner border border-black/10 shrink-0 swatch-charcoal"></div>
+            <div>
+              <p class="text-[10px] tracking-[0.22em] uppercase text-bronze font-semibold mb-1">Selected Finish</p>
+              <h3 id="spec-name" class="font-serif text-2xl sm:text-3xl font-medium text-espresso">Matte Charcoal</h3>
+            </div>
+          </div>
+
+          <div class="space-y-5 pt-6">
+            <div>
+              <p class="text-[11px] tracking-[0.16em] uppercase text-taupe font-semibold mb-1">Texture Profile</p>
+              <p id="spec-texture" class="text-sm text-espresso leading-relaxed">Ultra-matte velvet lacquer with subtle light absorption and anti-fingerprint nano-coating.</p>
+            </div>
+            <div>
+              <p class="text-[11px] tracking-[0.16em] uppercase text-taupe font-semibold mb-1">Care &amp; Durability</p>
+              <p id="spec-care" class="text-sm text-espresso leading-relaxed">Wipe effortlessly with a damp microfiber cloth. Resists daily cooking oils and micro-scratches.</p>
+            </div>
+            <div>
+              <p class="text-[11px] tracking-[0.16em] uppercase text-taupe font-semibold mb-1">Best Kitchen Pairing</p>
+              <p id="spec-pairing" class="text-sm text-espresso leading-relaxed">Warm Champagne Oak tall units, brushed bronze Gola profiles, and veined ivory quartz.</p>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-hairline">
+            <a
+              id="spec-wa-btn"
+              href="https://wa.me/919310617101?text=Hello%20SENSE%20MODULAR%2C%20I%20would%20like%20to%20see%20the%20Matte%20Charcoal%20finish%20sample%20at%20your%20Sector%20116%20showroom."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center w-full gap-2 border border-espresso text-espresso hover:bg-espresso hover:text-white text-xs tracking-[0.08em] uppercase font-semibold px-5 py-3.5 rounded-full transition-all"
+            >
+              Inspect This Finish at Showroom
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. STUDIO PROMISE (WHY SENSE MODULAR) -->
+  <section class="py-20 sm:py-28 px-5 sm:px-8 lg:px-10 max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+      <p class="text-[11px] tracking-[0.24em] uppercase text-bronze font-semibold mb-3">The Studio Promise</p>
+      <h2 class="font-serif text-3xl sm:text-5xl font-medium text-espresso leading-tight">
+        Architectural Rigor Behind Every Drawer
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-hairline reveal">
+      <!-- Promise 1 -->
+      <div class="p-8 sm:p-9 border-r border-b border-hairline bg-alabaster hover:bg-surface transition-colors">
+        <svg class="w-8 h-8 text-bronze mb-6" fill="none" stroke="currentColor" stroke-width="1.35" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3.75h16.5v16.5H3.75zM3.75 10.5h16.5M10.5 10.5v9.75"/>
+        </svg>
+        <h3 class="font-serif text-2xl font-medium text-espresso mb-3">Ergonomic Layout Planning</h3>
+        <p class="text-sm text-taupe leading-relaxed">
+          Precision work-triangle zoning for effortless movement between prep, cooking, washing, and tall pantry storage.
+        </p>
+      </div>
+
+      <!-- Promise 2 -->
+      <div class="p-8 sm:p-9 border-r border-b border-hairline bg-alabaster hover:bg-surface transition-colors">
+        <svg class="w-8 h-8 text-bronze mb-6" fill="none" stroke="currentColor" stroke-width="1.35" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7.5 3v6c0 4.97-3.21 9.04-7.5 10.5C7.71 21.04 4.5 16.97 4.5 12V6L12 3z"/>
+        </svg>
+        <h3 class="font-serif text-2xl font-medium text-espresso mb-3">Moisture &amp; Heat-Resistant Carcasses</h3>
+        <p class="text-sm text-taupe leading-relaxed">
+          Built with boiling-water-resistant (BWR/BWP) ply and factory edge-banding engineered for Indian culinary environments.
+        </p>
+      </div>
+
+      <!-- Promise 3 -->
+      <div class="p-8 sm:p-9 border-r border-b border-hairline bg-alabaster hover:bg-surface transition-colors">
+        <svg class="w-8 h-8 text-bronze mb-6" fill="none" stroke="currentColor" stroke-width="1.35" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 7.5h15m-15 9h15M7.5 4.5v15m9-15v15"/>
+        </svg>
+        <h3 class="font-serif text-2xl font-medium text-espresso mb-3">Soft-Close Precision Hardware</h3>
+        <p class="text-sm text-taupe leading-relaxed">
+          Smooth, quiet motion systems, tandem drawers, and corner pull-outs calibrated for decades of daily opening.
+        </p>
+      </div>
+
+      <!-- Promise 4 -->
+      <div class="p-8 sm:p-9 border-r border-b border-hairline bg-alabaster hover:bg-surface transition-colors">
+        <svg class="w-8 h-8 text-bronze mb-6" fill="none" stroke="currentColor" stroke-width="1.35" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+        </svg>
+        <h3 class="font-serif text-2xl font-medium text-espresso mb-3">Turnkey Sector 116 Execution</h3>
+        <p class="text-sm text-taupe leading-relaxed">
+          Direct studio supervision from initial measurement and factory fabrication to final clean handover in Noida.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. 4-STEP STUDIO PROCESS -->
+  <section id="process" class="py-20 sm:py-24 bg-[#1E1C1A] text-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal">
+        <div>
+          <p class="text-[11px] tracking-[0.24em] uppercase text-[#D2B996] font-semibold mb-3">How We Work</p>
+          <h2 class="font-serif text-3xl sm:text-5xl font-medium text-white leading-tight">
+            From Studio Concept to Final Handover
+          </h2>
+        </div>
+        <p class="text-sm text-white/65 max-w-sm leading-relaxed">
+          A transparent, milestone-driven journey managed directly by our Sector 116 showroom team.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 relative reveal">
+        <div class="border-t border-white/20 pt-6">
+          <span class="font-serif text-4xl text-bronze italic block mb-4">01</span>
+          <h3 class="font-serif text-2xl font-medium text-white mb-2">Showroom Visit</h3>
+          <p class="text-sm text-white/70 leading-relaxed">
+            Drop by BL-36, Sector 116 to share your floor plan, explore physical finishes, and discuss appliances &amp; workflow.
+          </p>
+        </div>
+
+        <div class="border-t border-white/20 pt-6">
+          <span class="font-serif text-4xl text-bronze italic block mb-4">02</span>
+          <h3 class="font-serif text-2xl font-medium text-white mb-2">3D Design &amp; Material Lock</h3>
+          <p class="text-sm text-white/70 leading-relaxed">
+            Receive detailed 3D renders, internal module allocations, hardware specifications, and a transparent quotation.
+          </p>
+        </div>
+
+        <div class="border-t border-white/20 pt-6">
+          <span class="font-serif text-4xl text-bronze italic block mb-4">03</span>
+          <h3 class="font-serif text-2xl font-medium text-white mb-2">Factory Fabrication</h3>
+          <p class="text-sm text-white/70 leading-relaxed">
+            Machine-pressed shutters, seamless edge-banding, and quality-checked modular units built to exact site dimensions.
+          </p>
+        </div>
+
+        <div class="border-t border-white/20 pt-6">
+          <span class="font-serif text-4xl text-bronze italic block mb-4">04</span>
+          <h3 class="font-serif text-2xl font-medium text-white mb-2">Precision Installation</h3>
+          <p class="text-sm text-white/70 leading-relaxed">
+            Trained technicians assemble, align shutters, integrate lighting, and complete a thorough walk-through before handover.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. INTERACTIVE QUICK KITCHEN QUOTE ESTIMATOR -->
+  <section id="estimate" class="py-20 sm:py-28 px-5 sm:px-8 lg:px-10 max-w-7xl mx-auto">
+    <div class="max-w-2xl mb-12 reveal">
+      <p class="text-[11px] tracking-[0.24em] uppercase text-bronze font-semibold mb-3">Quick Estimator</p>
+      <h2 class="font-serif text-3xl sm:text-5xl font-medium text-espresso leading-tight">
+        Indicative Kitchen Budget Calculator
+      </h2>
+      <p class="text-sm text-taupe mt-3 leading-relaxed">
+        Configure your preferred layout, running length, and finish tier for an instant ballpark range—then send it straight to our WhatsApp desk.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start reveal">
+      <!-- Left: Controls -->
+      <div class="lg:col-span-7 bg-surface border border-hairline rounded-2xl p-6 sm:p-9 space-y-8 shadow-sm">
+        <!-- Layout Selector -->
+        <div>
+          <label class="block text-[11px] tracking-[0.18em] uppercase text-taupe font-semibold mb-3">1. Select Kitchen Layout</label>
+          <div id="layout-selector" class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+            <button type="button" data-layout="Straight" class="layout-btn px-3 py-3 rounded-xl border border-hairline bg-alabaster text-xs font-medium text-espresso hover:border-bronze transition-all">Straight</button>
+            <button type="button" data-layout="L-Shaped" class="layout-btn px-3 py-3 rounded-xl border border-espresso bg-espresso text-xs font-medium text-white transition-all">L-Shaped</button>
+            <button type="button" data-layout="Parallel" class="layout-btn px-3 py-3 rounded-xl border border-hairline bg-alabaster text-xs font-medium text-espresso hover:border-bronze transition-all">Parallel</button>
+            <button type="button" data-layout="U-Shaped" class="layout-btn px-3 py-3 rounded-xl border border-hairline bg-alabaster text-xs font-medium text-espresso hover:border-bronze transition-all">U-Shaped</button>
+            <button type="button" data-layout="Island" class="layout-btn col-span-2 sm:col-span-1 px-3 py-3 rounded-xl border border-hairline bg-alabaster text-xs font-medium text-espresso hover:border-bronze transition-all">Island</button>
+          </div>
+        </div>
+
+        <!-- Running Length Slider -->
+        <div>
+          <div class="flex items-center justify-between mb-3">
+            <label for="length-slider" class="text-[11px] tracking-[0.18em] uppercase text-taupe font-semibold">2. Approximate Kitchen Length</label>
+            <span class="font-serif text-2xl font-semibold text-espresso"><span id="length-value">14</span> <span class="text-base font-sans font-normal text-taupe">running ft</span></span>
+          </div>
+          <input id="length-slider" type="range" min="8" max="26" value="14" step="1" class="editorial-slider" />
+          <div class="flex justify-between text-[11px] text-taupe mt-2">
+            <span>8 ft (Compact)</span>
+            <span>16 ft (Standard)</span>
+            <span>26 ft (Spacious)</span>
+          </div>
+        </div>
+
+        <!-- Finish Tier Selector -->
+        <div>
+          <label class="block text-[11px] tracking-[0.18em] uppercase text-taupe font-semibold mb-3">3. Finish Tier</label>
+          <div id="tier-selector" class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <button type="button" data-tier="Essential Laminate" class="tier-btn p-4 rounded-xl border border-hairline bg-alabaster text-left hover:border-bronze transition-all">
+              <span class="block text-sm font-semibold text-espresso">Essential Laminate</span>
+              <span class="block text-[11px] text-taupe mt-1">Durable everyday matte/suede</span>
+            </button>
+            <button type="button" data-tier="High-Gloss Acrylic" class="tier-btn p-4 rounded-xl border border-espresso bg-espresso text-left transition-all">
+              <span class="block text-sm font-semibold text-white">High-Gloss Acrylic</span>
+              <span class="block text-[11px] text-white/75 mt-1">Mirror-sheen contemporary</span>
+            </button>
+            <button type="button" data-tier="Matte PU / Veneer" class="tier-btn p-4 rounded-xl border border-hairline bg-alabaster text-left hover:border-bronze transition-all">
+              <span class="block text-sm font-semibold text-espresso">Matte PU / Veneer</span>
+              <span class="block text-[11px] text-taupe mt-1">Bespoke architectural finish</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Optional Add-ons -->
+        <div>
+          <label class="block text-[11px] tracking-[0.18em] uppercase text-taupe font-semibold mb-3">4. Optional Studio Add-Ons</label>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <label class="flex items-start gap-2.5 p-3.5 rounded-xl border border-hairline bg-alabaster/70 cursor-pointer hover:border-bronze transition-colors">
+              <input type="checkbox" class="addon-cb mt-0.5 accent-espresso w-4 h-4 rounded" value="Tall Pantry Unit" data-cost="32000" />
+              <span class="text-xs font-medium text-espresso leading-snug">Tall Pantry Unit<br/><span class="text-taupe font-normal">+₹32,000 approx.</span></span>
+            </label>
+            <label class="flex items-start gap-2.5 p-3.5 rounded-xl border border-hairline bg-alabaster/70 cursor-pointer hover:border-bronze transition-colors">
+              <input type="checkbox" class="addon-cb mt-0.5 accent-espresso w-4 h-4 rounded" value="Chimney & Hob Provision" data-cost="18000" />
+              <span class="text-xs font-medium text-espresso leading-snug">Chimney &amp; Hob<br/><span class="text-taupe font-normal">+₹18,000 approx.</span></span>
+            </label>
+            <label class="flex items-start gap-2.5 p-3.5 rounded-xl border border-hairline bg-alabaster/70 cursor-pointer hover:border-bronze transition-colors">
+              <input type="checkbox" class="addon-cb mt-0.5 accent-espresso w-4 h-4 rounded" value="Corner Magic Pull-out" data-cost="22000" />
+              <span class="text-xs font-medium text-espresso leading-snug">Corner Magic<br/><span class="text-taupe font-normal">+₹22,000 approx.</span></span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Live Summary Card -->
+      <div class="lg:col-span-5 bg-[#1E1C1A] text-white rounded-2xl p-7 sm:p-9 shadow-xl sticky top-28">
+        <p class="text-[10px] tracking-[0.24em] uppercase text-[#D2B996] font-semibold mb-2">Indicative Ballpark Range</p>
+        <div id="estimate-display" class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-medium text-white tracking-tight mb-2 transition-all">
+          ₹2,10,000 – ₹2,65,000
+        </div>
+        <p class="text-xs text-white/60 leading-relaxed mb-7">
+          Indicative estimate pending exact site measurement and hardware selection at our Sector 116 studio.
+        </p>
+
+        <div class="space-y-3 text-sm border-y border-white/15 py-5 mb-7">
+          <div class="flex justify-between">
+            <span class="text-white/65">Layout</span>
+            <span id="summary-layout" class="font-medium">L-Shaped</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-white/65">Length</span>
+            <span id="summary-length" class="font-medium">14 running ft</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-white/65">Finish Tier</span>
+            <span id="summary-tier" class="font-medium">High-Gloss Acrylic</span>
+          </div>
+          <div class="flex justify-between gap-4">
+            <span class="text-white/65 shrink-0">Add-ons</span>
+            <span id="summary-addons" class="font-medium text-right text-white/90">None selected</span>
+          </div>
+        </div>
+
+        <a
+          id="estimate-wa-btn"
+          href="https://wa.me/919310617101"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full inline-flex items-center justify-center gap-2.5 bg-whatsapp hover:bg-whatsapp-dark text-white text-xs sm:text-[13px] tracking-[0.08em] uppercase font-semibold px-6 py-4 rounded-full transition-all shadow-lg"
+        >
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564c.173.087.289.129.332.202.043.073.043.423-.101.827z"/>
+            <path d="M12 2C6.486 2 2 6.486 2 12c0 1.841.503 3.635 1.454 5.207L2.126 22l4.943-1.296A9.936 9.936 0 0012 22c5.514 0 10-4.486 10-10S17.514 2 12 2zm0 18.181a8.15 8.15 0 01-4.16-1.137l-.298-.177-3.095.812.826-3.015-.194-.309A8.133 8.133 0 013.818 12c0-4.511 3.671-8.182 8.182-8.182S20.182 7.489 20.182 12 16.511 20.181 12 20.181z"/>
+          </svg>
+          Send This Estimate on WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. VISIT OUR NOIDA SHOWROOM & DIRECT INQUIRY -->
+  <section id="showroom" class="py-20 sm:py-28 bg-surface border-t border-hairline">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+      <div class="max-w-2xl mb-14 reveal">
+        <p class="text-[11px] tracking-[0.24em] uppercase text-bronze font-semibold mb-3">Visit Our Studio</p>
+        <h2 class="font-serif text-3xl sm:text-5xl font-medium text-espresso leading-tight">
+          Experience SENSE MODULAR in Sector 116, Noida
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start reveal">
+        <!-- Left: Details + Visit Form -->
+        <div class="lg:col-span-6 space-y-8">
+          <!-- Studio Info Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pb-8 border-b border-hairline">
+            <div>
+              <p class="text-[10px] tracking-[0.22em] uppercase text-bronze font-semibold mb-1.5">Address</p>
+              <p class="text-sm text-espresso leading-relaxed">
+                BL-36, Second Floor,<br />
+                Sector 116, Noida,<br />
+                Uttar Pradesh
+              </p>
+            </div>
+            <div>
+              <p class="text-[10px] tracking-[0.22em] uppercase text-bronze font-semibold mb-1.5">Hours &amp; Contact</p>
+              <p class="text-sm text-espresso mb-1">Open Daily, 10:00 AM – 7:00 PM</p>
+              <a href="tel:+919310617101" class="text-sm font-semibold text-espresso hover:text-bronze transition-colors block">093106 17101</a>
+              <span class="inline-flex items-center gap-1.5 mt-2 px-3 py-1 rounded-full bg-alabaster border border-hairline text-[11px] font-medium text-espresso">
+                <span class="w-1.5 h-1.5 rounded-full bg-bronze"></span>
+                62 Google Reviews
+              </span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-3">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=SENSE+MODULAR+BL-36+Second+Floor+Sector+116+Noida"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 border border-espresso text-espresso hover:bg-espresso hover:text-white text-xs tracking-[0.08em] uppercase font-semibold px-5 py-3 rounded-full transition-all"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+              </svg>
+              Get Directions
+            </a>
+            <a
+              href="tel:+919310617101"
+              class="inline-flex items-center gap-2 border border-hairline bg-alabaster text-espresso hover:border-bronze text-xs tracking-[0.08em] uppercase font-semibold px-5 py-3 rounded-full transition-all"
+            >
+              Call 093106 17101
+            </a>
+          </div>
+
+          <!-- Interactive Showroom Visit / Callback Form -->
+          <form id="visit-form" class="bg-alabaster border border-hairline rounded-2xl p-6 sm:p-8 space-y-4" novalidate>
+            <h3 class="font-serif text-2xl font-medium text-espresso mb-1">Book a Studio Visit or Callback</h3>
+            <p class="text-xs text-taupe mb-4">We respond promptly during showroom hours (10 AM – 7 PM).</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="f-name" class="block text-[11px] uppercase tracking-[0.14em] text-taupe font-semibold mb-1.5">Full Name *</label>
+                <input id="f-name" name="name" type="text" required placeholder="Your name" class="w-full px-4 py-3 rounded-xl border border-hairline bg-surface text-sm text-espresso focus:outline-none focus:border-bronze" />
+              </div>
+              <div>
+                <label for="f-phone" class="block text-[11px] uppercase tracking-[0.14em] text-taupe font-semibold mb-1.5">Phone Number *</label>
+                <input id="f-phone" name="phone" type="tel" required placeholder="10-digit mobile" class="w-full px-4 py-3 rounded-xl border border-hairline bg-surface text-sm text-espresso focus:outline-none focus:border-bronze" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="f-sector" class="block text-[11px] uppercase tracking-[0.14em] text-taupe font-semibold mb-1.5">Noida Sector / Locality</label>
+                <input id="f-sector" name="sector" type="text" placeholder="e.g. Sector 116, 75, 77" class="w-full px-4 py-3 rounded-xl border border-hairline bg-surface text-sm text-espresso focus:outline-none focus:border-bronze" />
+              </div>
+              <div>
+                <label for="f-layout" class="block text-[11px] uppercase tracking-[0.14em] text-taupe font-semibold mb-1.5">Preferred Layout</label>
+                <select id="f-layout" name="layout" class="w-full px-4 py-3 rounded-xl border border-hairline bg-surface text-sm text-espresso focus:outline-none focus:border-bronze">
+                  <option value="L-Shaped">L-Shaped</option>
+                  <option value="Island">Island</option>
+                  <option value="Parallel">Parallel</option>
+                  <option value="U-Shaped">U-Shaped</option>
+                  <option value="Straight">Straight</option>
+                  <option value="Wardrobes">Wardrobes</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="f-time" class="block text-[11px] uppercase tracking-[0.14em] text-taupe font-semibold mb-1.5">Preferred Visit Time</label>
+              <select id="f-time" name="time" class="w-full px-4 py-3 rounded-xl border border-hairline bg-surface text-sm text-espresso focus:outline-none focus:border-bronze">
+                <option value="Morning (10 AM – 1 PM)">Morning (10 AM – 1 PM)</option>
+                <option value="Afternoon (1 PM – 4 PM)">Afternoon (1 PM – 4 PM)</option>
+                <option value="Evening (4 PM – 7 PM)">Evening (4 PM – 7 PM)</option>
+                <option value="Request Phone Callback">Request Phone Callback</option>
+              </select>
+            </div>
+
+            <div id="form-error" class="hidden text-xs text-red-700 bg-red-50 border border-red-200 rounded-xl px-4 py-3"></div>
+            <div id="form-success" class="hidden text-xs text-emerald-900 bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-3.5 leading-relaxed"></div>
+
+            <button
+              type="submit"
+              class="w-full bg-espresso hover:bg-bronze-dark text-white text-xs tracking-[0.1em] uppercase font-semibold px-6 py-4 rounded-full transition-all shadow-sm"
+            >
+              Confirm Visit Request
+            </button>
+          </form>
+        </div>
+
+        <!-- Right: Embedded Visual Map Frame -->
+        <div class="lg:col-span-6">
+          <div class="relative rounded-2xl overflow-hidden border border-hairline shadow-sm bg-alabaster h-[420px] sm:h-[520px] lg:h-[620px]">
+            <iframe
+              title="SENSE MODULAR Sector 116 Noida Location Map"
+              src="https://maps.google.com/maps?q=BL-36+Sector+116+Noida+Uttar+Pradesh&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              class="w-full h-full border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+            <div class="absolute bottom-5 left-5 right-5 sm:right-auto bg-surface/95 backdrop-blur-md border border-hairline rounded-xl p-4 shadow-lg flex items-center justify-between gap-4">
+              <div>
+                <p class="font-serif text-lg font-semibold text-espresso leading-tight">SENSE MODULAR</p>
+                <p class="text-[11px] text-taupe">BL-36, Second Floor, Sector 116</p>
+              </div>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=SENSE+MODULAR+BL-36+Second+Floor+Sector+116+Noida"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="shrink-0 text-[11px] tracking-[0.08em] uppercase font-semibold text-bronze hover:text-espresso underline underline-offset-4"
+              >
+                Open Maps
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. MINIMAL DARK ARCHITECTURAL FOOTER -->
+  <footer class="bg-slatefooter text-white/80 pt-16 pb-10 px-5 sm:px-8 lg:px-10">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+        <div class="md:col-span-5">
+          <p class="font-serif text-2xl sm:text-3xl tracking-[0.14em] text-white font-semibold">SENSE MODULAR</p>
+          <p class="text-[10px] tracking-[0.26em] uppercase text-bronze mt-1 mb-5">Sector 116 · Noida</p>
+          <p class="text-sm text-white/60 max-w-sm leading-relaxed">
+            Bespoke modular kitchens, precision cabinetry, and turnkey wardrobe installations crafted for Noida homes. Trusted by 62+ local homeowners.
+          </p>
+        </div>
+
+        <div class="md:col-span-4 space-y-2 text-sm">
+          <p class="text-[10px] tracking-[0.22em] uppercase text-white/45 font-semibold mb-3">Showroom</p>
+          <p>BL-36, Second Floor, Sector 116, Noida, Uttar Pradesh</p>
+          <p class="text-white/65">Open Daily, 10:00 AM – 7:00 PM</p>
+          <p><a href="tel:+919310617101" class="text-white hover:text-[#E7D8C2] transition-colors font-medium">093106 17101</a></p>
+        </div>
+
+        <div class="md:col-span-3 space-y-2 text-sm">
+          <p class="text-[10px] tracking-[0.22em] uppercase text-white/45 font-semibold mb-3">Explore</p>
+          <ul class="space-y-2 text-white/70">
+            <li><a href="#collections" class="hover:text-white transition-colors">Collections</a></li>
+            <li><a href="#finishes" class="hover:text-white transition-colors">Finishes</a></li>
+            <li><a href="#process" class="hover:text-white transition-colors">Process</a></li>
+            <li><a href="#estimate" class="hover:text-white transition-colors">Estimate</a></li>
+            <li><a href="#showroom" class="hover:text-white transition-colors">Showroom</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/45">
+        <p>© 2026 SENSE MODULAR · Sector 116, Noida</p>
+        <p>62 Google Reviews · Architectural Modular Kitchen Studio</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 9. FLOATING WHATSAPP QUICK-CONNECT PILL -->
+  <a
+    href="https://wa.me/919310617101?text=Hello%20SENSE%20MODULAR%2C%20I%20would%20like%20to%20chat%20about%20a%20modular%20kitchen%20project."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-float fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 bg-whatsapp hover:bg-whatsapp-dark text-white p-3.5 sm:px-5 sm:py-3.5 rounded-full transition-all"
+    aria-label="Chat with SENSE MODULAR on WhatsApp"
+  >
+    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564c.173.087.289.129.332.202.043.073.043.423-.101.827z"/>
+      <path d="M12 2C6.486 2 2 6.486 2 12c0 1.841.503 3.635 1.454 5.207L2.126 22l4.943-1.296A9.936 9.936 0 0012 22c5.514 0 10-4.486 10-10S17.514 2 12 2zm0 18.181a8.15 8.15 0 01-4.16-1.137l-.298-.177-3.095.812.826-3.015-.194-.309A8.133 8.133 0 013.818 12c0-4.511 3.671-8.182 8.182-8.182S20.182 7.489 20.182 12 16.511 20.181 12 20.181z"/>
+    </svg>
+    <span class="hidden sm:inline text-xs tracking-[0.06em] uppercase font-semibold">Chat with Studio</span>
+  </a>
+
+  <!-- INTERACTIVE LIGHTBOX MODAL -->
+  <div
+    id="lightbox-modal"
+    class="hidden fixed inset-0 z-[60] bg-black/75 backdrop-blur-sm p-4 sm:p-6 items-center justify-center"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+  >
+    <div id="lightbox-card" class="relative w-full max-w-4xl bg-surface rounded-2xl overflow-hidden shadow-2xl grid grid-cols-1 md:grid-cols-12 max-h-[92vh]">
+      <button
+        id="modal-close"
+        type="button"
+        class="absolute top-4 right-4 z-20 w-9 h-9 rounded-full bg-surface/90 hover:bg-espresso text-espresso hover:text-white flex items-center justify-center transition-colors shadow-md"
+        aria-label="Close project details"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <div class="md:col-span-7 img-shell relative min-h-[240px] sm:min-h-[340px]">
+        <img id="modal-image" src="" alt="" class="w-full h-full object-cover" />
+      </div>
+
+      <div class="md:col-span-5 p-6 sm:p-8 flex flex-col justify-between overflow-y-auto">
+        <div>
+          <p id="modal-category" class="text-[10px] tracking-[0.22em] uppercase text-bronze font-semibold mb-2"></p>
+          <h3 id="modal-title" class="font-serif text-3xl font-medium text-espresso leading-tight mb-4"></h3>
+          <p id="modal-desc" class="text-sm text-taupe leading-relaxed mb-6"></p>
+
+          <div class="space-y-3 border-t border-hairline pt-5 text-xs">
+            <div class="flex justify-between gap-4">
+              <span class="uppercase tracking-[0.14em] text-taupe font-semibold">Layout</span>
+              <span id="modal-layout" class="text-espresso font-medium text-right"></span>
+            </div>
+            <div class="flex justify-between gap-4">
+              <span class="uppercase tracking-[0.14em] text-taupe font-semibold">Turnaround</span>
+              <span id="modal-turnaround" class="text-espresso font-medium text-right"></span>
+            </div>
+          </div>
+
+          <div id="modal-tags" class="flex flex-wrap gap-2 mt-5"></div>
+        </div>
+
+        <a
+          id="modal-wa-btn"
+          href="https://wa.me/919310617101"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mt-8 w-full inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsapp-dark text-white text-xs tracking-[0.08em] uppercase font-semibold px-5 py-3.5 rounded-full transition-all shadow-sm"
+        >
+          Inquire About This Design on WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- STUDIO DATA & INTERACTIVE SCRIPTS -->
+  <script>
+    /* =========================================================================
+       1. CENTRALIZED STUDIO CONFIGURATION & DATA
+       ========================================================================= */
+    const STUDIO_CONFIG = {
+      brandName: 'SENSE MODULAR',
+      phoneDisplay: '093106 17101',
+      phoneTel: '+919310617101',
+      whatsappNumber: '919310617101',
+      address: 'BL-36, Second Floor, Sector 116, Noida, Uttar Pradesh',
+      hours: 'Open Daily, 10:00 AM – 7:00 PM',
+      mapsUrl: 'https://www.google.com/maps/search/?api=1&query=SENSE+MODULAR+BL-36+Second+Floor+Sector+116+Noida',
+    };
+
+    const PROJECTS = [
+      {
+        id: 'linen-walnut-island',
+        title: 'The Linen & Walnut Island',
+        subtitle: 'Island · Matte PU & Synchronized Veneer',
+        categories: ['Island', 'Acrylic & PU'],
+        layout: 'Open Island with Prep Sink',
+        turnaround: '6 – 8 Weeks',
+        description: 'A serene architectural centerpiece balancing hand-sprayed warm linen PU cabinetry with deep walnut veneer tall units and a monolithic quartz waterfall counter.',
+        tags: ['Matte PU', 'Synchronized Veneer', 'Quartz Waterfall', 'Soft-Close Tandem'],
+        // Replace with localPath: 'images/linen-walnut-island.jpg' when adding showroom photos
+        localPath: 'images/linen-walnut-island.jpg',
+        image: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=80',
+      },
+      {
+        id: 'sector-116-minimalist-l',
+        title: 'Sector 116 Minimalist L-Kitchen',
+        subtitle: 'L-Shaped · Champagne Acrylic & Quartz',
+        categories: ['L-Shaped', 'Acrylic & PU'],
+        layout: 'Ergonomic L-Shaped Corner',
+        turnaround: '5 – 6 Weeks',
+        description: 'Designed for bright Noida apartment living, featuring champagne high-gloss acrylic shutters that amplify natural daylight paired with seamless under-cabinet LED channels.',
+        tags: ['Champagne Acrylic', 'Profile Handleless', 'Magic Corner', 'BWR Carcass'],
+        // Replace with localPath: 'images/sector-116-minimalist-l.jpg' when adding showroom photos
+        localPath: 'images/sector-116-minimalist-l.jpg',
+        image: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80',
+      },
+      {
+        id: 'charcoal-linear-parallel',
+        title: 'Charcoal Linear Parallel',
+        subtitle: 'Parallel · Handleless Graphite Lacquer',
+        categories: ['Parallel'],
+        layout: 'Dual-Counter Galley / Parallel',
+        turnaround: '5 – 7 Weeks',
+        description: 'Crisp linear symmetry crafted for serious daily cooking. Dual parallel runs separate heavy spice prep from baking and washing zones with whisper-quiet drawer runners.',
+        tags: ['Graphite Lacquer', 'Gola Channel', 'Tall Pantry', 'Heat-Resistant Back'],
+        // Replace with localPath: 'images/charcoal-linear-parallel.jpg' when adding showroom photos
+        localPath: 'images/charcoal-linear-parallel.jpg',
+        image: 'https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=1200&q=80',
+      },
+      {
+        id: 'warm-ivory-classic-suite',
+        title: 'Warm Ivory Classic Suite',
+        subtitle: 'L-Shaped · Soft-Matte Membrane & Brass',
+        categories: ['L-Shaped'],
+        layout: 'Classic L-Shaped Suite',
+        turnaround: '6 Weeks',
+        description: 'Timeless elegance with subtly framed soft-matte ivory shutters, warm brushed brass pulls, and curated open shelving for heirloom ceramic tableware.',
+        tags: ['Soft-Matte Membrane', 'Brushed Brass', 'Integrated Chimney', 'Quartz Dado'],
+        // Replace with localPath: 'images/warm-ivory-classic-suite.jpg' when adding showroom photos
+        localPath: 'images/warm-ivory-classic-suite.jpg',
+        image: 'https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=1200&q=80',
+      },
+      {
+        id: 'smoked-oak-chefs-island',
+        title: 'Smoked Oak Chef’s Island',
+        subtitle: 'Island · Textured Laminate & Fluted Glass',
+        categories: ['Island'],
+        layout: 'Entertainer Island + Tall Wall',
+        turnaround: '6 – 8 Weeks',
+        description: 'Tactile smoked oak grains meet ribbed fluted bronze glass overhead cabinets, creating warm ambient depth ideal for evening hosting and family gatherings.',
+        tags: ['Textured Laminate', 'Fluted Bronze Glass', 'Built-in Oven Tower', 'Warm LED'],
+        // Replace with localPath: 'images/smoked-oak-chefs-island.jpg' when adding showroom photos
+        localPath: 'images/smoked-oak-chefs-island.jpg',
+        image: 'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1200&q=80',
+      },
+      {
+        id: 'master-wardrobe-tinted',
+        title: 'Floor-to-Ceiling Master Wardrobe',
+        subtitle: 'Wardrobes · Tinted Glass & Warm LED',
+        categories: ['Wardrobes'],
+        layout: 'Full-Height Walk-In Wall',
+        turnaround: '4 – 6 Weeks',
+        description: 'Architectural bedroom storage crafted with slim bronze aluminium frames, smoked tinted glass shutters, leather-lined accessory trays, and motion-sensor lighting.',
+        tags: ['Tinted Glass', 'Slim Aluminium Frame', 'Sensor LED', 'Accessory Trays'],
+        // Replace with localPath: 'images/master-wardrobe-tinted.jpg' when adding showroom photos
+        localPath: 'images/master-wardrobe-tinted.jpg',
+        image: 'https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=1200&q=80',
+      },
+    ];
+
+    const FINISHES = [
+      {
+        id: 'charcoal',
+        name: 'Matte Charcoal',
+        swatchClass: 'swatch-charcoal',
+        texture: 'Ultra-matte velvet lacquer with subtle light absorption and anti-fingerprint nano-coating.',
+        care: 'Wipe effortlessly with a damp microfiber cloth. Resists daily cooking oils and micro-scratches.',
+        pairing: 'Warm Champagne Oak tall units, brushed bronze Gola profiles, and veined ivory quartz.',
+      },
+      {
+        id: 'champagne-oak',
+        name: 'Champagne Oak',
+        swatchClass: 'swatch-champagne-oak',
+        texture: 'Synchronized light woodgrain with delicate matte pores inspired by European white oak.',
+        care: 'Dust weekly and wipe along the grain. Sealed edge-banding guards against steam and spills.',
+        pairing: 'Matte Charcoal base cabinets, warm alabaster walls, and understated black sink fixtures.',
+      },
+      {
+        id: 'alabaster',
+        name: 'Warm Alabaster',
+        swatchClass: 'swatch-alabaster',
+        texture: 'Silky architectural off-white surface that softly bounces daylight without harsh glare.',
+        care: 'Non-yellowing UV finish wipes clean in seconds after Indian tadka and spice prep.',
+        pairing: 'Smoked Walnut open niches, fluted bronze glass overheads, and champagne brass handles.',
+      },
+      {
+        id: 'smoked-walnut',
+        name: 'Smoked Walnut',
+        swatchClass: 'swatch-smoked-walnut',
+        texture: 'Rich espresso-brown linear timber grain with understated architectural warmth.',
+        care: 'Moisture-resistant engineered veneer finish built for humid monsoon seasons in Noida.',
+        pairing: 'Warm Alabaster island counters, brushed gold pendants, and travertine-tone backsplash.',
+      },
+      {
+        id: 'muted-sage',
+        name: 'Muted Sage',
+        swatchClass: 'swatch-muted-sage',
+        texture: 'Soft botanical olive-grey matte PU with a calm, gallery-inspired coastal tone.',
+        care: 'Stain-resistant lacquered film; clean gently with mild soap water when needed.',
+        pairing: 'Champagne Oak breakfast counter, warm cream quartz, and fluted glass crockery units.',
+      },
+      {
+        id: 'fluted-bronze',
+        name: 'Fluted Bronze Glass',
+        swatchClass: 'swatch-fluted-bronze',
+        texture: 'Vertical ribbed toughened glass framed in slim anodized bronze aluminium profiles.',
+        care: 'Low-maintenance glass surface obscures everyday clutter while diffusing warm cabinet LEDs.',
+        pairing: 'Backlit tall crockery cabinets alongside Matte Charcoal or Smoked Walnut suites.',
+      },
+    ];
+
+    /* Graceful SVG fallback if any external image is blocked */
+    const FALLBACK_SVG =
+      'data:image/svg+xml;utf8,' +
+      encodeURIComponent(
+        `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#2A2622"/><text x="50%" y="48%" dominant-baseline="middle" text-anchor="middle" fill="#D2B996" font-family="Georgia,serif" font-size="30" letter-spacing="4">SENSE MODULAR</text><text x="50%" y="56%" dominant-baseline="middle" text-anchor="middle" fill="#A8A095" font-family="sans-serif" font-size="14" letter-spacing="3">SECTOR 116 · NOIDA</text></svg>`
+      );
+
+    function buildWhatsAppUrl(message) {
+      return `https://wa.me/${STUDIO_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+    }
+
+    function formatINR(amount) {
+      return '₹' + Math.round(amount).toLocaleString('en-IN');
+    }
+
+    /* =========================================================================
+       2. STICKY HEADER & MOBILE MENU
+       ========================================================================= */
+    const header = document.getElementById('site-header');
+    function updateHeader() {
+      if (window.scrollY > 40) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    }
+    window.addEventListener('scroll', updateHeader, { passive: true });
+    updateHeader();
+
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    const iconOpen = document.getElementById('icon-open');
+    const iconClose = document.getElementById('icon-close');
+
+    mobileBtn.addEventListener('click', () => {
+      const isOpen = !mobileDrawer.classList.contains('hidden');
+      mobileDrawer.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden');
+      iconClose.classList.toggle('hidden');
+      mobileBtn.setAttribute('aria-expanded', String(!isOpen));
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileDrawer.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+        mobileBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    /* =========================================================================
+       3. GALLERY COLLECTIONS & LIGHTBOX MODAL
+       ========================================================================= */
+    const projectsGrid = document.getElementById('projects-grid');
+
+    function renderProjects(filter = 'All') {
+      const list = filter === 'All'
+        ? PROJECTS
+        : PROJECTS.filter((p) => p.categories.includes(filter));
+
+      projectsGrid.innerHTML = list.map((p) => `
+        <article
+          class="project-card group cursor-pointer bg-surface rounded-2xl overflow-hidden border border-hairline hover:border-bronze/70 transition-all duration-300 shadow-sm hover:shadow-xl flex flex-col"
+          data-id="${p.id}"
+          tabindex="0"
+          role="button"
+          aria-label="Inspect ${p.title}"
+        >
+          <div class="aspect-[4/3] overflow-hidden img-shell relative">
+            <img
+              src="${p.image}"
+              alt="${p.title} by SENSE MODULAR"
+              loading="lazy"
+              class="project-img w-full h-full object-cover transition-transform duration-700 ease-out"
+              onerror="this.onerror=null;this.src='${FALLBACK_SVG}'"
+            />
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <p class="text-[10px] tracking-[0.2em] uppercase text-bronze font-semibold mb-2">${p.subtitle}</p>
+              <h3 class="font-serif text-2xl font-medium text-espresso group-hover:text-bronze-dark transition-colors leading-snug">${p.title}</h3>
+            </div>
+            <div class="mt-5 pt-4 border-t border-hairline/80 flex items-center justify-between text-xs text-taupe">
+              <span>${p.turnaround}</span>
+              <span class="font-medium text-espresso group-hover:translate-x-1 transition-transform">View Specs →</span>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      projectsGrid.querySelectorAll('.project-card').forEach((card) => {
+        const open = () => openLightbox(card.dataset.id);
+        card.addEventListener('click', open);
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            open();
+          }
+        });
+      });
+    }
+
+    // Filter Pills
+    document.querySelectorAll('.filter-pill').forEach((pill) => {
+      pill.addEventListener('click', () => {
+        document.querySelectorAll('.filter-pill').forEach((b) => {
+          b.className = 'filter-pill px-5 py-2 rounded-full text-xs tracking-[0.08em] uppercase font-medium transition-all border border-hairline bg-surface text-taupe hover:border-bronze hover:text-espresso';
+        });
+        pill.className = 'filter-pill px-5 py-2 rounded-full text-xs tracking-[0.08em] uppercase font-medium transition-all border border-espresso bg-espresso text-white';
+        renderProjects(pill.dataset.filter);
+      });
+    });
+
+    // Lightbox Logic
+    const modal = document.getElementById('lightbox-modal');
+    const modalClose = document.getElementById('modal-close');
+    const modalImage = document.getElementById('modal-image');
+    const modalCategory = document.getElementById('modal-category');
+    const modalTitle = document.getElementById('modal-title');
+    const modalDesc = document.getElementById('modal-desc');
+    const modalLayout = document.getElementById('modal-layout');
+    const modalTurnaround = document.getElementById('modal-turnaround');
+    const modalTags = document.getElementById('modal-tags');
+    const modalWaBtn = document.getElementById('modal-wa-btn');
+
+    function openLightbox(projectId) {
+      const p = PROJECTS.find((item) => item.id === projectId);
+      if (!p) return;
+
+      modalImage.src = p.image;
+      modalImage.alt = p.title;
+      modalImage.onerror = () => { modalImage.src = FALLBACK_SVG; };
+      modalCategory.textContent = p.subtitle;
+      modalTitle.textContent = p.title;
+      modalDesc.textContent = p.description;
+      modalLayout.textContent = p.layout;
+      modalTurnaround.textContent = p.turnaround;
+      modalTags.innerHTML = p.tags
+        .map((t) => `<span class="px-3 py-1 rounded-full bg-alabaster border border-hairline text-[11px] font-medium text-espresso">${t}</span>`)
+        .join('');
+
+      modalWaBtn.href = buildWhatsAppUrl(
+        `Hello SENSE MODULAR, I am interested in the "${p.title}" (${p.subtitle}) design from your website. Please share pricing & showroom availability.`
+      );
+
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      modal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    modalClose.addEventListener('click', closeLightbox);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeLightbox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeLightbox();
+    });
+
+    renderProjects('All');
+
+    /* =========================================================================
+       4. INTERACTIVE MATERIAL SWATCHES
+       ========================================================================= */
+    const swatchesGrid = document.getElementById('swatches-grid');
+    const specPreview = document.getElementById('spec-swatch-preview');
+    const specName = document.getElementById('spec-name');
+    const specTexture = document.getElementById('spec-texture');
+    const specCare = document.getElementById('spec-care');
+    const specPairing = document.getElementById('spec-pairing');
+    const specWaBtn = document.getElementById('spec-wa-btn');
+
+    function renderSwatches(activeId = 'charcoal') {
+      swatchesGrid.innerHTML = FINISHES.map((f) => {
+        const isActive = f.id === activeId;
+        return `
+          <button
+            type="button"
+            data-swatch="${f.id}"
+            class="group text-left p-3 rounded-2xl border transition-all ${
+              isActive
+                ? 'border-espresso bg-alabaster shadow-md'
+                : 'border-hairline bg-surface hover:border-bronze'
+            }"
+          >
+            <div class="aspect-square w-full rounded-xl mb-3 shadow-inner border border-black/10 ${f.swatchClass} transition-transform duration-300 group-hover:scale-[1.02]"></div>
+            <p class="text-xs font-semibold text-espresso leading-tight">${f.name}</p>
+            <p class="text-[10px] text-taupe mt-0.5 uppercase tracking-[0.1em]">${isActive ? 'Selected' : 'View Spec'}</p>
+          </button>
+        `;
+      }).join('');
+
+      swatchesGrid.querySelectorAll('button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const item = FINISHES.find((x) => x.id === btn.dataset.swatch);
+          if (!item) return;
+          specPreview.className = `w-16 h-16 rounded-xl shadow-inner border border-black/10 shrink-0 ${item.swatchClass}`;
+          specName.textContent = item.name;
+          specTexture.textContent = item.texture;
+          specCare.textContent = item.care;
+          specPairing.textContent = item.pairing;
+          specWaBtn.href = buildWhatsAppUrl(
+            `Hello SENSE MODULAR, I would like to inspect the "${item.name}" finish sample at your Sector 116 showroom.`
+          );
+          renderSwatches(item.id);
+        });
+      });
+    }
+    renderSwatches('charcoal');
+
+    /* =========================================================================
+       5. INTERACTIVE QUICK KITCHEN QUOTE ESTIMATOR
+       ========================================================================= */
+    const state = {
+      layout: 'L-Shaped',
+      length: 14,
+      tier: 'High-Gloss Acrylic',
+      addons: [],
+    };
+
+    const LAYOUT_MULTIPLIER = {
+      Straight: 0.92,
+      'L-Shaped': 1.0,
+      Parallel: 1.12,
+      'U-Shaped': 1.24,
+      Island: 1.38,
+    };
+
+    const TIER_RATE_PER_FT = {
+      'Essential Laminate': 11500,
+      'High-Gloss Acrylic': 15200,
+      'Matte PU / Veneer': 20500,
+    };
+
+    const lengthSlider = document.getElementById('length-slider');
+    const lengthValue = document.getElementById('length-value');
+    const estimateDisplay = document.getElementById('estimate-display');
+    const summaryLayout = document.getElementById('summary-layout');
+    const summaryLength = document.getElementById('summary-length');
+    const summaryTier = document.getElementById('summary-tier');
+    const summaryAddons = document.getElementById('summary-addons');
+    const estimateWaBtn = document.getElementById('estimate-wa-btn');
+
+    function updateEstimate() {
+      const checked = Array.from(document.querySelectorAll('.addon-cb:checked'));
+      const addonCost = checked.reduce((sum, el) => sum + Number(el.dataset.cost), 0);
+      state.addons = checked.map((el) => el.value);
+
+      const base = state.length * TIER_RATE_PER_FT[state.tier] * LAYOUT_MULTIPLIER[state.layout] + addonCost;
+      const low = Math.round((base * 0.95) / 5000) * 5000;
+      const high = Math.round((base * 1.2) / 5000) * 5000;
+
+      lengthValue.textContent = state.length;
+      summaryLayout.textContent = state.layout;
+      summaryLength.textContent = `${state.length} running ft`;
+      summaryTier.textContent = state.tier;
+      summaryAddons.textContent = state.addons.length ? state.addons.join(', ') : 'None selected';
+      estimateDisplay.textContent = `${formatINR(low)} – ${formatINR(high)}`;
+
+      const msg = [
+        'Hello SENSE MODULAR, I used your website Kitchen Estimator and would like a detailed quote:',
+        `• Layout: ${state.layout}`,
+        `• Length: ${state.length} running ft`,
+        `• Finish Tier: ${state.tier}`,
+        `• Add-ons: ${state.addons.length ? state.addons.join(', ') : 'None'}`,
+        `• Indicative Range: ${formatINR(low)} – ${formatINR(high)}`,
+      ].join('\n');
+      estimateWaBtn.href = buildWhatsAppUrl(msg);
+    }
+
+    document.querySelectorAll('.layout-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.layout-btn').forEach((b) => {
+          b.className = 'layout-btn px-3 py-3 rounded-xl border border-hairline bg-alabaster text-xs font-medium text-espresso hover:border-bronze transition-all';
+          if (b.dataset.layout === 'Island') b.classList.add('col-span-2', 'sm:col-span-1');
+        });
+        btn.className = 'layout-btn px-3 py-3 rounded-xl border border-espresso bg-espresso text-xs font-medium text-white transition-all';
+        if (btn.dataset.layout === 'Island') btn.classList.add('col-span-2', 'sm:col-span-1');
+        state.layout = btn.dataset.layout;
+        updateEstimate();
+      });
+    });
+
+    document.querySelectorAll('.tier-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tier-btn').forEach((b) => {
+          b.className = 'tier-btn p-4 rounded-xl border border-hairline bg-alabaster text-left hover:border-bronze transition-all';
+          b.querySelector('span:first-child').className = 'block text-sm font-semibold text-espresso';
+          b.querySelector('span:last-child').className = 'block text-[11px] text-taupe mt-1';
+        });
+        btn.className = 'tier-btn p-4 rounded-xl border border-espresso bg-espresso text-left transition-all';
+        btn.querySelector('span:first-child').className = 'block text-sm font-semibold text-white';
+        btn.querySelector('span:last-child').className = 'block text-[11px] text-white/75 mt-1';
+        state.tier = btn.dataset.tier;
+        updateEstimate();
+      });
+    });
+
+    lengthSlider.addEventListener('input', (e) => {
+      state.length = Number(e.target.value);
+      updateEstimate();
+    });
+
+    document.querySelectorAll('.addon-cb').forEach((cb) => {
+      cb.addEventListener('change', updateEstimate);
+    });
+
+    updateEstimate();
+
+    /* =========================================================================
+       6. SHOWROOM VISIT FORM VALIDATION & WHATSAPP HANDOFF
+       ========================================================================= */
+    const visitForm = document.getElementById('visit-form');
+    const formError = document.getElementById('form-error');
+    const formSuccess = document.getElementById('form-success');
+
+    visitForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      formError.classList.add('hidden');
+      formSuccess.classList.add('hidden');
+
+      const name = document.getElementById('f-name').value.trim();
+      const phone = document.getElementById('f-phone').value.trim();
+      const sector = document.getElementById('f-sector').value.trim() || 'Noida';
+      const layout = document.getElementById('f-layout').value;
+      const time = document.getElementById('f-time').value;
+
+      if (!name || phone.replace(/\D/g, '').length < 10) {
+        formError.textContent = 'Please enter your full name and a valid 10-digit mobile number.';
+        formError.classList.remove('hidden');
+        return;
+      }
+
+      const message = [
+        'Hello SENSE MODULAR, I would like to book a showroom visit / callback:',
+        `• Name: ${name}`,
+        `• Phone: ${phone}`,
+        `• Locality: ${sector}`,
+        `• Preferred Layout: ${layout}`,
+        `• Preferred Time: ${time}`,
+      ].join('\n');
+
+      const waLink = buildWhatsAppUrl(message);
+      formSuccess.innerHTML = `
+        <strong>Thank you, ${name}.</strong> Your visit request is ready.
+        <a href="${waLink}" target="_blank" rel="noopener noreferrer" class="underline font-semibold text-whatsapp hover:text-whatsapp-dark ml-1">
+          Send directly on WhatsApp →
+        </a>
+      `;
+      formSuccess.classList.remove('hidden');
+    });
+
+    /* =========================================================================
+       7. SCROLL REVEAL OBSERVER
+       ========================================================================= */
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
