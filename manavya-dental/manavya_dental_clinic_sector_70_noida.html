@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MANAVYA DENTAL CLINIC | Precision &amp; Cosmetic Dentistry · Sector 70, Noida</title>
+  <meta name="description" content="Manavya Dental Clinic at BH 45, Sector 70, Basi Bahuddin Nagar, Noida. Trusted by 507+ patients for painless root canals, dental implants, clear aligners, and family dentistry. Open Tue–Sun 8 AM – 10 PM, Mon 10 AM – 2 PM." />
+
+  <!-- Google Fonts: Playfair Display, Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            porcelain: '#FAF9F6',
+            ivory: '#F2EFE9',
+            sapphire: {
+              deep: '#0B1928',
+              slate: '#12263A',
+              mid: '#1C3550',
+            },
+            gold: {
+              champagne: '#C4A367',
+              antique: '#9E7D42',
+              soft: '#F4EDE0',
+            },
+            glacier: '#E6F1F3',
+            obsidian: '#0E1A26',
+            muted: '#526273',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --porcelain: #FAF9F6;
+      --ivory: #F2EFE9;
+      --sapphire: #0B1928;
+      --sapphire-slate: #12263A;
+      --gold: #C4A367;
+      --gold-antique: #9E7D42;
+      --glacier: #E6F1F3;
+      --obsidian: #0E1A26;
+      --muted: #526273;
+      --hairline-light: rgba(14, 26, 38, 0.1);
+      --hairline-dark: rgba(250, 249, 246, 0.12);
+    }
+
+    html {
+      scroll-padding-top: 88px;
+      background-color: var(--porcelain);
+      color: var(--obsidian);
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--porcelain);
+      color: var(--obsidian);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hairline-light {
+      border-color: var(--hairline-light);
+    }
+    .hairline-dark {
+      border-color: var(--hairline-dark);
+    }
+
+    /* Subtle Architectural Gridlines */
+    .hero-grid {
+      background-image:
+        linear-gradient(to right, rgba(14, 26, 38, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(14, 26, 38, 0.035) 1px, transparent 1px);
+      background-size: 56px 56px;
+    }
+
+    .dark-grid {
+      background-image:
+        linear-gradient(to right, rgba(196, 163, 103, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(196, 163, 103, 0.06) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+
+    /* Glassmorphic Header Scroll Transition */
+    #site-header {
+      transition: background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+    #site-header.scrolled {
+      background-color: rgba(250, 249, 246, 0.9);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--hairline-light);
+      box-shadow: 0 10px 30px -16px rgba(11, 25, 40, 0.1);
+    }
+
+    /* Scroll Reveal with Graceful Visibility */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Dossier Cross-Fade */
+    @keyframes dossierIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .dossier-fade {
+      animation: dossierIn 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Smooth FAQ Accordion */
+    .faq-body {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .faq-item[data-open="true"] .faq-body {
+      grid-template-rows: 1fr;
+    }
+    .faq-inner {
+      overflow: hidden;
+    }
+    .faq-item[data-open="true"] .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    /* Subtle Hero Architectural Fallback Backdrop */
+    .studio-fallback {
+      background:
+        radial-gradient(circle at 25% 20%, rgba(196, 163, 103, 0.24) 0%, transparent 50%),
+        radial-gradient(circle at 80% 75%, rgba(230, 241, 243, 0.16) 0%, transparent 55%),
+        linear-gradient(155deg, #162F48 0%, #0B1928 55%, #12263A 100%);
+    }
+  </style>
+</head>
+<body class="bg-porcelain text-obsidian pb-20 md:pb-0 selection:bg-sapphire-deep selection:text-porcelain">
+
+  <!-- =========================================================================
+       1. FLOATING GLASSMORPHIC NAVIGATION BAR + LIVE IST STATUS
+       ========================================================================= -->
+  <header id="site-header" class="fixed top-0 left-0 right-0 z-50 bg-porcelain/70 backdrop-blur-md border-b border-transparent">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Brand Mark: Minimalist Geometric Tooth/Lotus Crest + Wordmark -->
+      <a href="#top" class="flex items-center gap-3.5 group shrink-0">
+        <div class="w-10 h-10 rounded-full bg-sapphire-deep border border-gold-champagne/40 flex items-center justify-center text-gold-champagne transition-transform duration-300 group-hover:scale-105 shadow-sm">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 4.5C9.5 4.5 7 5.5 6.5 8.5C6 11.5 7.5 14 8.5 17.5C9 19 9.8 19.8 10.5 19.5C11.2 19.2 11.5 17 12 17C12.5 17 12.8 19.2 13.5 19.5C14.2 19.8 15 19 15.5 17.5C16.5 14 18 11.5 17.5 8.5C17 5.5 14.5 4.5 12 4.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+            <path d="M9.5 9.2C10.5 10.2 13.5 10.2 14.5 9.2" stroke="#E6F1F3" stroke-width="1.2" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div class="leading-none">
+          <span class="block font-serif text-xl sm:text-[22px] font-semibold tracking-[0.14em] text-obsidian">MANAVYA</span>
+          <span class="block font-mono text-[9.5px] uppercase tracking-[0.22em] text-gold-antique mt-1">DENTAL CLINIC &middot; SECTOR 70</span>
+        </div>
+      </a>
+
+      <!-- Center Desktop Nav -->
+      <nav class="hidden lg:flex items-center gap-8 text-[13px] font-medium text-muted" aria-label="Primary Navigation">
+        <a href="#treatments" class="hover:text-obsidian transition-colors">Treatments</a>
+        <a href="#concern-finder" class="hover:text-obsidian transition-colors">Concern Finder</a>
+        <a href="#sterility" class="hover:text-obsidian transition-colors">Sterility &amp; Care</a>
+        <a href="#reviews" class="hover:text-obsidian transition-colors">Reviews</a>
+        <a href="#visit" class="hover:text-obsidian transition-colors">Visit Us</a>
+      </nav>
+
+      <!-- Right: Live IST Status Badge + Book Visit CTA + Mobile Toggle -->
+      <div class="flex items-center gap-3">
+        <div class="hidden md:inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border hairline-light bg-white/80 text-[11px] font-mono text-obsidian shadow-2xs">
+          <span id="ist-dot" class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span id="ist-text">Open Now &middot; Until 10 PM</span>
+        </div>
+
+        <a
+          href="#booking"
+          class="hidden sm:inline-flex items-center gap-2 bg-sapphire-deep hover:bg-sapphire-slate text-porcelain text-xs font-medium tracking-[0.06em] uppercase px-5 py-2.5 rounded-full transition-all duration-300 hover:-translate-y-0.5 shadow-sm"
+        >
+          Book Visit
+        </a>
+
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          class="lg:hidden w-10 h-10 rounded-full border hairline-light bg-white/80 flex items-center justify-center text-obsidian"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <svg id="burger-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" d="M4 8h16M4 16h16" />
+          </svg>
+          <svg id="burger-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-drawer" class="hidden lg:hidden bg-porcelain border-b hairline-light shadow-xl">
+      <div class="px-6 py-5 flex flex-col">
+        <div class="inline-flex items-center gap-2 pb-4 mb-2 border-b hairline-light text-[11px] font-mono text-muted">
+          <span id="mobile-ist-dot" class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span id="mobile-ist-text">Open Now &middot; Until 10 PM</span>
+        </div>
+        <a href="#treatments" class="mobile-link py-3 text-sm font-medium text-obsidian border-b hairline-light">Signature Treatments</a>
+        <a href="#concern-finder" class="mobile-link py-3 text-sm font-medium text-obsidian border-b hairline-light">Smile &amp; Concern Concierge</a>
+        <a href="#sterility" class="mobile-link py-3 text-sm font-medium text-obsidian border-b hairline-light">Sterility &amp; Anxiety-Free Care</a>
+        <a href="#reviews" class="mobile-link py-3 text-sm font-medium text-obsidian border-b hairline-light">Patient Reviews (507+)</a>
+        <a href="#visit" class="mobile-link py-3 text-sm font-medium text-obsidian">Location, Hours &amp; FAQs</a>
+        <div class="pt-5">
+          <a href="#booking" class="mobile-link block w-full text-center bg-sapphire-deep text-porcelain text-xs font-medium tracking-[0.08em] uppercase py-3.5 rounded-full">
+            Reserve Appointment
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =========================================================================
+         2. EDITORIAL LUXURY HERO SECTION
+         ========================================================================= -->
+    <section class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 hero-grid overflow-hidden">
+      <!-- Soft Ambient Gold & Glacier Glows -->
+      <div class="pointer-events-none absolute -top-24 right-0 w-[440px] h-[440px] rounded-full bg-glacier/70 blur-3xl opacity-70"></div>
+      <div class="pointer-events-none absolute bottom-0 -left-24 w-[380px] h-[380px] rounded-full bg-gold-champagne/15 blur-3xl"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          <!-- Left Column (7 cols) -->
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-gold-champagne/40 bg-gold-soft/70 font-mono text-[10.5px] uppercase tracking-[0.18em] text-obsidian mb-7">
+              <span class="w-1.5 h-1.5 rounded-full bg-gold-antique"></span>
+              <span>BH 45, SECTOR 70, NOIDA &middot; 507+ VERIFIED REVIEWS</span>
+            </div>
+
+            <h1 class="font-serif text-[44px] sm:text-6xl lg:text-[68px] font-normal text-obsidian leading-[1.06] tracking-[-0.015em] mb-6">
+              Precision Dentistry,<br class="hidden sm:block" />
+              <span class="italic text-gold-antique">Designed Around Calm.</span>
+            </h1>
+
+            <p class="text-base sm:text-[17px] text-muted leading-[1.72] max-w-xl font-light mb-9">
+              Gentle, painless root canals, titanium dental implants, clear aligners, and family dental care delivered by experienced BDS &amp; MDS specialists—open <strong class="font-medium text-obsidian">8:00 AM to 10:00 PM (Tue–Sun)</strong> for effortless scheduling.
+            </p>
+
+            <!-- Dual CTAs -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 mb-12">
+              <a
+                href="#booking"
+                class="group inline-flex items-center justify-center gap-3 bg-sapphire-deep hover:bg-sapphire-slate text-porcelain text-xs sm:text-[13px] font-medium tracking-[0.07em] uppercase px-7 py-4 rounded-full transition-all duration-300 shadow-lg shadow-sapphire-deep/15 hover:-translate-y-0.5"
+              >
+                <span>Reserve Appointment</span>
+                <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                </svg>
+              </a>
+
+              <a
+                href="#concern-finder"
+                class="inline-flex items-center justify-center gap-2 border hairline-light hover:border-obsidian bg-white/75 hover:bg-white text-obsidian text-xs sm:text-[13px] font-medium tracking-[0.06em] uppercase px-7 py-4 rounded-full transition-all duration-300"
+              >
+                Find Your Treatment
+              </a>
+            </div>
+
+            <!-- Refined Horizontal Trust Strip -->
+            <div class="grid grid-cols-3 border-t hairline-light pt-7 gap-4 sm:gap-0">
+              <div class="sm:pr-6 sm:border-r hairline-light">
+                <p class="font-serif text-3xl sm:text-4xl font-medium text-obsidian leading-none">507+</p>
+                <p class="font-mono text-[10px] uppercase tracking-[0.14em] text-muted mt-2">Patient Reviews</p>
+              </div>
+              <div class="sm:px-6 sm:border-r hairline-light">
+                <p class="font-serif text-2xl sm:text-3xl font-medium text-obsidian leading-none pt-1">8 AM – 10 PM</p>
+                <p class="font-mono text-[10px] uppercase tracking-[0.14em] text-muted mt-2">Tue–Sun Extended Hours</p>
+              </div>
+              <div class="sm:pl-6">
+                <p class="font-serif text-2xl sm:text-3xl font-medium text-obsidian leading-none pt-1">Class-B</p>
+                <p class="font-mono text-[10px] uppercase tracking-[0.14em] text-muted mt-2">Autoclave Sterile Protocol</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column (5 cols): Arched Luxury Showcase Frame -->
+          <div class="lg:col-span-5 relative">
+            <div class="relative p-2.5 rounded-t-[210px] rounded-b-3xl border border-gold-champagne/45 bg-porcelain/70 shadow-2xl shadow-sapphire-deep/12">
+              <div class="relative rounded-t-[200px] rounded-b-2xl overflow-hidden studio-fallback aspect-[4/5] group">
+                <!-- Art-directed SVG architectural motif underneath in case image fails -->
+                <svg class="absolute inset-0 w-full h-full opacity-25 pointer-events-none" viewBox="0 0 400 500" fill="none" aria-hidden="true">
+                  <circle cx="200" cy="190" r="110" stroke="#C4A367" stroke-width="0.9" stroke-dasharray="4 6" />
+                  <circle cx="200" cy="190" r="70" stroke="#E6F1F3" stroke-width="0.7" />
+                  <line x1="200" y1="40" x2="200" y2="460" stroke="#C4A367" stroke-width="0.6" stroke-opacity="0.5" />
+                </svg>
+
+                <img
+                  src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=85"
+                  alt="Modern luxury dental treatment suite at Manavya Dental Clinic Sector 70 Noida"
+                  class="relative z-10 w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+                  onerror="this.style.opacity='0'"
+                />
+                <div class="absolute inset-0 z-10 bg-gradient-to-t from-sapphire-deep/85 via-sapphire-deep/15 to-transparent"></div>
+
+                <!-- Floating Card 1: Same-Day Toothache Relief -->
+                <div class="absolute top-6 right-5 z-20 rounded-xl bg-porcelain/90 backdrop-blur-md border border-white/70 px-3.5 py-2.5 shadow-lg">
+                  <div class="flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-gold-champagne animate-pulse"></span>
+                    <span class="font-mono text-[10px] uppercase tracking-[0.14em] text-obsidian font-medium">Same-Day Toothache Relief</span>
+                  </div>
+                </div>
+
+                <!-- Floating Card 2: 507+ Reviews Card -->
+                <div class="absolute bottom-5 left-5 right-5 z-20 rounded-2xl bg-porcelain/92 backdrop-blur-md border border-white/80 p-4 sm:p-5 shadow-xl transition-transform duration-500 group-hover:-translate-y-1">
+                  <div class="flex items-center justify-between gap-3">
+                    <div>
+                      <div class="flex items-center gap-1 text-gold-champagne text-xs mb-1" aria-label="5 stars">
+                        &#9733;&#9733;&#9733;&#9733;&#9733;
+                      </div>
+                      <p class="font-serif text-lg sm:text-xl font-medium text-obsidian leading-snug">507+ Google Reviews</p>
+                      <p class="text-xs text-muted mt-0.5">Sector 70’s Trusted Choice for Gentle Care</p>
+                    </div>
+                    <a
+                      href="#booking"
+                      class="shrink-0 w-10 h-10 rounded-full bg-sapphire-deep text-gold-champagne flex items-center justify-center hover:bg-gold-champagne hover:text-sapphire-deep transition-colors"
+                      aria-label="Book Appointment"
+                    >
+                      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         3. INTERACTIVE "SMILE & CONCERN CONCIERGE" (MIDNIGHT SAPPHIRE)
+         ========================================================================= -->
+    <section id="concern-finder" class="bg-sapphire-deep text-porcelain dark-grid py-20 sm:py-28 border-y hairline-dark">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
+          <div class="max-w-2xl">
+            <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-gold-champagne mb-3">01 // SMILE &amp; CONCERN CONCIERGE</p>
+            <h2 class="font-serif text-3xl sm:text-5xl font-normal text-porcelain leading-[1.12]">
+              What brings you in <span class="italic text-gold-champagne">today?</span>
+            </h2>
+          </div>
+          <p class="text-sm text-porcelain/70 max-w-md font-light leading-relaxed">
+            Select a dental concern below to preview our recommended clinical approach, comfort protocol, and typical visit timeline.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start reveal">
+          <!-- Left: 6 Concern Selector Cards (5 cols) -->
+          <div id="concern-cards" class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3" role="tablist" aria-label="Dental concerns"></div>
+
+          <!-- Right: Luxury Clinical Care Dossier (7 cols) -->
+          <div class="lg:col-span-7">
+            <div id="concern-dossier" class="rounded-2xl border hairline-dark bg-sapphire-slate/90 backdrop-blur-md p-6 sm:p-10 shadow-2xl">
+              <div class="flex flex-wrap items-center justify-between gap-3 pb-6 border-b hairline-dark">
+                <span id="dos-code" class="font-mono text-[11px] uppercase tracking-[0.2em] text-gold-champagne"></span>
+                <span class="font-mono text-[10px] uppercase tracking-[0.16em] px-3 py-1 rounded-full border hairline-dark text-glacier">
+                  BDS &amp; MDS Specialist Care
+                </span>
+              </div>
+
+              <div class="py-7 space-y-6">
+                <div>
+                  <h3 id="dos-title" class="font-serif text-3xl sm:text-4xl font-normal text-porcelain leading-tight mb-3"></h3>
+                  <p id="dos-approach" class="text-sm sm:text-[15px] text-porcelain/80 font-light leading-relaxed"></p>
+                </div>
+
+                <!-- Comfort & Pain-Free Protocol -->
+                <div class="rounded-xl bg-sapphire-deep/80 border hairline-dark p-5">
+                  <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-gold-champagne mb-2">Comfort &amp; Pain-Free Protocol</p>
+                  <p id="dos-comfort" class="text-sm text-porcelain/85 font-light leading-relaxed"></p>
+                </div>
+
+                <!-- Ideal For & Duration -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <div>
+                    <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-glacier/80 mb-3">Ideal For</p>
+                    <ul id="dos-symptoms" class="space-y-2 text-xs sm:text-sm text-porcelain/80 font-light"></ul>
+                  </div>
+                  <div class="rounded-xl border hairline-dark bg-sapphire-deep/50 p-4 flex flex-col justify-center">
+                    <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-glacier/80 mb-1.5">Typical Duration / Visits</p>
+                    <p id="dos-duration" class="font-serif text-xl text-porcelain"></p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-6 border-t hairline-dark">
+                <button
+                  id="dos-book-btn"
+                  type="button"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-gold-champagne hover:bg-porcelain text-sapphire-deep text-xs font-semibold uppercase tracking-[0.1em] px-7 py-4 rounded-full transition-all duration-300"
+                >
+                  <span>Book Consultation for This Concern</span>
+                  <span>&rarr;</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         4. SIGNATURE TREATMENTS ASYMMETRIC BENTO GRID
+         ========================================================================= -->
+    <section id="treatments" class="py-20 sm:py-28">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal">
+          <div class="max-w-2xl">
+            <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-gold-antique mb-3">02 // SIGNATURE TREATMENTS</p>
+            <h2 class="font-serif text-3xl sm:text-5xl font-normal text-obsidian leading-[1.1]">
+              Comprehensive Care Under <span class="italic text-gold-antique">One Roof</span>
+            </h2>
+          </div>
+          <p class="text-sm text-muted max-w-sm font-light leading-relaxed">
+            From single-sitting endodontics to full-mouth implant rehabilitation, every procedure combines modern precision with gentle pacing.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 reveal">
+          <!-- Wide Featured Card (7 cols): Dental Implants -->
+          <article class="lg:col-span-7 rounded-2xl border hairline-light hover:border-gold-champagne/70 bg-ivory p-7 sm:p-9 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-6">
+                <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-gold-antique bg-porcelain border hairline-light px-3 py-1 rounded-full">IMPLANTOLOGY</span>
+                <svg class="w-7 h-7 text-gold-antique" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                  <path d="M8 5h8l-1 5H9L8 5z" stroke-linejoin="round" />
+                  <path d="M10 10v9l2 2 2-2v-9" stroke-linejoin="round" />
+                  <path d="M9.5 13h5M9.5 16h5" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-3xl font-medium text-obsidian mb-3">Dental Implants &amp; Full-Mouth Rehabilitation</h3>
+              <p class="text-sm text-muted font-light leading-relaxed max-w-xl mb-6">
+                Biocompatible titanium implants and custom-shaded zirconia crowns engineered to restore natural chewing strength, bone stability, and seamless aesthetics.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-5 border-t hairline-light">
+              <span class="text-[11px] font-mono px-3 py-1 rounded-full bg-porcelain border hairline-light text-obsidian">Titanium Implants</span>
+              <span class="text-[11px] font-mono px-3 py-1 rounded-full bg-porcelain border hairline-light text-obsidian">Zirconia Crowns</span>
+              <span class="text-[11px] font-mono px-3 py-1 rounded-full bg-porcelain border hairline-light text-obsidian">Full-Arch Restoration</span>
+            </div>
+          </article>
+
+          <!-- Secondary Card (5 cols): Painless Single-Sitting Root Canal -->
+          <article class="lg:col-span-5 rounded-2xl border hairline-light hover:border-gold-champagne/70 bg-porcelain p-7 sm:p-9 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-6">
+                <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-gold-antique">ENDODONTICS</span>
+                <svg class="w-7 h-7 text-sapphire-deep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                  <path d="M12 4C9.5 4 7 5.2 6.6 8.2C6.2 11.2 7.8 14 8.7 17.5C9.1 19 10 19.5 10.6 19.2C11.2 18.9 11.5 16.8 12 16.8C12.5 16.8 12.8 18.9 13.4 19.2C14 19.5 14.9 19 15.3 17.5C16.2 14 17.8 11.2 17.4 8.2C17 5.2 14.5 4 12 4Z" />
+                  <path d="M12 8v5" stroke="#C4A367" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-medium text-obsidian mb-3">Painless Single-Sitting Root Canal</h3>
+              <p class="text-sm text-muted font-light leading-relaxed mb-6">
+                Modern rotary endodontics and digital apex locators eliminate infection comfortably—saving your natural tooth in a calm, single sitting whenever clinically suitable.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-5 border-t hairline-light">
+              <span class="text-[11px] font-mono px-3 py-1 rounded-full bg-ivory text-obsidian">Rotary Endodontics</span>
+              <span class="text-[11px] font-mono px-3 py-1 rounded-full bg-ivory text-obsidian">Digital X-Ray</span>
+            </div>
+          </article>
+
+          <!-- 3 Balanced Cards (4 cols each) -->
+          <article class="lg:col-span-4 rounded-2xl border hairline-light hover:border-gold-champagne/70 bg-porcelain p-7 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-gold-antique mb-4">ORTHODONTICS</p>
+              <h3 class="font-serif text-2xl font-medium text-obsidian mb-3">Clear Aligners &amp; Orthodontics</h3>
+              <p class="text-sm text-muted font-light leading-relaxed mb-5">
+                Discreet invisible aligners and self-ligating ceramic braces for teens and adults seeking balanced alignment without lifestyle disruption.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-4 border-t hairline-light">
+              <span class="text-[11px] font-mono px-2.5 py-1 rounded-full bg-glacier/80 text-obsidian">3D Smile Preview</span>
+              <span class="text-[11px] font-mono px-2.5 py-1 rounded-full bg-ivory text-obsidian">Clear Aligners</span>
+            </div>
+          </article>
+
+          <article class="lg:col-span-4 rounded-2xl border hairline-light hover:border-gold-champagne/70 bg-porcelain p-7 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-gold-antique mb-4">AESTHETICS</p>
+              <h3 class="font-serif text-2xl font-medium text-obsidian mb-3">Cosmetic Smile Designing &amp; Veneers</h3>
+              <p class="text-sm text-muted font-light leading-relaxed mb-5">
+                Ultra-thin porcelain veneers, composite bonding, and gentle laser whitening crafted to brighten chipped, stained, or gapped smiles naturally.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-4 border-t hairline-light">
+              <span class="text-[11px] font-mono px-2.5 py-1 rounded-full bg-ivory text-obsidian">Porcelain Veneers</span>
+              <span class="text-[11px] font-mono px-2.5 py-1 rounded-full bg-ivory text-obsidian">Laser Whitening</span>
+            </div>
+          </article>
+
+          <article class="lg:col-span-4 rounded-2xl border hairline-light hover:border-gold-champagne/70 bg-porcelain p-7 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-gold-antique mb-4">ORAL SURGERY &amp; GUMS</p>
+              <h3 class="font-serif text-2xl font-medium text-obsidian mb-3">Painless Wisdom Tooth &amp; Gum Therapy</h3>
+              <p class="text-sm text-muted font-light leading-relaxed mb-5">
+                Atraumatic wisdom tooth removals, ultrasonic scaling, and laser gum care designed for minimal swelling and rapid healing.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-4 border-t hairline-light">
+              <span class="text-[11px] font-mono px-2.5 py-1 rounded-full bg-ivory text-obsidian">Ultrasonic Scaling</span>
+              <span class="text-[11px] font-mono px-2.5 py-1 rounded-full bg-ivory text-obsidian">Atraumatic Extraction</span>
+            </div>
+          </article>
+
+          <!-- Full-Width Spotlight Banner (12 cols): Extended Hours -->
+          <article class="lg:col-span-12 rounded-2xl bg-sapphire-deep text-porcelain border hairline-dark p-7 sm:p-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div class="lg:col-span-8">
+                <p class="font-mono text-[10.5px] uppercase tracking-[0.22em] text-gold-champagne mb-3">EXTENDED CARE FOR BUSY NOIDA SCHEDULES</p>
+                <h3 class="font-serif text-2xl sm:text-4xl font-normal text-porcelain mb-3">
+                  Open <span class="italic text-gold-champagne">8:00 AM – 10:00 PM</span>, Tuesday Through Sunday
+                </h3>
+                <p class="text-sm text-porcelain/75 font-light leading-relaxed max-w-2xl">
+                  Book pre-office morning cleanings, post-office evening consultations, Sunday family checkups, or urgent same-day toothache relief—without taking leave from work. (Monday hours: 10:00 AM – 2:00 PM.)
+                </p>
+              </div>
+              <div class="lg:col-span-4 flex lg:justify-end">
+                <a
+                  href="#booking"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-gold-champagne hover:bg-porcelain text-sapphire-deep text-xs font-semibold uppercase tracking-[0.1em] px-7 py-4 rounded-full transition-colors"
+                >
+                  <span>Reserve Evening or Sunday Slot</span>
+                  <span>&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         5. THE 4-PILLAR ANXIETY-FREE & STERILITY STANDARD
+         ========================================================================= -->
+    <section id="sterility" class="py-20 sm:py-28 bg-ivory border-y hairline-light">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mb-14 reveal">
+          <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-gold-antique mb-3">03 // STERILITY &amp; COMFORT STANDARD</p>
+          <h2 class="font-serif text-3xl sm:text-5xl font-normal text-obsidian leading-[1.1]">
+            Built to Remove <span class="italic text-gold-antique">Dental Anxiety</span>
+          </h2>
+          <p class="text-sm text-muted mt-3 font-light leading-relaxed">
+            Every clinical detail at our Sector 70 studio is structured around hospital-grade hygiene, gentle numbing, and complete transparency.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 reveal">
+          <div class="group rounded-2xl border hairline-light bg-porcelain hover:bg-sapphire-deep hover:text-porcelain p-7 transition-all duration-300 shadow-2xs">
+            <p class="font-mono text-xs text-gold-antique group-hover:text-gold-champagne mb-4">01 // HYGIENE</p>
+            <h3 class="font-serif text-2xl font-medium mb-3">Class-B Autoclave Sterilization</h3>
+            <p class="text-sm text-muted group-hover:text-porcelain/75 font-light leading-relaxed">
+              7-step instrument sterilization sealed in individual indicator pouches opened in front of every patient.
+            </p>
+          </div>
+
+          <div class="group rounded-2xl border hairline-light bg-porcelain hover:bg-sapphire-deep hover:text-porcelain p-7 transition-all duration-300 shadow-2xs">
+            <p class="font-mono text-xs text-gold-antique group-hover:text-gold-champagne mb-4">02 // COMFORT</p>
+            <h3 class="font-serif text-2xl font-medium mb-3">Gentle, Pain-Free Comfort</h3>
+            <p class="text-sm text-muted group-hover:text-porcelain/75 font-light leading-relaxed">
+              Topical numbing gel before anesthesia, modern rotary instrumentation, and unhurried chairside pacing.
+            </p>
+          </div>
+
+          <div class="group rounded-2xl border hairline-light bg-porcelain hover:bg-sapphire-deep hover:text-porcelain p-7 transition-all duration-300 shadow-2xs">
+            <p class="font-mono text-xs text-gold-antique group-hover:text-gold-champagne mb-4">03 // CLARITY</p>
+            <h3 class="font-serif text-2xl font-medium mb-3">Transparent Diagnosis First</h3>
+            <p class="text-sm text-muted group-hover:text-porcelain/75 font-light leading-relaxed">
+              Clear explanation of findings, treatment options, and upfront cost clarity before any procedure begins.
+            </p>
+          </div>
+
+          <div class="group rounded-2xl border hairline-light bg-porcelain hover:bg-sapphire-deep hover:text-porcelain p-7 transition-all duration-300 shadow-2xs">
+            <p class="font-mono text-xs text-gold-antique group-hover:text-gold-champagne mb-4">04 // ACCESS</p>
+            <h3 class="font-serif text-2xl font-medium mb-3">Built for Working Families</h3>
+            <p class="text-sm text-muted group-hover:text-porcelain/75 font-light leading-relaxed">
+              Convenient Sector 70 access with early 8 AM openings and late 10 PM closings Tuesday through Sunday.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         6. PATIENT EXPERIENCES & FILTERABLE NOIDA REVIEWS
+         ========================================================================= -->
+    <section id="reviews" class="py-20 sm:py-28">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 reveal">
+          <div>
+            <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-gold-antique mb-3">04 // 507+ VERIFIED GOOGLE REVIEWS</p>
+            <h2 class="font-serif text-3xl sm:text-5xl font-normal text-obsidian leading-[1.1]">
+              Trusted by Families Across <span class="italic text-gold-antique">Noida</span>
+            </h2>
+          </div>
+
+          <!-- Filter Pills -->
+          <div id="review-tabs" class="flex flex-wrap gap-2" role="tablist" aria-label="Filter patient reviews">
+            <button type="button" data-cat="All Stories" class="rev-tab px-4 py-2 rounded-full text-xs font-medium border border-sapphire-deep bg-sapphire-deep text-porcelain transition-colors">All Stories</button>
+            <button type="button" data-cat="Implants & Crowns" class="rev-tab px-4 py-2 rounded-full text-xs font-medium border hairline-light bg-porcelain text-muted hover:border-obsidian hover:text-obsidian transition-colors">Implants &amp; Crowns</button>
+            <button type="button" data-cat="Painless RCT" class="rev-tab px-4 py-2 rounded-full text-xs font-medium border hairline-light bg-porcelain text-muted hover:border-obsidian hover:text-obsidian transition-colors">Painless RCT</button>
+            <button type="button" data-cat="Cosmetic & Aligners" class="rev-tab px-4 py-2 rounded-full text-xs font-medium border hairline-light bg-porcelain text-muted hover:border-obsidian hover:text-obsidian transition-colors">Cosmetic &amp; Aligners</button>
+            <button type="button" data-cat="Family Care" class="rev-tab px-4 py-2 rounded-full text-xs font-medium border hairline-light bg-porcelain text-muted hover:border-obsidian hover:text-obsidian transition-colors">Family Care</button>
+          </div>
+        </div>
+
+        <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 reveal"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         7. CONCIERGE WHATSAPP BOOKING STUDIO & SECTOR 70 CLINIC MAP
+         ========================================================================= -->
+    <section id="booking" class="py-20 sm:py-28 bg-ivory border-t hairline-light">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mb-12 reveal">
+          <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-gold-antique mb-3">05 // CONCIERGE BOOKING</p>
+          <h2 class="font-serif text-3xl sm:text-5xl font-normal text-obsidian leading-[1.1]">
+            Reserve Your <span class="italic text-gold-antique">Appointment</span>
+          </h2>
+          <p class="text-sm text-muted mt-3 font-light">
+            Choose your preferred concern and time window—your booking brief opens directly in WhatsApp for quick confirmation.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start reveal">
+          <!-- Left: Interactive Appointment Form (7 cols) -->
+          <div class="lg:col-span-7 bg-porcelain border hairline-light rounded-2xl p-6 sm:p-9 shadow-sm">
+            <form id="booking-form" class="space-y-6" novalidate>
+              <!-- Visit Type Segmented Toggle -->
+              <div>
+                <label class="block font-mono text-[10px] uppercase tracking-[0.18em] text-muted mb-2.5">Visit Type</label>
+                <div class="grid grid-cols-2 p-1 rounded-full border hairline-light bg-ivory">
+                  <button type="button" data-vtype="Routine / Cosmetic Consult" class="vtype-btn py-2.5 px-3 rounded-full text-xs font-semibold bg-sapphire-deep text-porcelain transition-all">
+                    Routine / Cosmetic Consult
+                  </button>
+                  <button type="button" data-vtype="Urgent Toothache / Today" class="vtype-btn py-2.5 px-3 rounded-full text-xs font-semibold text-muted hover:text-obsidian transition-all">
+                    Urgent Toothache / Today
+                  </button>
+                </div>
+              </div>
+
+              <!-- Name & Phone -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="b-name" class="block font-mono text-[10px] uppercase tracking-[0.18em] text-muted mb-2">Patient Full Name *</label>
+                  <input id="b-name" type="text" required placeholder="Enter full name" class="w-full px-4 py-3 rounded-xl border hairline-light bg-white text-sm text-obsidian focus:outline-none focus:border-sapphire-deep" />
+                </div>
+                <div>
+                  <label for="b-phone" class="block font-mono text-[10px] uppercase tracking-[0.18em] text-muted mb-2">Phone Number *</label>
+                  <input id="b-phone" type="tel" required placeholder="10-digit mobile" class="w-full px-4 py-3 rounded-xl border hairline-light bg-white text-sm text-obsidian focus:outline-none focus:border-sapphire-deep" />
+                </div>
+              </div>
+
+              <!-- Treatment / Concern Dropdown -->
+              <div>
+                <label for="b-concern" class="block font-mono text-[10px] uppercase tracking-[0.18em] text-muted mb-2">Treatment / Dental Concern</label>
+                <select id="b-concern" class="w-full px-4 py-3 rounded-xl border hairline-light bg-white text-sm text-obsidian focus:outline-none focus:border-sapphire-deep">
+                  <option value="Toothache & Root Canal (Single-Sitting Rotary RCT)">Toothache &amp; Root Canal (Single-Sitting Rotary RCT)</option>
+                  <option value="Missing Teeth & Implants (Titanium Implants & Crowns)">Missing Teeth &amp; Implants (Titanium Implants &amp; Crowns)</option>
+                  <option value="Crooked Teeth & Aligners (Clear Aligners & Ceramic Braces)">Crooked Teeth &amp; Aligners (Clear Aligners &amp; Ceramic Braces)</option>
+                  <option value="Yellow / Chipped Smile (Porcelain Veneers & Laser Whitening)">Yellow / Chipped Smile (Porcelain Veneers &amp; Laser Whitening)</option>
+                  <option value="Wisdom Tooth & Gum Care (Painless Extraction & Laser Scaling)">Wisdom Tooth &amp; Gum Care (Painless Extraction &amp; Laser Scaling)</option>
+                  <option value="Family & Kids Dentistry (Preventive Checkups & Sealants)">Family &amp; Kids Dentistry (Preventive Checkups &amp; Sealants)</option>
+                </select>
+              </div>
+
+              <!-- Preferred Time Window Pills -->
+              <div>
+                <label class="block font-mono text-[10px] uppercase tracking-[0.18em] text-muted mb-2.5">Preferred Time Window</label>
+                <div class="grid grid-cols-2 gap-2.5">
+                  <button type="button" data-slot="Early Morning · 8–11 AM" class="slot-btn py-2.5 px-3 rounded-xl border hairline-light bg-white text-xs font-medium text-muted hover:border-obsidian transition-all">Early Morning &middot; 8–11 AM</button>
+                  <button type="button" data-slot="Midday · 11 AM–4 PM" class="slot-btn py-2.5 px-3 rounded-xl border hairline-light bg-white text-xs font-medium text-muted hover:border-obsidian transition-all">Midday &middot; 11 AM–4 PM</button>
+                  <button type="button" data-slot="Evening · 4–7 PM" class="slot-btn py-2.5 px-3 rounded-xl border border-sapphire-deep bg-sapphire-deep text-xs font-medium text-porcelain transition-all">Evening &middot; 4–7 PM</button>
+                  <button type="button" data-slot="Late Evening · 7–10 PM" class="slot-btn py-2.5 px-3 rounded-xl border hairline-light bg-white text-xs font-medium text-muted hover:border-obsidian transition-all">Late Evening &middot; 7–10 PM</button>
+                </div>
+              </div>
+
+              <!-- Optional Note -->
+              <div>
+                <label for="b-note" class="block font-mono text-[10px] uppercase tracking-[0.18em] text-muted mb-2">Optional Note</label>
+                <input id="b-note" type="text" placeholder="e.g. Sensitivity in lower right molar, prefer Sunday" class="w-full px-4 py-3 rounded-xl border hairline-light bg-white text-sm text-obsidian focus:outline-none focus:border-sapphire-deep" />
+              </div>
+
+              <div id="b-error" class="hidden text-xs text-red-800 bg-red-50 border border-red-200 rounded-xl px-4 py-3"></div>
+
+              <div class="flex flex-col sm:flex-row gap-3 pt-1">
+                <button
+                  type="submit"
+                  class="flex-1 inline-flex items-center justify-center gap-2.5 bg-sapphire-deep hover:bg-gold-champagne hover:text-sapphire-deep text-porcelain text-xs font-semibold uppercase tracking-[0.09em] py-4 px-6 rounded-full transition-all duration-300 shadow-md"
+                >
+                  <span>Confirm Slot via WhatsApp</span>
+                  <span>&rarr;</span>
+                </button>
+                <a
+                  href="tel:+919990077108"
+                  class="inline-flex items-center justify-center gap-2 border hairline-light hover:border-obsidian bg-white text-obsidian font-mono text-xs py-4 px-6 rounded-full transition-colors"
+                >
+                  Call 099900 77108
+                </a>
+              </div>
+
+              <div id="b-confirm" class="hidden rounded-xl bg-ivory border hairline-light p-4 text-xs space-y-1.5">
+                <p class="font-mono text-[10px] uppercase tracking-[0.16em] text-gold-antique font-semibold">WhatsApp Booking Ready</p>
+                <p id="b-summary" class="text-muted"></p>
+                <a id="b-wa-direct" href="#" target="_blank" rel="noopener noreferrer" class="inline-block font-semibold text-sapphire-deep underline underline-offset-4 pt-1">
+                  Open WhatsApp Again &rarr;
+                </a>
+              </div>
+            </form>
+          </div>
+
+          <!-- Right: Visit, Hours & Map Card (5 cols) -->
+          <div id="visit" class="lg:col-span-5 space-y-6">
+            <div class="bg-sapphire-deep text-porcelain rounded-2xl p-6 sm:p-8 border hairline-dark space-y-6">
+              <div>
+                <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-gold-champagne mb-2">Clinic Address</p>
+                <p class="font-serif text-xl text-porcelain leading-snug">Manavya Dental Clinic</p>
+                <p class="text-sm text-porcelain/80 font-light mt-1">
+                  BH 45, Sector 70, Basi Bahuddin Nagar,<br />Noida, Uttar Pradesh
+                </p>
+              </div>
+
+              <!-- Structured Hours Table -->
+              <div class="pt-5 border-t hairline-dark">
+                <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-gold-champagne mb-3">Operating Hours</p>
+                <div class="space-y-2.5 text-sm">
+                  <div class="flex items-center justify-between py-2 px-3 rounded-lg bg-sapphire-slate/80 border hairline-dark">
+                    <span class="text-porcelain/80">Tuesday – Sunday</span>
+                    <span class="font-mono text-xs text-gold-champagne font-medium">8:00 AM – 10:00 PM</span>
+                  </div>
+                  <div class="flex items-center justify-between py-2 px-3 rounded-lg bg-sapphire-slate/40 border hairline-dark">
+                    <span class="text-porcelain/75">Monday</span>
+                    <span class="font-mono text-xs text-porcelain/90">10:00 AM – 2:00 PM</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t hairline-dark flex flex-wrap items-center justify-between gap-3">
+                <a href="tel:+919990077108" class="font-mono text-sm text-porcelain hover:text-gold-champagne transition-colors">
+                  099900 77108
+                </a>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Manavya+Dental+Clinic,+BH+45,+Sector+70,+Basi+Bahuddin+Nagar,+Noida"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="font-mono text-[11px] uppercase tracking-[0.14em] text-gold-champagne hover:text-porcelain underline underline-offset-4"
+                >
+                  Google Maps Directions &nearr;
+                </a>
+              </div>
+            </div>
+
+            <!-- Embedded Google Maps Iframe -->
+            <div class="rounded-2xl overflow-hidden border hairline-light bg-porcelain h-[270px] shadow-sm">
+              <iframe
+                title="Manavya Dental Clinic — BH 45, Sector 70, Basi Bahuddin Nagar, Noida"
+                src="https://maps.google.com/maps?q=BH+45,+Sector+70,+Basi+Bahuddin+Nagar,+Noida&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                class="w-full h-full border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         8. INTERACTIVE DENTAL FAQ ACCORDION
+         ========================================================================= -->
+    <section class="py-20 sm:py-24 bg-porcelain border-t hairline-light">
+      <div class="max-w-4xl mx-auto px-5 sm:px-8 reveal">
+        <div class="text-center mb-12">
+          <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-gold-antique mb-3">06 // COMMON QUESTIONS</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-normal text-obsidian">
+            Everything to Know Before Your Visit
+          </h2>
+        </div>
+
+        <div id="faq-list" class="divide-y hairline-light border-y hairline-light"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       9. LUXURY EDITORIAL FOOTER
+       ========================================================================= -->
+  <footer class="bg-sapphire-deep text-porcelain/80 pt-16 pb-12 border-t hairline-dark">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b hairline-dark">
+        <div class="md:col-span-5">
+          <p class="font-serif text-2xl tracking-[0.14em] text-porcelain font-semibold">MANAVYA</p>
+          <p class="font-mono text-[10px] uppercase tracking-[0.22em] text-gold-champagne mt-1 mb-4">DENTAL CLINIC &middot; SECTOR 70, NOIDA</p>
+          <p class="text-xs text-porcelain/70 leading-relaxed max-w-sm font-light">
+            BH 45, Sector 70, Basi Bahuddin Nagar, Noida, Uttar Pradesh<br />
+            Phone &amp; WhatsApp: <a href="tel:+919990077108" class="font-mono text-gold-champagne hover:underline">099900 77108</a>
+          </p>
+        </div>
+
+        <div class="md:col-span-3 text-xs space-y-2.5">
+          <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-porcelain/50 mb-3">Quick Links</p>
+          <ul class="space-y-2 font-light">
+            <li><a href="#treatments" class="hover:text-gold-champagne transition-colors">Signature Treatments</a></li>
+            <li><a href="#concern-finder" class="hover:text-gold-champagne transition-colors">Smile &amp; Concern Concierge</a></li>
+            <li><a href="#sterility" class="hover:text-gold-champagne transition-colors">Sterility &amp; Comfort</a></li>
+            <li><a href="#reviews" class="hover:text-gold-champagne transition-colors">Patient Reviews (507+)</a></li>
+            <li><a href="#booking" class="hover:text-gold-champagne transition-colors">Reserve Appointment</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 text-xs space-y-2 font-light">
+          <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-porcelain/50 mb-3">Clinic Hours</p>
+          <p>Tuesday – Sunday: 8:00 AM – 10:00 PM</p>
+          <p>Monday: 10:00 AM – 2:00 PM</p>
+          <p class="text-porcelain/55 pt-2">Experienced BDS &amp; MDS Specialists &bull; 507+ Google Reviews</p>
+        </div>
+      </div>
+
+      <div class="pt-7 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] font-mono text-porcelain/50">
+        <p>&copy; 2026 MANAVYA DENTAL CLINIC &middot; SECTOR 70, NOIDA</p>
+        <p>CLASS-B AUTOCLAVE STERILE PROTOCOL</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile-Only Fixed Bottom Action Bar -->
+  <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-porcelain/95 backdrop-blur-md border-t hairline-light px-4 py-3 grid grid-cols-2 gap-3 shadow-2xl">
+    <a
+      href="tel:+919990077108"
+      class="inline-flex items-center justify-center gap-2 border hairline-light bg-white text-obsidian font-mono text-xs font-medium py-3 rounded-full"
+    >
+      Call Clinic
+    </a>
+    <a
+      href="https://wa.me/919990077108?text=Hello%20Manavya%20Dental%20Clinic%2C%20I%20would%20like%20to%20book%20a%20dental%20appointment."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="inline-flex items-center justify-center gap-2 bg-sapphire-deep text-gold-champagne text-xs font-semibold uppercase tracking-[0.06em] py-3 rounded-full"
+    >
+      Book on WhatsApp
+    </a>
+  </div>
+
+  <!-- =========================================================================
+       INTERACTIVE SCRIPTS
+       ========================================================================= -->
+  <script>
+    const CLINIC_WA = '919990077108';
+
+    /* -------------------------------------------------------------------------
+       1. Header Scroll & Mobile Drawer
+       ------------------------------------------------------------------------- */
+    const siteHeader = document.getElementById('site-header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 28) siteHeader.classList.add('scrolled');
+      else siteHeader.classList.remove('scrolled');
+    }, { passive: true });
+
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    const burgerOpen = document.getElementById('burger-open');
+    const burgerClose = document.getElementById('burger-close');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const open = !mobileDrawer.classList.contains('hidden');
+      mobileDrawer.classList.toggle('hidden');
+      burgerOpen.classList.toggle('hidden');
+      burgerClose.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(!open));
+    });
+
+    document.querySelectorAll('.mobile-link').forEach((el) => {
+      el.addEventListener('click', () => {
+        mobileDrawer.classList.add('hidden');
+        burgerOpen.classList.remove('hidden');
+        burgerClose.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    /* -------------------------------------------------------------------------
+       2. Live IST Status Indicator (Mon 10–14, Tue–Sun 8–22)
+       ------------------------------------------------------------------------- */
+    function updateISTStatus() {
+      try {
+        const parts = new Intl.DateTimeFormat('en-US', {
+          timeZone: 'Asia/Kolkata',
+          weekday: 'short',
+          hour: 'numeric',
+          hour12: false,
+        }).formatToParts(new Date());
+
+        const day = parts.find((p) => p.type === 'weekday')?.value || 'Tue';
+        const hour = parseInt(parts.find((p) => p.type === 'hour')?.value || '12', 10);
+
+        let isOpen = false;
+        let text = 'Closed · Opens 8 AM';
+
+        if (day === 'Mon') {
+          if (hour >= 10 && hour < 14) {
+            isOpen = true;
+            text = 'Open Now · Until 2 PM';
+          } else {
+            text = hour < 10 ? 'Closed · Opens 10 AM' : 'Closed · Opens 8 AM Tue';
+          }
+        } else {
+          if (hour >= 8 && hour < 22) {
+            isOpen = true;
+            text = 'Open Now · Until 10 PM';
+          } else {
+            text = day === 'Sun' && hour >= 22 ? 'Closed · Opens 10 AM Mon' : 'Closed · Opens 8 AM';
+          }
+        }
+
+        ['ist-text', 'mobile-ist-text'].forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = text;
+        });
+
+        ['ist-dot', 'mobile-ist-dot'].forEach((id) => {
+          const dot = document.getElementById(id);
+          if (!dot) return;
+          dot.className = isOpen
+            ? 'w-2 h-2 rounded-full bg-emerald-500 animate-pulse'
+            : 'w-2 h-2 rounded-full bg-amber-500';
+        });
+      } catch (e) {
+        // Default HTML fallback stays visible
+      }
+    }
+    updateISTStatus();
+
+    /* -------------------------------------------------------------------------
+       3. Interactive "Smile & Concern Concierge"
+       ------------------------------------------------------------------------- */
+    const CONCERNS = [
+      {
+        id: 'rct',
+        code: 'CONCERN 01 // ENDODONTICS',
+        shortTitle: 'Toothache & Root Canal',
+        subtitle: 'Single-Sitting Rotary RCT',
+        selectValue: 'Toothache & Root Canal (Single-Sitting Rotary RCT)',
+        approach: 'Digital X-ray diagnosis followed by precision rotary root canal therapy to gently clean infected canals, seal the tooth, and protect it with a natural-looking ceramic or zirconia crown.',
+        comfort: 'Topical numbing gel applied prior to gentle local anesthesia, with unhurried pacing so you feel pressure-free comfort throughout.',
+        duration: '1–2 Visits (45–60 mins)',
+        symptoms: ['Throbbing toothache or night pain', 'Lingering hot/cold sensitivity', 'Pain while biting or chewing'],
+        icon: '<path d="M12 4C9.5 4 7 5.2 6.6 8.2C6.2 11.2 7.8 14 8.7 17.5C9.1 19 10 19.5 10.6 19.2C11.2 18.9 11.5 16.8 12 16.8C12.5 16.8 12.8 18.9 13.4 19.2C14 19.5 14.9 19 15.3 17.5C16.2 14 17.8 11.2 17.4 8.2C17 5.2 14.5 4 12 4Z"/><path d="M12 8v5"/>',
+      },
+      {
+        id: 'implants',
+        code: 'CONCERN 02 // IMPLANTOLOGY',
+        shortTitle: 'Missing Teeth & Implants',
+        subtitle: 'Titanium Implants & Crowns',
+        selectValue: 'Missing Teeth & Implants (Titanium Implants & Crowns)',
+        approach: 'Precision placement of biocompatible titanium dental implants that act as artificial roots, topped with custom-shaded zirconia crowns for permanent chewing strength.',
+        comfort: 'Minimally invasive placement under effective local anesthesia with clear post-care guidance for smooth recovery.',
+        duration: '2 Phases (Placement + Final Crown)',
+        symptoms: ['Single or multiple missing teeth', 'Loose dentures or shifting bite', 'Difficulty chewing comfortably'],
+        icon: '<path d="M8 5h8l-1 5H9L8 5z"/><path d="M10 10v9l2 2 2-2v-9"/><path d="M9.5 13h5M9.5 16h5"/>',
+      },
+      {
+        id: 'aligners',
+        code: 'CONCERN 03 // ORTHODONTICS',
+        shortTitle: 'Crooked Teeth & Aligners',
+        subtitle: 'Clear Aligners & Ceramic Braces',
+        selectValue: 'Crooked Teeth & Aligners (Clear Aligners & Ceramic Braces)',
+        approach: 'Customized clear aligner trays or aesthetic ceramic braces designed around your facial profile to gradually guide teeth into balanced, healthy alignment.',
+        comfort: 'Smooth, removable clear trays with no metal brackets—easy to brush, floss, and wear through workdays and social events.',
+        duration: '6 – 14 Months (Monthly Check-ins)',
+        symptoms: ['Crowded or overlapping teeth', 'Visible gaps between front teeth', 'Overbite or uneven bite alignment'],
+        icon: '<rect x="4" y="8" width="16" height="8" rx="4"/><path d="M9 8v8M15 8v8"/>',
+      },
+      {
+        id: 'cosmetic',
+        code: 'CONCERN 04 // COSMETIC STUDIO',
+        shortTitle: 'Yellow / Chipped Smile',
+        subtitle: 'Porcelain Veneers & Laser Whitening',
+        selectValue: 'Yellow / Chipped Smile (Porcelain Veneers & Laser Whitening)',
+        approach: 'Conservative smile design combining in-clinic laser whitening, composite edge bonding, or ultra-thin porcelain veneers tailored to your natural enamel shade.',
+        comfort: 'Enamel-safe desensitizing gels and minimal-prep cosmetic techniques for bright, natural-looking results without sensitivity.',
+        duration: '1 – 3 Visits',
+        symptoms: ['Coffee/tea staining or dull enamel', 'Chipped or worn front tooth edges', 'Uneven tooth shape or small gaps'],
+        icon: '<path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2L12 3z"/>',
+      },
+      {
+        id: 'wisdom',
+        code: 'CONCERN 05 // ORAL SURGERY & GUMS',
+        shortTitle: 'Wisdom Tooth & Gum Care',
+        subtitle: 'Painless Extraction & Laser Scaling',
+        selectValue: 'Wisdom Tooth & Gum Care (Painless Extraction & Laser Scaling)',
+        approach: 'Atraumatic wisdom tooth removal and gentle ultrasonic scaling/polishing to resolve bleeding gums, tartar buildup, and impacted molar discomfort.',
+        comfort: 'Thorough local numbing, gentle tissue handling, and clear recovery instructions to minimize post-visit swelling.',
+        duration: 'Single Visit (30–45 mins)',
+        symptoms: ['Jaw ache near back wisdom teeth', 'Bleeding or swollen gums while brushing', 'Persistent bad breath or tartar'],
+        icon: '<path d="M12 21c4.5-2.5 7-6.5 7-11V5l-7-2-7 2v5c0 4.5 2.5 8.5 7 11z"/>',
+      },
+      {
+        id: 'family',
+        code: 'CONCERN 06 // PREVENTIVE CARE',
+        shortTitle: 'Family & Kids Dentistry',
+        subtitle: 'Preventive Checkups & Sealants',
+        selectValue: 'Family & Kids Dentistry (Preventive Checkups & Sealants)',
+        approach: 'Routine 6-month checkups, tooth-colored fillings, fluoride protection, and pit-and-fissure sealants tailored for children, parents, and senior family members.',
+        comfort: 'Warm, patient-first communication that helps kids and first-time visitors build lifelong confidence at the dentist.',
+        duration: '30-Minute Routine Visit',
+        symptoms: ['Routine 6-month dental checkup', 'Early childhood cavity prevention', 'Senior dental & denture maintenance'],
+        icon: '<circle cx="9" cy="8" r="3"/><circle cx="16" cy="9" r="2.5"/><path d="M4 19c0-3 2.2-5 5-5s5 2 5 5"/><path d="M14 19c0-2.2 1.6-4 3.5-4s3.5 1.8 3.5 4"/>',
+      },
+    ];
+
+    let activeConcernId = 'rct';
+    const concernCardsEl = document.getElementById('concern-cards');
+    const concernDossier = document.getElementById('concern-dossier');
+    const dosCode = document.getElementById('dos-code');
+    const dosTitle = document.getElementById('dos-title');
+    const dosApproach = document.getElementById('dos-approach');
+    const dosComfort = document.getElementById('dos-comfort');
+    const dosDuration = document.getElementById('dos-duration');
+    const dosSymptoms = document.getElementById('dos-symptoms');
+    const dosBookBtn = document.getElementById('dos-book-btn');
+
+    function renderConcern(id) {
+      activeConcernId = id;
+      const item = CONCERNS.find((c) => c.id === id) || CONCERNS[0];
+
+      concernCardsEl.innerHTML = CONCERNS.map((c) => {
+        const active = c.id === id;
+        return `
+          <button
+            type="button"
+            data-cid="${c.id}"
+            class="w-full text-left p-4 rounded-xl border transition-all flex items-center gap-4 ${
+              active
+                ? 'bg-sapphire-slate border-gold-champagne text-porcelain shadow-lg'
+                : 'bg-sapphire-deep/60 border-porcelain/12 text-porcelain/75 hover:border-gold-champagne/50 hover:text-porcelain'
+            }"
+          >
+            <span class="w-10 h-10 rounded-full shrink-0 flex items-center justify-center border ${
+              active ? 'bg-gold-champagne text-sapphire-deep border-gold-champagne' : 'bg-sapphire-slate border-porcelain/15 text-gold-champagne'
+            }">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${c.icon}</svg>
+            </span>
+            <div>
+              <p class="font-serif text-lg leading-snug ${active ? 'text-porcelain' : 'text-porcelain/90'}">${c.shortTitle}</p>
+              <p class="font-mono text-[10px] uppercase tracking-[0.12em] ${active ? 'text-gold-champagne' : 'text-porcelain/50'} mt-0.5">${c.subtitle}</p>
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      concernCardsEl.querySelectorAll('button').forEach((btn) => {
+        btn.addEventListener('click', () => renderConcern(btn.dataset.cid));
+      });
+
+      concernDossier.classList.remove('dossier-fade');
+      void concernDossier.offsetWidth;
+      concernDossier.classList.add('dossier-fade');
+
+      dosCode.textContent = item.code;
+      dosTitle.textContent = item.shortTitle;
+      dosApproach.textContent = item.approach;
+      dosComfort.textContent = item.comfort;
+      dosDuration.textContent = item.duration;
+      dosSymptoms.innerHTML = item.symptoms
+        .map((s) => `<li class="flex items-start gap-2"><span class="text-gold-champagne">&diams;</span><span>${s}</span></li>`)
+        .join('');
+    }
+
+    dosBookBtn.addEventListener('click', () => {
+      const item = CONCERNS.find((c) => c.id === activeConcernId);
+      if (item) {
+        document.getElementById('b-concern').value = item.selectValue;
+      }
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    renderConcern('rct');
+
+    /* -------------------------------------------------------------------------
+       4. Filterable Noida Patient Reviews
+       ------------------------------------------------------------------------- */
+    const REVIEWS = [
+      {
+        cat: 'Painless RCT',
+        name: 'Shruti Saxena',
+        sector: 'Sector 70, Noida',
+        text: 'I was terrified of getting a root canal, but the clinical team here made it completely painless. They explained every step calmly and finished comfortably in a single sitting.',
+      },
+      {
+        cat: 'Implants & Crowns',
+        name: 'Rajeev Malhotra',
+        sector: 'Sector 74, Noida',
+        text: 'Got two dental implants and zirconia crowns done at Manavya. The hygiene standards are spotless—every instrument pouch was opened right in front of me, and the bite feels completely natural.',
+      },
+      {
+        cat: 'Cosmetic & Aligners',
+        name: 'Aayushi Verma',
+        sector: 'Sector 75, Noida',
+        text: 'Started my clear aligners here after comparing three clinics in Noida. Transparent pricing from day one, zero pushy upselling, and being open until 10 PM made evening check-ins effortless.',
+      },
+      {
+        cat: 'Family Care',
+        name: 'Vivek & Pooja Nair',
+        sector: 'Sector 71, Noida',
+        text: 'Our whole family—including our 7-year-old son—visits Manavya Dental Clinic. The doctors are wonderfully patient with children and Sunday timings save us from taking leave.',
+      },
+      {
+        cat: 'Painless RCT',
+        name: 'Deepak Sharma',
+        sector: 'Sector 73, Noida',
+        text: 'Walked in at 8:30 PM with severe wisdom tooth pain. They saw me the same evening, took a digital X-ray, and relieved the pain gently. Truly dependable neighborhood clinic.',
+      },
+      {
+        cat: 'Implants & Crowns',
+        name: 'Meera Joshi',
+        sector: 'Sector 76, Noida',
+        text: 'My mother’s crown and bridge work was handled with remarkable care and patience. Clean studio, courteous staff, and honest diagnosis without unnecessary procedures.',
+      },
+    ];
+
+    const reviewsGrid = document.getElementById('reviews-grid');
+
+    function renderReviews(cat = 'All Stories') {
+      const list = cat === 'All Stories' ? REVIEWS : REVIEWS.filter((r) => r.cat === cat);
+      reviewsGrid.innerHTML = list.map((r) => `
+        <article class="rounded-2xl border hairline-light bg-porcelain p-7 flex flex-col justify-between shadow-2xs">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="text-gold-champagne text-xs tracking-widest" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="font-mono text-[10px] uppercase tracking-[0.12em] px-2.5 py-1 rounded-full bg-ivory text-obsidian">${r.cat}</span>
+            </div>
+            <p class="text-sm text-obsidian/85 font-light leading-relaxed mb-6">&ldquo;${r.text}&rdquo;</p>
+          </div>
+          <div class="pt-4 border-t hairline-light flex items-center justify-between text-xs">
+            <span class="font-semibold text-obsidian">${r.name}</span>
+            <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-muted">${r.sector}</span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    document.querySelectorAll('.rev-tab').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.rev-tab').forEach((t) => {
+          t.className = 'rev-tab px-4 py-2 rounded-full text-xs font-medium border hairline-light bg-porcelain text-muted hover:border-obsidian hover:text-obsidian transition-colors';
+        });
+        tab.className = 'rev-tab px-4 py-2 rounded-full text-xs font-medium border border-sapphire-deep bg-sapphire-deep text-porcelain transition-colors';
+        renderReviews(tab.dataset.cat);
+      });
+    });
+    renderReviews('All Stories');
+
+    /* -------------------------------------------------------------------------
+       5. Concierge WhatsApp Booking Form
+       ------------------------------------------------------------------------- */
+    const bookingState = {
+      visitType: 'Routine / Cosmetic Consult',
+      slot: 'Evening · 4–7 PM',
+    };
+
+    document.querySelectorAll('.vtype-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        bookingState.visitType = btn.dataset.vtype;
+        document.querySelectorAll('.vtype-btn').forEach((b) => {
+          b.className = b === btn
+            ? 'vtype-btn py-2.5 px-3 rounded-full text-xs font-semibold bg-sapphire-deep text-porcelain transition-all'
+            : 'vtype-btn py-2.5 px-3 rounded-full text-xs font-semibold text-muted hover:text-obsidian transition-all';
+        });
+      });
+    });
+
+    document.querySelectorAll('.slot-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        bookingState.slot = btn.dataset.slot;
+        document.querySelectorAll('.slot-btn').forEach((b) => {
+          b.className = b === btn
+            ? 'slot-btn py-2.5 px-3 rounded-xl border border-sapphire-deep bg-sapphire-deep text-xs font-medium text-porcelain transition-all'
+            : 'slot-btn py-2.5 px-3 rounded-xl border hairline-light bg-white text-xs font-medium text-muted hover:border-obsidian transition-all';
+        });
+      });
+    });
+
+    const bookingForm = document.getElementById('booking-form');
+    const bError = document.getElementById('b-error');
+    const bConfirm = document.getElementById('b-confirm');
+    const bSummary = document.getElementById('b-summary');
+    const bWaDirect = document.getElementById('b-wa-direct');
+
+    bookingForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      bError.classList.add('hidden');
+      bConfirm.classList.add('hidden');
+
+      const name = document.getElementById('b-name').value.trim();
+      const phone = document.getElementById('b-phone').value.trim();
+      const concern = document.getElementById('b-concern').value;
+      const note = document.getElementById('b-note').value.trim();
+
+      if (!name || phone.replace(/\D/g, '').length < 10) {
+        bError.textContent = 'Please enter the patient name and a valid 10-digit mobile number.';
+        bError.classList.remove('hidden');
+        return;
+      }
+
+      const lines = [
+        'Hello Manavya Dental Clinic (Sector 70, Noida),',
+        'I would like to request an appointment:',
+        `• Patient Name: ${name}`,
+        `• Phone: ${phone}`,
+        `• Visit Type: ${bookingState.visitType}`,
+        `• Concern: ${concern}`,
+        `• Preferred Window: ${bookingState.slot}`,
+      ];
+      if (note) lines.push(`• Note: ${note}`);
+
+      const waUrl = `https://wa.me/${CLINIC_WA}?text=${encodeURIComponent(lines.join('\n'))}`;
+      bSummary.textContent = `${name} (${phone}) · ${bookingState.visitType} · ${bookingState.slot}`;
+      bWaDirect.href = waUrl;
+      bConfirm.classList.remove('hidden');
+
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+    });
+
+    /* -------------------------------------------------------------------------
+       6. Interactive Dental FAQ Accordion
+       ------------------------------------------------------------------------- */
+    const FAQS = [
+      {
+        q: 'Is a Root Canal Treatment really painless?',
+        a: 'Yes. We apply a gentle topical numbing gel before local anesthesia and use modern rotary endodontic instruments, ensuring the procedure feels calm and virtually pain-free—often completed in a single sitting.',
+      },
+      {
+        q: 'Are you open late evenings and on Sundays?',
+        a: 'Yes. We are open from 8:00 AM to 10:00 PM Tuesday through Sunday, and 10:00 AM to 2:00 PM on Mondays—making it easy for Noida working professionals and families to visit without taking leave.',
+      },
+      {
+        q: 'How do you ensure instrument sterilization and clinic hygiene?',
+        a: 'Every dental instrument goes through a strict 7-step Class-B autoclave sterilization cycle and is sealed in individual sterile indicator pouches that are opened right in front of you.',
+      },
+      {
+        q: 'How long do Dental Implants take from placement to final crown?',
+        a: 'The initial titanium implant placement is a comfortable single-visit procedure. Depending on bone healing, the final custom-shaded zirconia crown is typically fitted after 3 to 4 months (with temporary options available where needed).',
+      },
+      {
+        q: 'Do I need a prior appointment, or are urgent toothache walk-ins seen?',
+        a: 'While booking via WhatsApp or phone helps minimize waiting time, we keep dedicated daily slots for urgent toothaches, swelling, or broken teeth—especially during our extended evening hours.',
+      },
+    ];
+
+    const faqList = document.getElementById('faq-list');
+    faqList.innerHTML = FAQS.map((item, idx) => `
+      <div class="faq-item py-5" data-open="${idx === 0 ? 'true' : 'false'}">
+        <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 text-left group">
+          <span class="font-serif text-lg sm:text-xl text-obsidian group-hover:text-gold-antique transition-colors leading-snug">${item.q}</span>
+          <span class="faq-icon shrink-0 w-7 h-7 rounded-full border hairline-light flex items-center justify-center text-obsidian transition-transform duration-300">+</span>
+        </button>
+        <div class="faq-body">
+          <div class="faq-inner">
+            <p class="pt-3 pr-8 text-sm text-muted font-light leading-relaxed">${item.a}</p>
+          </div>
+        </div>
+      </div>
+    `).join('');
+
+    faqList.querySelectorAll('.faq-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        item.setAttribute('data-open', item.getAttribute('data-open') === 'true' ? 'false' : 'true');
+      });
+    });
+
+    /* -------------------------------------------------------------------------
+       7. Scroll Reveal with Graceful Fallback
+       ------------------------------------------------------------------------- */
+    const reveals = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      reveals.forEach((el) => obs.observe(el));
+    } else {
+      reveals.forEach((el) => el.classList.add('visible'));
+    }
+  </script>
+</body>
+</html>
