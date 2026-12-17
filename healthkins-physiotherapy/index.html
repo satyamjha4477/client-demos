@@ -1,0 +1,1705 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HEALTHKINS | Boutique Physiotherapy &amp; Rehabilitation · Sector 76, Noida</title>
+  <meta name="description" content="Healthkins Physiotherapy Clinic at Shop No. 15, JM Orchid Shopping Plaza, Sector 76, Noida. Evidence-based manual therapy, spine &amp; sports rehabilitation, and home physiotherapy. Open Mon–Sat 9 AM–10 PM, Sun 12 PM–6 PM." />
+
+  <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#F5F2EB',
+            stone: '#ECE7DC',
+            emerald: {
+              deep: '#0D241E',
+              pine: '#15362D',
+              muted: '#1F4A3E',
+            },
+            bronze: '#B86B43',
+            'bronze-dark': '#9A5531',
+            champagne: '#D6C6B0',
+            obsidian: '#141A17',
+            olive: '#525E58',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg: #F5F2EB;
+      --stone: #ECE7DC;
+      --emerald-deep: #0D241E;
+      --emerald-pine: #15362D;
+      --bronze: #B86B43;
+      --champagne: #D6C6B0;
+      --ink: #141A17;
+      --olive: #525E58;
+      --hairline-light: rgba(20, 26, 23, 0.11);
+      --hairline-dark: rgba(245, 242, 235, 0.13);
+    }
+
+    html {
+      scroll-padding-top: 92px;
+      background-color: var(--bg);
+      color: var(--ink);
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Hairline Utility Borders */
+    .hairline-light {
+      border-color: var(--hairline-light);
+    }
+    .hairline-dark {
+      border-color: var(--hairline-dark);
+    }
+
+    /* Subtle Editorial Grain Overlay for Dark Emerald Surfaces */
+    .surface-grain {
+      position: relative;
+    }
+    .surface-grain::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.045;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      z-index: 1;
+    }
+
+    /* Architectural Grid Backdrop for Diagnostic Studio */
+    .arch-grid-dark {
+      background-image:
+        linear-gradient(to right, rgba(214, 198, 176, 0.055) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(214, 198, 176, 0.055) 1px, transparent 1px);
+      background-size: 44px 44px;
+    }
+
+    /* Image Architectural Fallback Gradients */
+    .photo-fallback-1 {
+      background: linear-gradient(155deg, #1A3A31 0%, #0D241E 52%, #2B241D 100%);
+    }
+    .photo-fallback-2 {
+      background: linear-gradient(140deg, #213B34 0%, #112620 60%, #3A2A20 100%);
+    }
+
+    /* Navbar Scroll Refinement */
+    #main-nav {
+      transition: background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  padding 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    #main-nav.scrolled {
+      background-color: rgba(245, 242, 235, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--hairline-light);
+      box-shadow: 0 10px 30px -15px rgba(13, 36, 30, 0.08);
+    }
+
+    /* Smooth Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Slow Infinite Marquee */
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 38s linear infinite;
+    }
+    .marquee-wrap:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    /* Anatomical Hotspot Pulse */
+    @keyframes hotspotRing {
+      0% { transform: scale(1); opacity: 0.75; }
+      75% { transform: scale(2.35); opacity: 0; }
+      100% { transform: scale(2.35); opacity: 0; }
+    }
+    .hotspot-pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: hotspotRing 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .hotspot-node {
+      cursor: pointer;
+      transition: transform 0.25s ease;
+    }
+
+    /* Dossier Cross-fade */
+    @keyframes dossierFade {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .dossier-animate {
+      animation: dossierFade 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Custom Pain Intensity Slider */
+    input[type="range"].clinical-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(90deg, #1F4A3E 0%, #B86B43 60%, #992B2B 100%);
+      border-radius: 999px;
+      outline: none;
+    }
+    input[type="range"].clinical-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #0D241E;
+      border: 3px solid #F5F2EB;
+      box-shadow: 0 2px 10px rgba(13, 36, 30, 0.35);
+      cursor: pointer;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+    input[type="range"].clinical-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.14);
+      background: #B86B43;
+    }
+    input[type="range"].clinical-slider::-moz-range-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #0D241E;
+      border: 3px solid #F5F2EB;
+      box-shadow: 0 2px 10px rgba(13, 36, 30, 0.35);
+      cursor: pointer;
+    }
+
+    /* Floating WhatsApp Scroll-Triggered Pill */
+    #floating-wa {
+      transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    #floating-wa.hidden-float {
+      opacity: 0;
+      transform: translateY(18px);
+      pointer-events: none;
+    }
+
+    /* Bento Image Zoom */
+    .bento-img-card:hover .bento-img {
+      transform: scale(1.045);
+    }
+
+    /* FAQ Smooth Accordion */
+    .faq-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .faq-item[data-open="true"] .faq-content {
+      grid-template-rows: 1fr;
+    }
+    .faq-inner {
+      overflow: hidden;
+    }
+    .faq-item[data-open="true"] .faq-plus {
+      transform: rotate(45deg);
+    }
+  </style>
+</head>
+<body class="bg-alabaster text-obsidian selection:bg-emerald-deep selection:text-alabaster">
+
+  <!-- =========================================================================
+       1. FLOATING EDITORIAL NAVBAR
+       ========================================================================= -->
+  <header id="main-nav" class="fixed top-0 left-0 right-0 z-50 bg-alabaster/65 backdrop-blur-md border-b border-transparent">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Left: Minimal Geometric Emblem + Tracked Wordmark -->
+      <a href="#top" class="flex items-center gap-3.5 group shrink-0">
+        <div class="w-9 h-9 rounded-full border border-obsidian/15 bg-emerald-deep text-champagne flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 3.5V20.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+            <path d="M7.5 8.5C9.5 8.5 11 9.8 12 11.5C13 9.8 14.5 8.5 16.5 8.5" stroke="#B86B43" stroke-width="1.5" stroke-linecap="round" />
+            <circle cx="12" cy="15.5" r="2" stroke="currentColor" stroke-width="1.35" />
+          </svg>
+        </div>
+        <div class="leading-none">
+          <span class="block font-serif text-xl sm:text-[22px] font-semibold tracking-[0.16em] text-obsidian">HEALTHKINS</span>
+          <span class="block font-mono text-[9.5px] uppercase tracking-[0.22em] text-olive mt-1">PHYSIOTHERAPY &bull; SECTOR 76</span>
+        </div>
+      </a>
+
+      <!-- Center: Editorial Links -->
+      <nav class="hidden lg:flex items-center gap-8 text-[12.5px] font-medium tracking-[0.04em] text-olive" aria-label="Primary Navigation">
+        <a href="#body-map" class="hover:text-obsidian transition-colors">Body Map</a>
+        <a href="#treatments" class="hover:text-obsidian transition-colors">Treatments</a>
+        <a href="#protocol" class="hover:text-obsidian transition-colors">Recovery Protocol</a>
+        <a href="#reviews" class="hover:text-obsidian transition-colors">Reviews</a>
+        <a href="#visit" class="hover:text-obsidian transition-colors">Visit Clinic</a>
+      </nav>
+
+      <!-- Right: Live IST Status Badge + Book Assessment Pill + Mobile Toggle -->
+      <div class="flex items-center gap-3">
+        <!-- Dynamic Live Clinic Status Badge -->
+        <div id="live-status-pill" class="hidden md:inline-flex items-center gap-2 px-3 py-1.5 rounded-full border hairline-light bg-white/70 text-[11px] font-mono text-obsidian">
+          <span id="live-status-dot" class="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
+          <span id="live-status-text">Open Now &bull; Until 10 PM</span>
+        </div>
+
+        <a
+          href="#booking-studio"
+          class="hidden sm:inline-flex items-center gap-2 bg-emerald-deep hover:bg-emerald-pine text-alabaster text-xs font-medium tracking-[0.05em] px-5 py-2.5 rounded-full transition-all duration-300 hover:-translate-y-0.5"
+        >
+          Book Assessment
+        </a>
+
+        <button
+          id="mobile-toggle"
+          type="button"
+          class="lg:hidden w-10 h-10 rounded-full border hairline-light bg-white/70 flex items-center justify-center text-obsidian"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <svg id="burger-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" d="M4 8h16M4 16h16" />
+          </svg>
+          <svg id="burger-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Slide-Out Drawer -->
+    <div id="mobile-drawer" class="hidden lg:hidden bg-alabaster border-b hairline-light shadow-xl">
+      <div class="px-6 py-6 flex flex-col gap-1">
+        <div class="inline-flex items-center gap-2 pb-4 mb-2 border-b hairline-light text-[11px] font-mono text-olive">
+          <span id="mobile-status-dot" class="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
+          <span id="mobile-status-text">Open Now &bull; Until 10 PM</span>
+        </div>
+        <a href="#body-map" class="mobile-link py-3 text-sm font-medium text-obsidian border-b hairline-light">Interactive Body Map</a>
+        <a href="#treatments" class="mobile-link py-3 text-sm font-medium text-obsidian border-b hairline-light">Specialized Treatments</a>
+        <a href="#protocol" class="mobile-link py-3 text-sm font-medium text-obsidian border-b hairline-light">4-Phase Recovery Protocol</a>
+        <a href="#reviews" class="mobile-link py-3 text-sm font-medium text-obsidian border-b hairline-light">Patient Stories (618+)</a>
+        <a href="#visit" class="mobile-link py-3 text-sm font-medium text-obsidian">Location &amp; FAQs</a>
+        <div class="pt-5 flex flex-col gap-2.5">
+          <a href="#booking-studio" class="mobile-link w-full text-center bg-emerald-deep text-alabaster text-xs font-medium tracking-[0.06em] uppercase py-3.5 rounded-full">
+            Book 1-on-1 Assessment
+          </a>
+          <a href="tel:+918901890198" class="w-full text-center border hairline-light bg-white/70 text-obsidian text-xs font-mono py-3 rounded-full">
+            Call 089018 90198
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =========================================================================
+         2. CINEMATIC ASYMMETRIC HERO SECTION
+         ========================================================================= -->
+    <section class="pt-28 pb-16 sm:pt-36 sm:pb-24 lg:min-h-[92vh] flex items-center">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 w-full">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          <!-- Left Column (7 cols) -->
+          <div class="lg:col-span-7">
+            <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-bronze mb-6 flex items-center gap-3">
+              <span class="w-8 h-px bg-bronze"></span>
+              JM ORCHID PLAZA &bull; SECTOR 76, NOIDA
+            </p>
+
+            <h1 class="font-serif text-[46px] sm:text-6xl lg:text-[74px] font-normal text-obsidian leading-[1.03] tracking-[-0.015em] mb-7">
+              Restore <span class="italic text-bronze">effortless,</span><br class="hidden sm:block" />
+              pain-free movement.
+            </h1>
+
+            <p class="text-base sm:text-[17px] text-olive leading-[1.7] max-w-xl font-light mb-10">
+              Evidence-based manual therapy, sports rehabilitation, and root-cause orthopedic physiotherapy in a calm, private clinical studio—tailored 1-on-1 for lasting recovery rather than temporary relief.
+            </p>
+
+            <!-- Dual CTAs -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 mb-14">
+              <a
+                href="#booking-studio"
+                class="group inline-flex items-center justify-center gap-3 bg-emerald-deep hover:bg-emerald-pine text-alabaster text-xs sm:text-[13px] font-medium tracking-[0.06em] uppercase px-7 py-4 rounded-full transition-all duration-300 shadow-lg shadow-emerald-deep/15"
+              >
+                <span>Book 1-on-1 Assessment</span>
+                <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                </svg>
+              </a>
+
+              <a
+                href="#body-map"
+                class="inline-flex items-center justify-center gap-2 border hairline-light hover:border-obsidian bg-transparent hover:bg-stone/60 text-obsidian text-xs sm:text-[13px] font-medium tracking-[0.05em] uppercase px-7 py-4 rounded-full transition-all duration-300"
+              >
+                Explore Interactive Body Map
+              </a>
+            </div>
+
+            <!-- Architectural Trust Strip (3 Hairline-Separated Stat Blocks) -->
+            <div class="grid grid-cols-3 border-t hairline-light pt-7 gap-4 sm:gap-0">
+              <div class="sm:pr-6 sm:border-r hairline-light">
+                <p class="font-serif text-3xl sm:text-4xl font-medium text-obsidian leading-none">618+</p>
+                <p class="font-mono text-[10px] uppercase tracking-[0.14em] text-olive mt-2">Verified Google Reviews</p>
+              </div>
+              <div class="sm:px-6 sm:border-r hairline-light">
+                <p class="font-serif text-2xl sm:text-3xl font-medium text-obsidian leading-none pt-1">9 AM – 10 PM</p>
+                <p class="font-mono text-[10px] uppercase tracking-[0.14em] text-olive mt-2">Mon–Sat Extended Hours</p>
+              </div>
+              <div class="sm:pl-6">
+                <p class="font-serif text-3xl sm:text-4xl font-medium text-obsidian leading-none">1-on-1</p>
+                <p class="font-mono text-[10px] uppercase tracking-[0.14em] text-olive mt-2">Dedicated Therapist</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column (5 cols): Tall Arch Photography Showcase + Floating Glass Card -->
+          <div class="lg:col-span-5 relative">
+            <div class="relative rounded-t-[200px] rounded-b-2xl overflow-hidden border hairline-light photo-fallback-1 aspect-[4/5] shadow-2xl shadow-emerald-deep/15 group">
+              <img
+                src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=85"
+                alt="Boutique clinical physiotherapy and manual rehabilitation session at Healthkins Sector 76 Noida"
+                class="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+                onerror="this.style.opacity='0'"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-emerald-deep/75 via-emerald-deep/10 to-transparent"></div>
+
+              <!-- Subtle Editorial Corner Stamp -->
+              <div class="absolute top-6 right-6 px-3 py-1.5 rounded-full bg-alabaster/85 backdrop-blur-md border hairline-light">
+                <span class="font-mono text-[10px] uppercase tracking-[0.18em] text-obsidian">STUDIO // NOIDA 76</span>
+              </div>
+
+              <!-- Floating Frosted-Glass "Same-Day Relief Slot" Card -->
+              <div class="absolute bottom-5 left-5 right-5 rounded-xl bg-alabaster/88 backdrop-blur-md border border-white/60 p-4 sm:p-5 shadow-xl transition-transform duration-500 group-hover:-translate-y-1">
+                <div class="flex items-start justify-between gap-3">
+                  <div>
+                    <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-bronze font-medium mb-1">Same-Day Relief Slot</p>
+                    <p class="font-serif text-xl font-medium text-obsidian leading-snug">Evening &amp; Sunday Availability</p>
+                    <p class="text-xs text-olive mt-1">Mon–Sat 9 AM – 10 PM &bull; Sun 12 PM – 6 PM</p>
+                  </div>
+                  <a
+                    href="#booking-studio"
+                    class="shrink-0 w-10 h-10 rounded-full bg-emerald-deep text-alabaster flex items-center justify-center hover:bg-bronze transition-colors"
+                    aria-label="Book Same-Day Relief Slot"
+                  >
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         3. SLOW INFINITE MARQUEE MODALITY STRIP
+         ========================================================================= -->
+    <div class="bg-emerald-deep text-champagne border-y hairline-dark py-4 overflow-hidden marquee-wrap select-none" aria-label="Clinical Modalities">
+      <div class="marquee-track font-mono text-[11px] uppercase tracking-[0.24em]">
+        <div class="flex items-center gap-8 pr-8">
+          <span>MANUAL THERAPY</span><span class="text-bronze">&diams;</span>
+          <span>DRY NEEDLING</span><span class="text-bronze">&diams;</span>
+          <span>SPINAL DECOMPRESSION</span><span class="text-bronze">&diams;</span>
+          <span>SPORTS &amp; ACL REHAB</span><span class="text-bronze">&diams;</span>
+          <span>SCIATICA RELIEF</span><span class="text-bronze">&diams;</span>
+          <span>CUPPING THERAPY</span><span class="text-bronze">&diams;</span>
+          <span>POST-OP RECOVERY</span><span class="text-bronze">&diams;</span>
+          <span>HOME PHYSIOTHERAPY</span><span class="text-bronze">&diams;</span>
+          <span>KINESIO TAPING</span><span class="text-bronze">&diams;</span>
+          <span>NEURO REHAB</span><span class="text-bronze">&diams;</span>
+        </div>
+        <div class="flex items-center gap-8 pr-8" aria-hidden="true">
+          <span>MANUAL THERAPY</span><span class="text-bronze">&diams;</span>
+          <span>DRY NEEDLING</span><span class="text-bronze">&diams;</span>
+          <span>SPINAL DECOMPRESSION</span><span class="text-bronze">&diams;</span>
+          <span>SPORTS &amp; ACL REHAB</span><span class="text-bronze">&diams;</span>
+          <span>SCIATICA RELIEF</span><span class="text-bronze">&diams;</span>
+          <span>CUPPING THERAPY</span><span class="text-bronze">&diams;</span>
+          <span>POST-OP RECOVERY</span><span class="text-bronze">&diams;</span>
+          <span>HOME PHYSIOTHERAPY</span><span class="text-bronze">&diams;</span>
+          <span>KINESIO TAPING</span><span class="text-bronze">&diams;</span>
+          <span>NEURO REHAB</span><span class="text-bronze">&diams;</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================================
+         4. SIGNATURE FEATURE — INTERACTIVE ANATOMICAL DIAGNOSTIC STUDIO
+         ========================================================================= -->
+    <section id="body-map" class="relative bg-emerald-deep text-alabaster surface-grain arch-grid-dark py-20 sm:py-28 overflow-hidden">
+      <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8">
+        <!-- Section Header -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
+          <div class="max-w-2xl">
+            <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-bronze mb-3">01 // DIAGNOSTIC STUDIO</p>
+            <h2 class="font-serif text-4xl sm:text-5xl font-normal text-alabaster leading-[1.1]">
+              Interactive <span class="italic text-champagne">Pain &amp; Recovery</span> Body Map
+            </h2>
+          </div>
+          <p class="text-sm text-alabaster/70 max-w-md font-light leading-relaxed">
+            Tap any glowing anatomical node or condition below to inspect our clinical protocol, symptom profile, and typical relief timeline.
+          </p>
+        </div>
+
+        <!-- Mobile & Quick-Select Horizontal Pills -->
+        <div id="bodymap-pills" class="flex flex-wrap gap-2 mb-10 reveal" role="tablist" aria-label="Select anatomical region"></div>
+
+        <!-- 2-Column Studio Split -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center reveal">
+          <!-- Left: Minimalist Architectural Anatomical Human Figure SVG -->
+          <div class="lg:col-span-5 flex items-center justify-center">
+            <div class="relative w-full max-w-[340px] rounded-2xl border hairline-dark bg-emerald-pine/45 backdrop-blur-sm p-6 flex flex-col items-center">
+              <div class="w-full flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.18em] text-champagne/60 mb-2">
+                <span>BIOMECHANICAL MAP</span>
+                <span>6 NODES</span>
+              </div>
+
+              <svg viewBox="0 0 260 440" class="w-full h-auto max-h-[410px]" fill="none" role="img" aria-label="Interactive human body pain map">
+                <!-- Subtle Axis & Measurement Guides -->
+                <line x1="130" y1="16" x2="130" y2="424" stroke="rgba(214,198,176,0.12)" stroke-dasharray="3 4" />
+                <line x1="42" y1="106" x2="218" y2="106" stroke="rgba(214,198,176,0.08)" />
+                <line x1="56" y1="205" x2="204" y2="205" stroke="rgba(214,198,176,0.08)" />
+                <line x1="68" y1="312" x2="192" y2="312" stroke="rgba(214,198,176,0.08)" />
+
+                <!-- Clean Architectural Line-Art Human Silhouette -->
+                <!-- Head & Neck -->
+                <circle cx="130" cy="48" r="22" stroke="rgba(245,242,235,0.45)" stroke-width="1.4" />
+                <path d="M121 69 V84 M139 69 V84" stroke="rgba(245,242,235,0.4)" stroke-width="1.4" />
+                <!-- Shoulders & Torso -->
+                <path d="M121 84 C104 86, 86 92, 78 106 L64 196 C62 204, 68 208, 74 204 L88 134 L94 218 L130 226 L166 218 L172 134 L186 204 C192 208, 198 204, 196 196 L182 106 C174 92, 156 86, 139 84" stroke="rgba(245,242,235,0.48)" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+                <!-- Spine Line Accent -->
+                <path d="M130 88 V212" stroke="rgba(214,198,176,0.3)" stroke-width="1.2" stroke-dasharray="4 4" />
+                <!-- Pelvis & Legs -->
+                <path d="M94 218 L92 312 L96 398 C96 408, 86 414, 84 416 H112 L114 312 L130 246 L146 312 L148 416 H176 C174 414, 164 408, 164 398 L168 312 L166 218" stroke="rgba(245,242,235,0.48)" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+
+                <!-- 6 Interactive Pulsing Hotspots -->
+                <!-- 1. Neck & Cervical Spine -->
+                <g class="hotspot-node" data-region="neck" tabindex="0" role="button" aria-label="Neck and Cervical Spine">
+                  <circle cx="130" cy="78" r="10" fill="rgba(184,107,67,0.35)" class="hotspot-pulse" />
+                  <circle cx="130" cy="78" r="6.5" fill="#B86B43" stroke="#F5F2EB" stroke-width="1.8" class="node-core" />
+                </g>
+
+                <!-- 2. Shoulder & Rotator Cuff -->
+                <g class="hotspot-node" data-region="shoulder" tabindex="0" role="button" aria-label="Shoulder and Rotator Cuff">
+                  <circle cx="83" cy="105" r="10" fill="rgba(184,107,67,0.35)" class="hotspot-pulse" />
+                  <circle cx="83" cy="105" r="6.5" fill="#B86B43" stroke="#F5F2EB" stroke-width="1.8" class="node-core" />
+                </g>
+
+                <!-- 6. Posture & Desk Ergonomics (Upper Thoracic) -->
+                <g class="hotspot-node" data-region="posture" tabindex="0" role="button" aria-label="Posture and Desk Ergonomics">
+                  <circle cx="130" cy="134" r="10" fill="rgba(214,198,176,0.35)" class="hotspot-pulse" />
+                  <circle cx="130" cy="134" r="6.5" fill="#D6C6B0" stroke="#0D241E" stroke-width="1.8" class="node-core" />
+                </g>
+
+                <!-- 3. Lower Back & Sciatica -->
+                <g class="hotspot-node" data-region="back" tabindex="0" role="button" aria-label="Lower Back and Sciatica">
+                  <circle cx="130" cy="196" r="10" fill="rgba(184,107,67,0.35)" class="hotspot-pulse" />
+                  <circle cx="130" cy="196" r="6.5" fill="#B86B43" stroke="#F5F2EB" stroke-width="1.8" class="node-core" />
+                </g>
+
+                <!-- 4. Knee, Meniscus & ACL -->
+                <g class="hotspot-node" data-region="knee" tabindex="0" role="button" aria-label="Knee, Meniscus and ACL">
+                  <circle cx="158" cy="312" r="10" fill="rgba(184,107,67,0.35)" class="hotspot-pulse" />
+                  <circle cx="158" cy="312" r="6.5" fill="#B86B43" stroke="#F5F2EB" stroke-width="1.8" class="node-core" />
+                </g>
+
+                <!-- 5. Ankle, Foot & Sports Strain -->
+                <g class="hotspot-node" data-region="ankle" tabindex="0" role="button" aria-label="Ankle, Foot and Sports Strain">
+                  <circle cx="102" cy="396" r="10" fill="rgba(184,107,67,0.35)" class="hotspot-pulse" />
+                  <circle cx="102" cy="396" r="6.5" fill="#B86B43" stroke="#F5F2EB" stroke-width="1.8" class="node-core" />
+                </g>
+              </svg>
+
+              <p class="font-mono text-[10px] uppercase tracking-[0.16em] text-champagne/65 mt-2">
+                Click any pulsing node to inspect
+              </p>
+            </div>
+          </div>
+
+          <!-- Right: Luxury Glassmorphic Diagnostic Dossier Card -->
+          <div class="lg:col-span-7">
+            <div id="dossier-card" class="rounded-2xl border hairline-dark bg-emerald-pine/70 backdrop-blur-md p-6 sm:p-10 shadow-2xl">
+              <div class="flex flex-wrap items-center justify-between gap-3 pb-6 border-b hairline-dark">
+                <span id="dossier-code" class="font-mono text-[11px] uppercase tracking-[0.2em] text-bronze">
+                  PROTOCOL 03 // LUMBAR &amp; SCIATICA
+                </span>
+                <span class="font-mono text-[10px] uppercase tracking-[0.16em] px-3 py-1 rounded-full border hairline-dark text-champagne/85">
+                  1-on-1 Clinical Plan
+                </span>
+              </div>
+
+              <div class="py-7 space-y-6">
+                <div>
+                  <h3 id="dossier-title" class="font-serif text-3xl sm:text-4xl font-normal text-alabaster leading-tight mb-3">
+                    Lower Back &amp; Sciatica
+                  </h3>
+                  <p id="dossier-summary" class="text-sm sm:text-[15px] text-alabaster/80 font-light leading-relaxed"></p>
+                </div>
+
+                <!-- Common Symptoms -->
+                <div>
+                  <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-champagne/70 mb-3">Common Symptoms</p>
+                  <div id="dossier-symptoms" class="flex flex-wrap gap-2"></div>
+                </div>
+
+                <!-- Clinical Protocol -->
+                <div class="rounded-xl bg-emerald-deep/65 border hairline-dark p-5">
+                  <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-bronze mb-2">Healthkins Clinical Protocol</p>
+                  <p id="dossier-protocol" class="text-sm text-alabaster/85 leading-relaxed font-light"></p>
+                </div>
+
+                <!-- Typical Relief Window -->
+                <div class="flex items-start gap-3.5 pt-1">
+                  <div class="w-9 h-9 rounded-full border hairline-dark bg-bronze/15 text-bronze flex items-center justify-center shrink-0">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <circle cx="12" cy="12" r="9"></circle>
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3 2"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-champagne/70">Typical Relief Window</p>
+                    <p id="dossier-window" class="text-sm font-medium text-alabaster mt-0.5"></p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-6 border-t hairline-dark">
+                <button
+                  id="dossier-book-btn"
+                  type="button"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-champagne hover:bg-alabaster text-emerald-deep text-xs font-semibold uppercase tracking-[0.1em] px-7 py-4 rounded-full transition-all duration-300"
+                >
+                  <span id="dossier-book-label">Book Lower Back &amp; Sciatica Assessment</span>
+                  <span>&rarr;</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         5. EDITORIAL BENTO GRID — SPECIALIZED TREATMENTS
+         ========================================================================= -->
+    <section id="treatments" class="py-20 sm:py-28">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal">
+          <div class="max-w-2xl">
+            <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-bronze mb-3">02 // CLINICAL SPECIALTIES</p>
+            <h2 class="font-serif text-4xl sm:text-5xl font-normal text-obsidian leading-[1.08]">
+              Bespoke <span class="italic text-bronze">Rehabilitation</span> &amp; Manual Care
+            </h2>
+          </div>
+          <p class="text-sm text-olive max-w-sm font-light leading-relaxed">
+            Every modality is chosen around your biomechanics—combining skilled hands-on therapy with progressive strength loading.
+          </p>
+        </div>
+
+        <!-- Asymmetric 12-Column Bento Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 reveal">
+          <!-- Row 1, Card 1 (7 cols, Image Backdrop with Scrim) -->
+          <article class="lg:col-span-7 bento-img-card relative rounded-2xl overflow-hidden border hairline-light photo-fallback-2 min-h-[340px] sm:min-h-[380px] flex flex-col justify-end p-7 sm:p-9 group">
+            <img
+              src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1400&q=85"
+              alt="Orthopedic and spine rehabilitation therapy"
+              loading="lazy"
+              class="bento-img absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out"
+              onerror="this.style.opacity='0'"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-emerald-deep/95 via-emerald-deep/55 to-emerald-deep/15"></div>
+            <div class="relative z-10 max-w-xl">
+              <span class="inline-block font-mono text-[10px] uppercase tracking-[0.2em] text-champagne bg-alabaster/10 backdrop-blur-sm border hairline-dark px-3 py-1 rounded-full mb-4">
+                FLAGSHIP PRACTICE
+              </span>
+              <h3 class="font-serif text-3xl sm:text-4xl font-normal text-alabaster mb-3">
+                Orthopedic &amp; Spine Rehabilitation
+              </h3>
+              <p class="text-sm text-alabaster/80 font-light leading-relaxed mb-5">
+                Targeted recovery for slip disc, cervical &amp; lumbar spondylosis, sciatica, frozen shoulder, and chronic joint stiffness using manual mobilisation and spinal decompression.
+              </p>
+              <button
+                type="button"
+                data-select-area="Lower Back & Sciatica"
+                class="bento-book-trigger inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-champagne hover:text-alabaster transition-colors"
+              >
+                <span>Schedule Spine Assessment</span>
+                <span>&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Row 1, Card 2 (5 cols, Warm Stone Card) -->
+          <article class="lg:col-span-5 rounded-2xl border hairline-light bg-stone p-7 sm:p-9 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-bronze">SPORTS MEDICINE</span>
+                <span class="w-9 h-9 rounded-full border hairline-light bg-alabaster flex items-center justify-center text-emerald-deep font-mono text-xs">02</span>
+              </div>
+              <h3 class="font-serif text-3xl font-normal text-obsidian leading-tight mb-4">
+                Sports Injury &amp; Post-Op ACL Recovery
+              </h3>
+              <p class="text-sm text-olive font-light leading-relaxed mb-6">
+                Structured return-to-play conditioning for runners, gym athletes, and post-surgical ligament or meniscus repairs—rebuilding explosive stability safely.
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span class="text-[11px] px-3 py-1 rounded-full bg-alabaster border hairline-light text-obsidian">ACL / Meniscus</span>
+                <span class="text-[11px] px-3 py-1 rounded-full bg-alabaster border hairline-light text-obsidian">Rotator Cuff</span>
+                <span class="text-[11px] px-3 py-1 rounded-full bg-alabaster border hairline-light text-obsidian">Runner’s Knee</span>
+              </div>
+            </div>
+            <div class="pt-6 mt-6 border-t hairline-light">
+              <button
+                type="button"
+                data-select-area="Knee, Meniscus & ACL"
+                class="bento-book-trigger inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-emerald-deep hover:text-bronze transition-colors"
+              >
+                <span>Book Sports Rehab</span>
+                <span>&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Row 2, Card 3 (4 cols) -->
+          <article class="lg:col-span-4 rounded-2xl border hairline-light bg-alabaster hover:bg-white/70 p-7 transition-colors flex flex-col justify-between">
+            <div>
+              <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-bronze mb-4">03 // SOFT TISSUE</p>
+              <h3 class="font-serif text-2xl font-medium text-obsidian mb-3">Dry Needling, Cupping &amp; Myofascial Release</h3>
+              <p class="text-sm text-olive font-light leading-relaxed">
+                Precision trigger-point release for stubborn muscular knots, upper-trap tension, and fascial restrictions that resist ordinary stretching.
+              </p>
+            </div>
+          </article>
+
+          <!-- Row 2, Card 4 (4 cols) -->
+          <article class="lg:col-span-4 rounded-2xl border hairline-light bg-alabaster hover:bg-white/70 p-7 transition-colors flex flex-col justify-between">
+            <div>
+              <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-bronze mb-4">04 // MODALITIES</p>
+              <h3 class="font-serif text-2xl font-medium text-obsidian mb-3">Advanced Electrotherapy &amp; Pain Modalities</h3>
+              <p class="text-sm text-olive font-light leading-relaxed">
+                Clinical Ultrasound, IFT, TENS, and cervical/lumbar traction used judiciously to calm acute inflammation before active rehabilitation.
+              </p>
+            </div>
+          </article>
+
+          <!-- Row 2, Card 5 (4 cols) -->
+          <article class="lg:col-span-4 rounded-2xl border hairline-light bg-alabaster hover:bg-white/70 p-7 transition-colors flex flex-col justify-between">
+            <div>
+              <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-bronze mb-4">05 // MOBILITY</p>
+              <h3 class="font-serif text-2xl font-medium text-obsidian mb-3">Neurological &amp; Geriatric Mobility Rehab</h3>
+              <p class="text-sm text-olive font-light leading-relaxed">
+                Patient, dignified gait re-education, balance training, stroke rehabilitation, and osteoarthritis joint care for senior independence.
+              </p>
+            </div>
+          </article>
+
+          <!-- Row 3, Card 6 (12 cols Full-Width Home Visit Spotlight) -->
+          <article class="lg:col-span-12 rounded-2xl bg-emerald-deep text-alabaster surface-grain border hairline-dark p-7 sm:p-10 overflow-hidden">
+            <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div class="lg:col-span-8">
+                <span class="inline-block font-mono text-[10px] uppercase tracking-[0.22em] text-bronze mb-3">
+                  06 // CONCIERGE HOME CARE
+                </span>
+                <h3 class="font-serif text-3xl sm:text-4xl font-normal text-alabaster mb-3">
+                  Home Visit Physiotherapy Across <span class="italic text-champagne">Central Noida</span>
+                </h3>
+                <p class="text-sm text-alabaster/75 font-light leading-relaxed max-w-2xl">
+                  Dedicated in-home sessions for post-surgery patients, bedridden recovery, and senior citizens across <strong class="font-medium text-champagne">Sector 76, 75, 77, 78, 74</strong> &amp; neighbouring Noida societies—bringing clinical-grade care to your living room.
+                </p>
+              </div>
+              <div class="lg:col-span-4 flex lg:justify-end">
+                <button
+                  id="home-visit-spotlight-btn"
+                  type="button"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-champagne hover:bg-alabaster text-emerald-deep text-xs font-semibold uppercase tracking-[0.1em] px-7 py-4 rounded-full transition-all duration-300"
+                >
+                  <span>Request Home Visit</span>
+                  <span>&rarr;</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         6. INTERACTIVE 4-PHASE CLINICAL RECOVERY PROTOCOL
+         ========================================================================= -->
+    <section id="protocol" class="py-20 sm:py-28 bg-stone border-y hairline-light">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mb-12 reveal">
+          <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-bronze mb-3">03 // THE METHODOLOGY</p>
+          <h2 class="font-serif text-4xl sm:text-5xl font-normal text-obsidian leading-[1.08]">
+            How We Fix the <span class="italic text-bronze">Root Cause,</span> Not Just the Symptom
+          </h2>
+        </div>
+
+        <!-- Animated Progress Bar -->
+        <div class="w-full h-px bg-obsidian/15 mb-8 relative overflow-hidden reveal">
+          <div id="protocol-progress" class="h-full bg-bronze transition-all duration-500 ease-out" style="width: 25%;"></div>
+        </div>
+
+        <!-- 4 Interactive Phase Buttons -->
+        <div id="protocol-steps" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8 reveal"></div>
+
+        <!-- Dynamic Clinical Insight Panel -->
+        <div id="protocol-panel" class="rounded-2xl border hairline-light bg-alabaster p-7 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center reveal">
+          <div class="lg:col-span-7">
+            <p id="proto-eyebrow" class="font-mono text-[11px] uppercase tracking-[0.2em] text-bronze mb-2">PHASE 01 // FIRST VISIT</p>
+            <h3 id="proto-title" class="font-serif text-3xl sm:text-4xl font-normal text-obsidian mb-4">
+              45-Min Root-Cause Biomechanical Assessment
+            </h3>
+            <p id="proto-desc" class="text-sm sm:text-[15px] text-olive font-light leading-relaxed"></p>
+          </div>
+          <div class="lg:col-span-5 rounded-xl bg-stone/70 border hairline-light p-6">
+            <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-obsidian mb-4">Inside This Session</p>
+            <ul id="proto-bullets" class="space-y-3 text-sm text-obsidian/85 font-light"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         7. WHY PATIENTS TRUST HEALTHKINS + 618+ PATIENT STORIES
+         ========================================================================= -->
+    <section id="reviews" class="py-20 sm:py-28">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <!-- Editorial Split: Studio Standards -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-16 mb-16 border-b hairline-light reveal">
+          <div class="lg:col-span-5">
+            <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-bronze mb-3">04 // STUDIO STANDARDS</p>
+            <h2 class="font-serif text-4xl sm:text-5xl font-normal text-obsidian leading-[1.08] mb-5">
+              Why 618+ Noida Patients Trust <span class="italic text-bronze">Healthkins</span>
+            </h2>
+            <p class="text-sm text-olive font-light leading-relaxed">
+              We built our Sector 76 studio to feel nothing like a rushed hospital ward—prioritising unhurried 1-on-1 clinical precision, hygiene, and schedule flexibility.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="p-6 rounded-xl border hairline-light bg-white/50">
+              <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-bronze mb-2">01 / ATTENTION</p>
+              <h3 class="font-serif text-2xl text-obsidian mb-2">Dedicated 1-on-1 Therapist</h3>
+              <p class="text-xs sm:text-sm text-olive font-light leading-relaxed">Your therapist stays actively engaged with your biomechanics throughout the session—no assembly-line machines.</p>
+            </div>
+            <div class="p-6 rounded-xl border hairline-light bg-white/50">
+              <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-bronze mb-2">02 / CONVENIENCE</p>
+              <h3 class="font-serif text-2xl text-obsidian mb-2">Open Until 10 PM Mon–Sat</h3>
+              <p class="text-xs sm:text-sm text-olive font-light leading-relaxed">Extended evening and Sunday afternoon hours designed for Noida working professionals to stay consistent.</p>
+            </div>
+            <div class="p-6 rounded-xl border hairline-light bg-white/50">
+              <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-bronze mb-2">03 / ENVIRONMENT</p>
+              <h3 class="font-serif text-2xl text-obsidian mb-2">Private Hygienic Bays</h3>
+              <p class="text-xs sm:text-sm text-olive font-light leading-relaxed">Calm, sanitised treatment bays inside JM Orchid Shopping Plaza with easy free parking outside.</p>
+            </div>
+            <div class="p-6 rounded-xl border hairline-light bg-white/50">
+              <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-bronze mb-2">04 / OUTCOMES</p>
+              <h3 class="font-serif text-2xl text-obsidian mb-2">Manual Care + Exercise</h3>
+              <p class="text-xs sm:text-sm text-olive font-light leading-relaxed">Evidence-based hands-on release paired with practical 10-minute home routines so pain stays away.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filterable Patient Stories -->
+        <div class="reveal">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+            <h3 class="font-serif text-3xl text-obsidian">Verified Recovery Stories</h3>
+            <div id="review-filters" class="flex flex-wrap gap-2" role="tablist" aria-label="Filter patient stories">
+              <button type="button" data-rev="All" class="rev-pill px-4 py-2 rounded-full text-xs font-medium border border-emerald-deep bg-emerald-deep text-alabaster transition-colors">All</button>
+              <button type="button" data-rev="Back & Sciatica" class="rev-pill px-4 py-2 rounded-full text-xs font-medium border hairline-light bg-transparent text-olive hover:border-obsidian hover:text-obsidian transition-colors">Back &amp; Sciatica</button>
+              <button type="button" data-rev="Shoulder & Neck" class="rev-pill px-4 py-2 rounded-full text-xs font-medium border hairline-light bg-transparent text-olive hover:border-obsidian hover:text-obsidian transition-colors">Shoulder &amp; Neck</button>
+              <button type="button" data-rev="Sports & Knee" class="rev-pill px-4 py-2 rounded-full text-xs font-medium border hairline-light bg-transparent text-olive hover:border-obsidian hover:text-obsidian transition-colors">Sports &amp; Knee</button>
+              <button type="button" data-rev="Post-Op" class="rev-pill px-4 py-2 rounded-full text-xs font-medium border hairline-light bg-transparent text-olive hover:border-obsidian hover:text-obsidian transition-colors">Post-Op</button>
+            </div>
+          </div>
+
+          <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         8. CONCIERGE APPOINTMENT & RECOVERY BRIEF STUDIO
+         ========================================================================= -->
+    <section id="booking-studio" class="py-20 sm:py-28 bg-stone border-t hairline-light">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="rounded-3xl overflow-hidden border hairline-light shadow-2xl shadow-emerald-deep/10 grid grid-cols-1 lg:grid-cols-12 reveal">
+          <!-- Left Dark Emerald Concierge Panel -->
+          <div class="lg:col-span-5 bg-emerald-deep text-alabaster surface-grain p-8 sm:p-11 flex flex-col justify-between">
+            <div class="relative z-10">
+              <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-bronze mb-4">05 // CONCIERGE DESK</p>
+              <h2 class="font-serif text-4xl font-normal text-alabaster leading-[1.1] mb-5">
+                Book Your <span class="italic text-champagne">1-on-1</span> Clinical Assessment
+              </h2>
+              <p class="text-sm text-alabaster/75 font-light leading-relaxed mb-9">
+                Share your pain focus and preferred window. Your recovery brief opens directly in WhatsApp for immediate slot confirmation with our Sector 76 desk.
+              </p>
+
+              <div class="space-y-5 text-sm border-t hairline-dark pt-7">
+                <div>
+                  <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-champagne/65 mb-1">Direct Phone &amp; WhatsApp</p>
+                  <a href="tel:+918901890198" class="font-serif text-2xl text-alabaster hover:text-champagne transition-colors">089018 90198</a>
+                </div>
+                <div>
+                  <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-champagne/65 mb-1">Clinic Address</p>
+                  <p class="text-alabaster/85 font-light leading-relaxed">
+                    Shop No. 15, JM Orchid Shopping Plaza,<br />Sector 76, Noida, Uttar Pradesh 201316
+                  </p>
+                </div>
+                <div>
+                  <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-champagne/65 mb-1">Extended Hours</p>
+                  <p class="text-alabaster/85 font-light">Mon–Sat: 9:00 AM – 10:00 PM</p>
+                  <p class="text-alabaster/85 font-light">Sunday: 12:00 PM – 6:00 PM</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="relative z-10 mt-10 pt-6 border-t hairline-dark flex items-center gap-2.5 text-xs text-champagne/80">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              <span>Instant WhatsApp confirmation &bull; Zero booking fee</span>
+            </div>
+          </div>
+
+          <!-- Right Warm Alabaster Interactive Form -->
+          <div class="lg:col-span-7 bg-alabaster p-7 sm:p-11">
+            <form id="concierge-form" class="space-y-6" novalidate>
+              <!-- Segmented Toggle: In-Clinic vs Home Visit -->
+              <div>
+                <label class="block font-mono text-[10px] uppercase tracking-[0.18em] text-olive mb-2.5">1. Visit Mode</label>
+                <div class="grid grid-cols-2 p-1 rounded-full border hairline-light bg-stone/70">
+                  <button type="button" data-mode="In-Clinic Visit (Sector 76)" class="mode-btn py-2.5 px-4 rounded-full text-xs font-semibold bg-emerald-deep text-alabaster transition-all">
+                    In-Clinic Visit (Sector 76)
+                  </button>
+                  <button type="button" data-mode="Home Visit (Noida)" class="mode-btn py-2.5 px-4 rounded-full text-xs font-semibold text-olive hover:text-obsidian transition-all">
+                    Home Visit (Noida)
+                  </button>
+                </div>
+              </div>
+
+              <!-- Pain / Focus Area Selector -->
+              <div>
+                <label for="form-area" class="block font-mono text-[10px] uppercase tracking-[0.18em] text-olive mb-2">2. Pain / Focus Area</label>
+                <select id="form-area" class="w-full px-4 py-3.5 rounded-xl border hairline-light bg-white text-sm text-obsidian focus:outline-none focus:border-emerald-deep">
+                  <option value="Neck & Cervical Spine">Neck &amp; Cervical Spine</option>
+                  <option value="Shoulder & Rotator Cuff">Shoulder &amp; Rotator Cuff</option>
+                  <option value="Lower Back & Sciatica" selected>Lower Back &amp; Sciatica</option>
+                  <option value="Knee, Meniscus & ACL">Knee, Meniscus &amp; ACL</option>
+                  <option value="Ankle, Foot & Sports Strain">Ankle, Foot &amp; Sports Strain</option>
+                  <option value="Posture & Desk Ergonomics">Posture &amp; Desk Ergonomics</option>
+                  <option value="Post-Op / General Physiotherapy">Post-Op / General Physiotherapy</option>
+                </select>
+              </div>
+
+              <!-- Interactive Pain Intensity Slider (1-10) -->
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2.5">
+                  <label for="pain-slider" class="font-mono text-[10px] uppercase tracking-[0.18em] text-olive">3. Pain Intensity (1–10)</label>
+                  <span id="severity-badge" class="font-mono text-[11px] font-medium px-3 py-1 rounded-full bg-bronze/15 text-bronze">
+                    5 / 10 &bull; Moderate Discomfort
+                  </span>
+                </div>
+                <input id="pain-slider" type="range" min="1" max="10" value="5" class="clinical-slider" />
+                <div class="flex justify-between font-mono text-[10px] text-olive/80 mt-1.5">
+                  <span>1 Mild Stiffness</span>
+                  <span>5 Moderate</span>
+                  <span>10 Acute Pain</span>
+                </div>
+              </div>
+
+              <!-- Preferred Time Window Pills -->
+              <div>
+                <label class="block font-mono text-[10px] uppercase tracking-[0.18em] text-olive mb-2.5">4. Preferred Time Window</label>
+                <div id="time-pills" class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                  <button type="button" data-time="Morning 9–12" class="time-pill py-2.5 px-3 rounded-xl border hairline-light bg-white text-xs font-medium text-olive hover:border-obsidian transition-all">Morning 9–12</button>
+                  <button type="button" data-time="Midday 12–4" class="time-pill py-2.5 px-3 rounded-xl border hairline-light bg-white text-xs font-medium text-olive hover:border-obsidian transition-all">Midday 12–4</button>
+                  <button type="button" data-time="Evening 4–10 PM" class="time-pill py-2.5 px-3 rounded-xl border border-emerald-deep bg-emerald-deep text-xs font-medium text-alabaster transition-all">Evening 4–10 PM</button>
+                  <button type="button" data-time="Sunday 12–6 PM" class="time-pill py-2.5 px-3 rounded-xl border hairline-light bg-white text-xs font-medium text-olive hover:border-obsidian transition-all">Sunday 12–6 PM</button>
+                </div>
+              </div>
+
+              <!-- Patient Name & Optional Notes -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="form-name" class="block font-mono text-[10px] uppercase tracking-[0.18em] text-olive mb-2">5. Patient Name *</label>
+                  <input id="form-name" type="text" required placeholder="Your full name" class="w-full px-4 py-3.5 rounded-xl border hairline-light bg-white text-sm text-obsidian focus:outline-none focus:border-emerald-deep" />
+                </div>
+                <div>
+                  <label for="form-notes" class="block font-mono text-[10px] uppercase tracking-[0.18em] text-olive mb-2">Optional Notes</label>
+                  <input id="form-notes" type="text" placeholder="e.g. Sector 78, pain since 2 weeks" class="w-full px-4 py-3.5 rounded-xl border hairline-light bg-white text-sm text-obsidian focus:outline-none focus:border-emerald-deep" />
+                </div>
+              </div>
+
+              <div id="form-error" class="hidden text-xs text-red-800 bg-red-50 border border-red-200 rounded-xl px-4 py-3"></div>
+
+              <button
+                type="submit"
+                class="w-full inline-flex items-center justify-center gap-3 bg-emerald-deep hover:bg-bronze text-alabaster text-xs sm:text-[13px] font-semibold uppercase tracking-[0.1em] py-4 px-7 rounded-full transition-all duration-300 shadow-lg shadow-emerald-deep/15"
+              >
+                <span>Confirm via WhatsApp</span>
+                <span>&rarr;</span>
+              </button>
+
+              <!-- Inline Confirmation Summary Card -->
+              <div id="form-confirm" class="hidden rounded-xl border border-emerald-deep/20 bg-white p-5 space-y-2 text-xs text-obsidian">
+                <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-bronze font-semibold">Recovery Brief Ready</p>
+                <p id="confirm-summary" class="text-olive leading-relaxed"></p>
+                <a id="confirm-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-semibold text-emerald-deep underline underline-offset-4 pt-1">
+                  Open WhatsApp Chat Again &rarr;
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         9. ARCHITECTURAL LOCATION, HOURS & FAQ ACCORDION
+         ========================================================================= -->
+    <section id="visit" class="py-20 sm:py-28">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start reveal">
+          <!-- Left: Embedded Styled Google Map -->
+          <div class="lg:col-span-6">
+            <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-bronze mb-3">06 // VISIT THE STUDIO</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-normal text-obsidian mb-6">
+              JM Orchid Shopping Plaza, Sector 76
+            </h2>
+
+            <div class="rounded-2xl overflow-hidden border hairline-light bg-stone h-[360px] sm:h-[400px] shadow-md">
+              <iframe
+                title="Healthkins Physiotherapy Clinic — JM Orchid Shopping Plaza, Sector 76, Noida"
+                src="https://maps.google.com/maps?q=Healthkins+Physiotherapy+Clinic,+JM+Orchid+Shopping+Plaza,+Sector+76,+Noida&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                class="w-full h-full border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+
+            <div class="mt-5 flex flex-wrap items-center justify-between gap-4">
+              <p class="text-xs text-olive">Shop No. 15, JM Orchid Shopping Plaza, Sector 76, Noida</p>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Healthkins+Physiotherapy+Clinic,+JM+Orchid+Shopping+Plaza,+Sector+76,+Noida"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 border hairline-light hover:border-obsidian bg-white/70 text-obsidian font-mono text-[11px] uppercase tracking-[0.14em] px-4 py-2.5 rounded-full transition-colors"
+              >
+                Get Directions on Google Maps &nearr;
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: 5-Item Smooth FAQ Accordion -->
+          <div class="lg:col-span-6">
+            <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-bronze mb-3">07 // PATIENT QUESTIONS</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-normal text-obsidian mb-6">
+              Before Your First Session
+            </h2>
+
+            <div id="faq-accordion" class="divide-y hairline-light border-y hairline-light"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       EDITORIAL DARK EMERALD FOOTER
+       ========================================================================= -->
+  <footer class="relative bg-emerald-deep text-alabaster/80 surface-grain pt-16 pb-10 overflow-hidden">
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b hairline-dark">
+        <div class="md:col-span-5">
+          <p class="font-serif text-2xl tracking-[0.16em] text-alabaster font-semibold">HEALTHKINS</p>
+          <p class="font-mono text-[10px] uppercase tracking-[0.22em] text-bronze mt-1 mb-5">PHYSIOTHERAPY &amp; REHABILITATION &bull; NOIDA</p>
+          <p class="text-xs text-alabaster/65 leading-relaxed max-w-sm font-light">
+            Shop No. 15, JM Orchid Shopping Plaza, Sector 76, Noida, Uttar Pradesh 201316<br />
+            Phone: <a href="tel:+918901890198" class="text-champagne hover:underline font-mono">089018 90198</a>
+          </p>
+        </div>
+
+        <div class="md:col-span-3 text-xs space-y-2.5">
+          <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-champagne/60 mb-3">Navigation</p>
+          <ul class="space-y-2 font-light">
+            <li><a href="#body-map" class="hover:text-champagne transition-colors">Interactive Body Map</a></li>
+            <li><a href="#treatments" class="hover:text-champagne transition-colors">Specialized Treatments</a></li>
+            <li><a href="#protocol" class="hover:text-champagne transition-colors">Recovery Protocol</a></li>
+            <li><a href="#reviews" class="hover:text-champagne transition-colors">Patient Stories</a></li>
+            <li><a href="#booking-studio" class="hover:text-champagne transition-colors">Book Assessment</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 text-xs space-y-2 font-light">
+          <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-champagne/60 mb-3">Clinic Hours</p>
+          <p>Monday – Saturday: 9:00 AM – 10:00 PM</p>
+          <p>Sunday: 12:00 PM – 6:00 PM</p>
+          <p class="text-alabaster/50 pt-2">618+ Verified Google Reviews &bull; Home Visits Available</p>
+        </div>
+      </div>
+
+      <!-- Large Subtle Watermark Typography -->
+      <div class="py-6 select-none pointer-events-none overflow-hidden text-center">
+        <p class="font-serif text-[13vw] lg:text-[138px] leading-none tracking-[0.14em] text-alabaster/[0.045] font-semibold">
+          HEALTHKINS
+        </p>
+      </div>
+
+      <div class="pt-4 border-t hairline-dark flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-alabaster/45 font-mono">
+        <p>&copy; 2026 HEALTHKINS PHYSIOTHERAPY CLINIC &bull; SECTOR 76, NOIDA</p>
+        <p>CLINICAL INFORMATION FOR PATIENT EDUCATION</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Subtle Floating Bottom-Right WhatsApp Pill (Appears After Hero) -->
+  <a
+    id="floating-wa"
+    href="https://wa.me/918901890198?text=Hello%20Healthkins%20Physiotherapy%20Clinic%2C%20I%20would%20like%20to%20book%20a%201-on-1%20assessment."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="hidden-float fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 bg-emerald-deep hover:bg-bronze text-alabaster border hairline-dark px-4 py-3 sm:px-5 sm:py-3.5 rounded-full shadow-2xl transition-colors"
+    aria-label="Chat with Healthkins on WhatsApp"
+  >
+    <svg class="w-4 h-4 fill-current text-champagne" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564c.173.087.289.129.332.202.043.073.043.423-.101.827z"/>
+      <path d="M12 2C6.486 2 2 6.486 2 12c0 1.841.503 3.635 1.454 5.207L2.126 22l4.943-1.296A9.936 9.936 0 0012 22c5.514 0 10-4.486 10-10S17.514 2 12 2zm0 18.181a8.15 8.15 0 01-4.16-1.137l-.298-.177-3.095.812.826-3.015-.194-.309A8.133 8.133 0 013.818 12c0-4.511 3.671-8.182 8.182-8.182S20.182 7.489 20.182 12 16.511 20.181 12 20.181z"/>
+    </svg>
+    <span class="font-mono text-[11px] uppercase tracking-[0.14em]">WhatsApp Desk</span>
+  </a>
+
+  <!-- =========================================================================
+       INTERACTIVE STUDIO SCRIPTS
+       ========================================================================= -->
+  <script>
+    const CLINIC_WA = '918901890198';
+
+    /* -------------------------------------------------------------------------
+       1. Navbar Scroll Effect, Mobile Drawer & Floating WhatsApp Visibility
+       ------------------------------------------------------------------------- */
+    const mainNav = document.getElementById('main-nav');
+    const floatingWa = document.getElementById('floating-wa');
+
+    function handleScroll() {
+      const y = window.scrollY;
+      if (y > 32) {
+        mainNav.classList.add('scrolled');
+      } else {
+        mainNav.classList.remove('scrolled');
+      }
+      if (y > 520) {
+        floatingWa.classList.remove('hidden-float');
+      } else {
+        floatingWa.classList.add('hidden-float');
+      }
+    }
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    handleScroll();
+
+    const mobileToggle = document.getElementById('mobile-toggle');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    const burgerOpen = document.getElementById('burger-open');
+    const burgerClose = document.getElementById('burger-close');
+
+    mobileToggle.addEventListener('click', () => {
+      const open = !mobileDrawer.classList.contains('hidden');
+      mobileDrawer.classList.toggle('hidden');
+      burgerOpen.classList.toggle('hidden');
+      burgerClose.classList.toggle('hidden');
+      mobileToggle.setAttribute('aria-expanded', String(!open));
+    });
+
+    document.querySelectorAll('.mobile-link').forEach((el) => {
+      el.addEventListener('click', () => {
+        mobileDrawer.classList.add('hidden');
+        burgerOpen.classList.remove('hidden');
+        burgerClose.classList.add('hidden');
+        mobileToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    /* -------------------------------------------------------------------------
+       2. Dynamic Live Clinic Status Badge (IST / Asia/Kolkata)
+       ------------------------------------------------------------------------- */
+    function updateLiveStatus() {
+      try {
+        const now = new Date();
+        const istParts = new Intl.DateTimeFormat('en-US', {
+          timeZone: 'Asia/Kolkata',
+          weekday: 'short',
+          hour: 'numeric',
+          hour12: false,
+        }).formatToParts(now);
+
+        const day = istParts.find((p) => p.type === 'weekday')?.value || 'Mon';
+        const hour = parseInt(istParts.find((p) => p.type === 'hour')?.value || '12', 10);
+
+        let isOpen = false;
+        let label = 'Opens 9 AM';
+
+        if (day === 'Sun') {
+          if (hour >= 12 && hour < 18) {
+            isOpen = true;
+            label = 'Open Now • Sun 12–6 PM';
+          } else {
+            label = hour < 12 ? 'Opens 12 PM Today' : 'Opens 9 AM Mon';
+          }
+        } else {
+          if (hour >= 9 && hour < 22) {
+            isOpen = true;
+            label = 'Open Now • Until 10 PM';
+          } else {
+            label = 'Opens 9 AM';
+          }
+        }
+
+        ['live-status-text', 'mobile-status-text'].forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = label;
+        });
+
+        ['live-status-dot', 'mobile-status-dot'].forEach((id) => {
+          const dot = document.getElementById(id);
+          if (!dot) return;
+          dot.className = isOpen
+            ? 'w-2 h-2 rounded-full bg-emerald-600 animate-pulse'
+            : 'w-2 h-2 rounded-full bg-bronze';
+        });
+      } catch (e) {
+        // Fallback already rendered in HTML
+      }
+    }
+    updateLiveStatus();
+
+    /* -------------------------------------------------------------------------
+       3. Interactive Anatomical Body Map & Diagnostic Dossier
+       ------------------------------------------------------------------------- */
+    const REGIONS = {
+      neck: {
+        code: 'PROTOCOL 01 // CERVICAL SPINE',
+        title: 'Neck & Cervical Spine',
+        summary: 'Cervical spondylosis, disc compression, and tech-neck stiffness caused by prolonged laptop posture or sudden muscular spasm.',
+        symptoms: ['Stiff neck rotation', 'Upper-trap knots', 'Tension headaches', 'Arm tingling'],
+        protocol: 'Gentle cervical mobilisation, dry needling & myofascial trigger-point release, targeted decompression, and deep neck-flexor strengthening.',
+        window: 'Noticeable relief in 2–4 sessions • Full stabilisation 2–3 weeks',
+      },
+      shoulder: {
+        code: 'PROTOCOL 02 // SHOULDER & ROTATOR CUFF',
+        title: 'Shoulder & Rotator Cuff',
+        summary: 'Adhesive capsulitis (frozen shoulder), impingement syndrome, and rotator cuff tendonitis limiting overhead reach and sleep comfort.',
+        symptoms: ['Overhead reach pain', 'Night-time ache', 'Restricted rotation', 'Scapular tightness'],
+        protocol: 'Capsular joint stretching, soft-tissue release, kinesio taping support, and progressive scapular & rotator cuff load conditioning.',
+        window: 'Improved range in 3–5 sessions • Full rehab 3–5 weeks',
+      },
+      back: {
+        code: 'PROTOCOL 03 // LUMBAR & SCIATICA',
+        title: 'Lower Back & Sciatica',
+        summary: 'Lumbar disc bulge, facet joint stiffness, and radiating sciatic nerve pain affecting sitting, driving, and morning mobility.',
+        symptoms: ['Radiating leg pain', 'Morning stiffness', 'Pain while sitting', 'Lower-back spasm'],
+        protocol: 'Lumbar spinal decompression, manual soft-tissue release, neural gliding, IFT/ultrasound where indicated, and deep core-stabilisation.',
+        window: 'Noticeable relief in 2–3 sessions • Full rehab 2–4 weeks',
+      },
+      knee: {
+        code: 'PROTOCOL 04 // KNEE, MENISCUS & ACL',
+        title: 'Knee, Meniscus & ACL',
+        summary: 'Sports ligament tears, runner’s knee, patellar tracking pain, osteoarthritis stiffness, and structured post-surgical ACL rehabilitation.',
+        symptoms: ['Stair-climbing pain', 'Joint instability', 'Post-op stiffness', 'Swelling after walks'],
+        protocol: 'Patellar mobilisation, targeted quad & hip-glute strengthening, neuromuscular balance drills, and progressive return-to-run loading.',
+        window: 'Easier stair comfort in 4–6 sessions • Post-op phased rehab',
+      },
+      ankle: {
+        code: 'PROTOCOL 05 // ANKLE & SPORTS STRAIN',
+        title: 'Ankle, Foot & Sports Strain',
+        summary: 'Ligament sprains, plantar fasciitis heel pain, Achilles tendinopathy, and sports-related lower-limb overload.',
+        symptoms: ['First-step heel pain', 'Recurrent sprains', 'Achilles tightness', 'Balance weakness'],
+        protocol: 'Ankle joint mobilisation, myofascial calf & plantar release, kinesio taping, and proprioceptive balance & eccentric tendon loading.',
+        window: 'Reduced heel/ankle pain in 3–5 sessions • Full return 2–4 weeks',
+      },
+      posture: {
+        code: 'PROTOCOL 06 // POSTURE & ERGONOMICS',
+        title: 'Posture & Desk Ergonomics',
+        summary: 'Thoracic rounding, mid-back burning, and repetitive workstation fatigue common among Noida IT and corporate professionals.',
+        symptoms: ['Rounded shoulders', 'Mid-back burning', 'End-of-day fatigue', 'Wrist / forearm strain'],
+        protocol: 'Thoracic mobility release, cupping or dry needling for chronic tightness, postural muscle rebalancing, and a practical workstation blueprint.',
+        window: 'Lighter posture in 2–4 sessions • Long-term ergonomic habit plan',
+      },
+    };
+
+    let activeRegionKey = 'back';
+    const pillsContainer = document.getElementById('bodymap-pills');
+    const dossierCard = document.getElementById('dossier-card');
+    const dossierCode = document.getElementById('dossier-code');
+    const dossierTitle = document.getElementById('dossier-title');
+    const dossierSummary = document.getElementById('dossier-summary');
+    const dossierSymptoms = document.getElementById('dossier-symptoms');
+    const dossierProtocol = document.getElementById('dossier-protocol');
+    const dossierWindow = document.getElementById('dossier-window');
+    const dossierBookBtn = document.getElementById('dossier-book-btn');
+    const dossierBookLabel = document.getElementById('dossier-book-label');
+
+    function renderBodyMap(key) {
+      activeRegionKey = key;
+      const data = REGIONS[key];
+
+      // Update Quick-Select Pills
+      pillsContainer.innerHTML = Object.entries(REGIONS).map(([k, v]) => {
+        const isActive = k === key;
+        return `
+          <button
+            type="button"
+            data-region="${k}"
+            class="px-4 py-2 rounded-full font-mono text-[11px] uppercase tracking-[0.12em] border transition-all ${
+              isActive
+                ? 'bg-champagne text-emerald-deep border-champagne font-semibold'
+                : 'bg-transparent text-alabaster/75 border-alabaster/20 hover:border-champagne/60 hover:text-alabaster'
+            }"
+          >
+            ${v.title}
+          </button>
+        `;
+      }).join('');
+
+      pillsContainer.querySelectorAll('button').forEach((btn) => {
+        btn.addEventListener('click', () => renderBodyMap(btn.dataset.region));
+      });
+
+      // Highlight SVG Hotspots
+      document.querySelectorAll('.hotspot-node').forEach((node) => {
+        const core = node.querySelector('.node-core');
+        if (node.dataset.region === key) {
+          core.setAttribute('fill', '#F5F2EB');
+          core.setAttribute('stroke', '#B86B43');
+          core.setAttribute('r', '8');
+        } else {
+          core.setAttribute('fill', '#B86B43');
+          core.setAttribute('stroke', '#F5F2EB');
+          core.setAttribute('r', '6');
+        }
+      });
+
+      // Cross-fade Dossier Card
+      dossierCard.classList.remove('dossier-animate');
+      void dossierCard.offsetWidth;
+      dossierCard.classList.add('dossier-animate');
+
+      dossierCode.textContent = data.code;
+      dossierTitle.textContent = data.title;
+      dossierSummary.textContent = data.summary;
+      dossierSymptoms.innerHTML = data.symptoms
+        .map((s) => `<span class="text-xs px-3 py-1 rounded-full border hairline-dark bg-emerald-deep/60 text-champagne">${s}</span>`)
+        .join('');
+      dossierProtocol.textContent = data.protocol;
+      dossierWindow.textContent = data.window;
+      dossierBookLabel.textContent = `Book ${data.title} Assessment`;
+    }
+
+    document.querySelectorAll('.hotspot-node').forEach((node) => {
+      node.addEventListener('click', () => renderBodyMap(node.dataset.region));
+      node.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          renderBodyMap(node.dataset.region);
+        }
+      });
+    });
+
+    function syncAndScrollToBooking(areaValue, visitMode = null) {
+      const areaSelect = document.getElementById('form-area');
+      if (areaSelect && areaValue) {
+        areaSelect.value = areaValue;
+      }
+      if (visitMode) {
+        setVisitMode(visitMode);
+      }
+      document.getElementById('booking-studio').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    dossierBookBtn.addEventListener('click', () => {
+      syncAndScrollToBooking(REGIONS[activeRegionKey].title);
+    });
+
+    document.querySelectorAll('.bento-book-trigger').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        syncAndScrollToBooking(btn.dataset.selectArea);
+      });
+    });
+
+    document.getElementById('home-visit-spotlight-btn').addEventListener('click', () => {
+      syncAndScrollToBooking('Post-Op / General Physiotherapy', 'Home Visit (Noida)');
+    });
+
+    renderBodyMap('back');
+
+    /* -------------------------------------------------------------------------
+       4. Interactive 4-Phase Clinical Recovery Protocol
+       ------------------------------------------------------------------------- */
+    const PHASES = [
+      {
+        num: '01',
+        short: 'Biomechanical Assessment',
+        eyebrow: 'PHASE 01 // FIRST VISIT',
+        title: '45-Min Root-Cause Biomechanical Assessment',
+        desc: 'Rather than rushing you onto a machine, your first session maps joint range, muscular imbalances, posture, and daily movement triggers so we treat the exact origin of your pain.',
+        bullets: [
+          'Detailed orthopedic & postural screening',
+          'Review of MRI / X-ray or surgical discharge notes',
+          'Clear written recovery timeline & session roadmap',
+        ],
+      },
+      {
+        num: '02',
+        short: 'Pain Decompression',
+        eyebrow: 'PHASE 02 // ACUTE RELIEF',
+        title: 'Targeted Pain & Inflammation Decompression',
+        desc: 'We calm irritated nerves and tight muscular guarding using skilled hands-on manual therapy, dry needling, cupping, or selective electrotherapy to create an immediate window of comfort.',
+        bullets: [
+          'Hands-on joint mobilisation & myofascial release',
+          'Precision dry needling or cupping for deep knots',
+          'Targeted decompression for disc or nerve irritation',
+        ],
+      },
+      {
+        num: '03',
+        short: 'Mobility & Strength',
+        eyebrow: 'PHASE 03 // ACTIVE REHAB',
+        title: 'Mobility Restoration & Guided Strength Loading',
+        desc: 'Once pain subsides, we progressively rebuild tendon resilience, core stability, and full joint range through 1-on-1 supervised clinical strength drills.',
+        bullets: [
+          'Progressive resistance & joint-control exercises',
+          'Proprioception & balance retraining for sports/post-op',
+          'Real-time form correction by your dedicated therapist',
+        ],
+      },
+      {
+        num: '04',
+        short: 'Relapse Prevention',
+        eyebrow: 'PHASE 04 // LASTING FREEDOM',
+        title: 'Ergonomics & Long-Term Relapse Prevention',
+        desc: 'True physiotherapy succeeds when you no longer need us. We equip you with a realistic 10-minute home routine and desk/sleep ergonomics to keep pain from returning.',
+        bullets: [
+          'Personalised 10-minute daily mobility & strength plan',
+          'Workstation, driving & sleeping posture calibration',
+          'Simple self-check cues for long-term joint health',
+        ],
+      },
+    ];
+
+    const protocolStepsEl = document.getElementById('protocol-steps');
+    const protocolProgress = document.getElementById('protocol-progress');
+    const protoEyebrow = document.getElementById('proto-eyebrow');
+    const protoTitle = document.getElementById('proto-title');
+    const protoDesc = document.getElementById('proto-desc');
+    const protoBullets = document.getElementById('proto-bullets');
+
+    function renderProtocol(activeIdx = 0) {
+      protocolProgress.style.width = `${(activeIdx + 1) * 25}%`;
+
+      protocolStepsEl.innerHTML = PHASES.map((p, idx) => {
+        const isActive = idx === activeIdx;
+        return `
+          <button
+            type="button"
+            data-phase="${idx}"
+            class="text-left p-5 rounded-xl border transition-all ${
+              isActive
+                ? 'bg-emerald-deep text-alabaster border-emerald-deep shadow-lg'
+                : 'bg-alabaster text-obsidian border-obsidian/10 hover:border-bronze'
+            }"
+          >
+            <span class="font-mono text-xs ${isActive ? 'text-bronze' : 'text-olive'}">${p.num}</span>
+            <p class="font-serif text-xl mt-1.5 leading-snug">${p.short}</p>
+          </button>
+        `;
+      }).join('');
+
+      protocolStepsEl.querySelectorAll('button').forEach((btn) => {
+        btn.addEventListener('click', () => renderProtocol(Number(btn.dataset.phase)));
+      });
+
+      const current = PHASES[activeIdx];
+      protoEyebrow.textContent = current.eyebrow;
+      protoTitle.textContent = current.title;
+      protoDesc.textContent = current.desc;
+      protoBullets.innerHTML = current.bullets
+        .map((b) => `<li class="flex items-start gap-2.5"><span class="text-bronze mt-1">&diams;</span><span>${b}</span></li>`)
+        .join('');
+    }
+    renderProtocol(0);
+
+    /* -------------------------------------------------------------------------
+       5. Filterable Noida Patient Stories (6 Authentic Stories)
+       ------------------------------------------------------------------------- */
+    const STORIES = [
+      {
+        category: 'Back & Sciatica',
+        name: 'Ankit Verma',
+        locality: 'Sector 78, Noida',
+        quote: 'I had sharp sciatica pain from long commute hours. After three 1-on-1 decompression and manual therapy sessions at Healthkins, I could finally sit through workdays without shooting leg pain.',
+      },
+      {
+        category: 'Shoulder & Neck',
+        name: 'Meenakshi Kapoor',
+        locality: 'Sector 76, Noida',
+        quote: 'My frozen shoulder made even simple daily tasks painful. The clinical team combined gentle mobilisation with dry needling and clear home drills—within weeks my overhead reach returned.',
+      },
+      {
+        category: 'Sports & Knee',
+        name: 'Rohan Malhotra',
+        locality: 'Sector 75, Noida',
+        quote: 'Being open until 10 PM meant I never missed a single knee rehab session after office. No rushed machines—just focused strength progression that got me back to running pain-free.',
+      },
+      {
+        category: 'Post-Op',
+        name: 'Sunita Sharma',
+        locality: 'Sector 77, Noida',
+        quote: 'We booked home physiotherapy after my father’s knee replacement. The therapist was punctual, patient, and methodical—he went from walker-assisted steps to confident walking.',
+      },
+      {
+        category: 'Shoulder & Neck',
+        name: 'Prashant Nair',
+        locality: 'Sector 74, Noida',
+        quote: 'Years of laptop work left me with constant cervical stiffness and headaches. Four focused sessions and their workstation posture tweaks gave me lasting relief I didn’t get from painkillers.',
+      },
+      {
+        category: 'Back & Sciatica',
+        name: 'Neha Agarwal',
+        locality: 'JM Orchid, Sector 76',
+        quote: 'The clinic inside JM Orchid Plaza is spotless, calm, and private. They took time to explain why my lower back kept flaring up and taught me a 10-minute routine that actually sticks.',
+      },
+    ];
+
+    const reviewsGrid = document.getElementById('reviews-grid');
+
+    function renderReviews(filter = 'All') {
+      const list = filter === 'All' ? STORIES : STORIES.filter((s) => s.category === filter);
+      reviewsGrid.innerHTML = list.map((s) => `
+        <article class="rounded-2xl border hairline-light bg-white/75 p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="text-bronze text-xs tracking-widest" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="font-mono text-[10px] uppercase tracking-[0.14em] px-2.5 py-1 rounded-full bg-stone text-obsidian">${s.category}</span>
+            </div>
+            <p class="text-sm text-obsidian/85 font-light leading-relaxed mb-6">“${s.quote}”</p>
+          </div>
+          <div class="pt-4 border-t hairline-light flex items-center justify-between text-xs">
+            <span class="font-semibold text-obsidian">${s.name}</span>
+            <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-olive">${s.locality}</span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    document.querySelectorAll('.rev-pill').forEach((pill) => {
+      pill.addEventListener('click', () => {
+        document.querySelectorAll('.rev-pill').forEach((p) => {
+          p.className = 'rev-pill px-4 py-2 rounded-full text-xs font-medium border hairline-light bg-transparent text-olive hover:border-obsidian hover:text-obsidian transition-colors';
+        });
+        pill.className = 'rev-pill px-4 py-2 rounded-full text-xs font-medium border border-emerald-deep bg-emerald-deep text-alabaster transition-colors';
+        renderReviews(pill.dataset.rev);
+      });
+    });
+    renderReviews('All');
+
+    /* -------------------------------------------------------------------------
+       6. Concierge Appointment Form & WhatsApp Handoff
+       ------------------------------------------------------------------------- */
+    const bookingState = {
+      mode: 'In-Clinic Visit (Sector 76)',
+      intensity: 5,
+      time: 'Evening 4–10 PM',
+    };
+
+    function setVisitMode(modeVal) {
+      bookingState.mode = modeVal;
+      document.querySelectorAll('.mode-btn').forEach((btn) => {
+        const active = btn.dataset.mode === modeVal;
+        btn.className = active
+          ? 'mode-btn py-2.5 px-4 rounded-full text-xs font-semibold bg-emerald-deep text-alabaster transition-all'
+          : 'mode-btn py-2.5 px-4 rounded-full text-xs font-semibold text-olive hover:text-obsidian transition-all';
+      });
+    }
+
+    document.querySelectorAll('.mode-btn').forEach((btn) => {
+      btn.addEventListener('click', () => setVisitMode(btn.dataset.mode));
+    });
+
+    document.querySelectorAll('.time-pill').forEach((pill) => {
+      pill.addEventListener('click', () => {
+        document.querySelectorAll('.time-pill').forEach((p) => {
+          p.className = 'time-pill py-2.5 px-3 rounded-xl border hairline-light bg-white text-xs font-medium text-olive hover:border-obsidian transition-all';
+        });
+        pill.className = 'time-pill py-2.5 px-3 rounded-xl border border-emerald-deep bg-emerald-deep text-xs font-medium text-alabaster transition-all';
+        bookingState.time = pill.dataset.time;
+      });
+    });
+
+    const painSlider = document.getElementById('pain-slider');
+    const severityBadge = document.getElementById('severity-badge');
+
+    function updatePainSlider(val) {
+      const n = Number(val);
+      bookingState.intensity = n;
+      let label = 'Mild Stiffness';
+      let classes = 'font-mono text-[11px] font-medium px-3 py-1 rounded-full bg-emerald-deep/10 text-emerald-deep';
+
+      if (n >= 4 && n <= 7) {
+        label = 'Moderate Discomfort';
+        classes = 'font-mono text-[11px] font-medium px-3 py-1 rounded-full bg-bronze/15 text-bronze';
+      } else if (n >= 8) {
+        label = 'Acute Pain';
+        classes = 'font-mono text-[11px] font-medium px-3 py-1 rounded-full bg-red-100 text-red-800';
+      }
+
+      severityBadge.className = classes;
+      severityBadge.textContent = `${n} / 10 • ${label}`;
+    }
+
+    painSlider.addEventListener('input', (e) => updatePainSlider(e.target.value));
+    updatePainSlider(5);
+
+    const conciergeForm = document.getElementById('concierge-form');
+    const formError = document.getElementById('form-error');
+    const formConfirm = document.getElementById('form-confirm');
+    const confirmSummary = document.getElementById('confirm-summary');
+    const confirmWaLink = document.getElementById('confirm-wa-link');
+
+    conciergeForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      formError.classList.add('hidden');
+      formConfirm.classList.add('hidden');
+
+      const name = document.getElementById('form-name').value.trim();
+      const area = document.getElementById('form-area').value;
+      const notes = document.getElementById('form-notes').value.trim();
+
+      if (!name) {
+        formError.textContent = 'Please enter the patient name to prepare your WhatsApp booking brief.';
+        formError.classList.remove('hidden');
+        return;
+      }
+
+      const lines = [
+        'Hello Healthkins Physiotherapy Clinic (Sector 76, Noida),',
+        'I would like to book a 1-on-1 assessment:',
+        `• Patient Name: ${name}`,
+        `• Visit Mode: ${bookingState.mode}`,
+        `• Pain / Focus Area: ${area}`,
+        `• Pain Intensity: ${bookingState.intensity} / 10`,
+        `• Preferred Window: ${bookingState.time}`,
+      ];
+      if (notes) lines.push(`• Notes: ${notes}`);
+
+      const waUrl = `https://wa.me/${CLINIC_WA}?text=${encodeURIComponent(lines.join('\n'))}`;
+
+      confirmSummary.textContent = `${name} • ${bookingState.mode} • ${area} (Intensity ${bookingState.intensity}/10) • ${bookingState.time}`;
+      confirmWaLink.href = waUrl;
+      formConfirm.classList.remove('hidden');
+
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+    });
+
+    /* -------------------------------------------------------------------------
+       7. Smooth 5-Item FAQ Accordion
+       ------------------------------------------------------------------------- */
+    const FAQS = [
+      {
+        q: 'What should I expect during my first 1-on-1 visit?',
+        a: 'Your first appointment begins with a thorough biomechanical and postural assessment to identify the root cause of your pain, followed by initial hands-on pain-relief therapy and a clear recovery plan.',
+      },
+      {
+        q: 'Which Noida sectors do you cover for Home Visit Physiotherapy?',
+        a: 'We provide dedicated home physiotherapy across Sector 76, 75, 77, 78, 74, and nearby Central Noida societies—ideal for post-surgery patients and senior citizens.',
+      },
+      {
+        q: 'Are late evening and Sunday slots available for working professionals?',
+        a: 'Yes. We are open Monday through Saturday from 9:00 AM to 10:00 PM, and on Sundays from 12:00 PM to 6:00 PM so you can stay consistent after office hours.',
+      },
+      {
+        q: 'How many sessions will I need for lasting relief?',
+        a: 'Many patients with neck, back, or posture strain feel noticeable relief within 2–4 sessions. After your first assessment, we outline a transparent session roadmap tailored to your condition.',
+      },
+      {
+        q: 'What should I wear or bring to the clinic?',
+        a: 'Wear comfortable, loose-fitting clothing that allows easy access to the affected joint or spine area. Please bring any recent X-rays, MRI reports, or surgical discharge notes if available.',
+      },
+    ];
+
+    const faqAccordion = document.getElementById('faq-accordion');
+    faqAccordion.innerHTML = FAQS.map((item, idx) => `
+      <div class="faq-item py-5" data-open="${idx === 0 ? 'true' : 'false'}">
+        <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 text-left group">
+          <span class="font-serif text-xl sm:text-[22px] text-obsidian group-hover:text-bronze transition-colors leading-snug">${item.q}</span>
+          <span class="faq-plus shrink-0 w-7 h-7 rounded-full border hairline-light flex items-center justify-center text-obsidian transition-transform duration-300">+</span>
+        </button>
+        <div class="faq-content">
+          <div class="faq-inner">
+            <p class="pt-3 pr-8 text-sm text-olive font-light leading-relaxed">${item.a}</p>
+          </div>
+        </div>
+      </div>
+    `).join('');
+
+    faqAccordion.querySelectorAll('.faq-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const isOpen = item.getAttribute('data-open') === 'true';
+        item.setAttribute('data-open', isOpen ? 'false' : 'true');
+      });
+    });
+
+    /* -------------------------------------------------------------------------
+       8. IntersectionObserver Scroll Reveal
+       ------------------------------------------------------------------------- */
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+    document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+  </script>
+</body>
+</html>
