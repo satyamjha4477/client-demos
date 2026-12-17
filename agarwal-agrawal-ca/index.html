@@ -1,0 +1,1370 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agarwal Agrawal &amp; Associates | Chartered Accountants · Sector 75, Noida</title>
+  <meta name="description" content="Agarwal Agrawal &amp; Associates, Chartered Accountants established in 2019 at Spectrum Mall, Tower C, Sector 75, Noida. Direct Tax, GST, Accounting, Corporate Secretarial, and Audit practice." />
+
+  <!-- Google Fonts: Libre Baskerville, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#FFFFFF',
+            alabaster: '#F7F7F5',
+            navy: '#0F1F38',
+            'navy-light': '#1B3154',
+            ink: '#1E293B',
+            muted: '#475569',
+            hairline: '#E2E8F0',
+            brass: '#8A6D3B',
+            'brass-light': '#F6F3EC',
+          },
+          fontFamily: {
+            serif: ['"Libre Baskerville"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html {
+      scroll-padding-top: 96px;
+      background-color: #FFFFFF;
+      color: #1E293B;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* Subtle custom checkbox styling for Document Checklist */
+    .doc-checkbox:checked + span {
+      color: #475569;
+      text-decoration: line-through;
+      text-decoration-color: #94A3B8;
+    }
+
+    /* Modal visibility helper */
+    #briefing-modal.hidden {
+      display: none;
+    }
+    #briefing-modal:not(.hidden) {
+      display: flex;
+    }
+  </style>
+</head>
+<body class="bg-paper text-ink antialiased selection:bg-navy/10 selection:text-navy">
+
+  <!-- =========================================================================
+       1. TOP UTILITY BAR & STICKY CLEAN HEADER NAVIGATION
+       ========================================================================= -->
+  <div class="bg-navy text-slate-200 text-xs border-b border-navy-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+        <span>Spectrum Mall, Tower C, Sector 75, Noida</span>
+        <span class="hidden md:inline text-slate-500">|</span>
+        <span class="text-slate-300">Mon–Sat: 10:00 AM – 6:30 PM &nbsp;|&nbsp; Sun: 10:00 AM – 6:00 PM</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="tel:+919926557300" class="font-mono text-white hover:text-slate-200 transition-colors tracking-tight">
+          +91 99265 57300
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur-sm border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Plain Editorial Typography Wordmark (Strictly NO graphic logo/monogram per ICAI Guidelines) -->
+      <a href="#top" class="flex flex-col leading-none group">
+        <span class="font-serif text-lg sm:text-xl font-bold text-navy tracking-[-0.01em]">
+          Agarwal Agrawal &amp; Associates
+        </span>
+        <span class="text-[10px] font-sans font-semibold tracking-[0.24em] uppercase text-brass mt-1.5">
+          Chartered Accountants
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-7 text-[13px] font-medium text-muted" aria-label="Primary Navigation">
+        <a href="#about" class="hover:text-navy transition-colors">Firm Profile</a>
+        <a href="#services" class="hover:text-navy transition-colors">Practice Areas</a>
+        <a href="#calendar" class="hover:text-navy transition-colors">Compliance Calendar</a>
+        <a href="#checklists" class="hover:text-navy transition-colors">Document Checklists</a>
+        <a href="#resources" class="hover:text-navy transition-colors">Resources</a>
+        <a href="#careers" class="hover:text-navy transition-colors">Careers</a>
+      </nav>
+
+      <!-- Desktop CTA & Mobile Menu Button -->
+      <div class="flex items-center gap-3">
+        <a
+          href="#contact"
+          class="hidden sm:inline-flex items-center justify-center bg-navy hover:bg-navy-light text-white text-xs font-medium tracking-[0.04em] px-5 py-2.5 rounded transition-colors"
+        >
+          Contact Office
+        </a>
+
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          class="lg:hidden p-2 rounded border border-hairline text-navy hover:bg-alabaster transition-colors"
+          aria-label="Open Navigation Menu"
+          aria-expanded="false"
+        >
+          <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-paper border-t border-hairline">
+      <div class="px-4 py-4 flex flex-col divide-y divide-hairline text-sm font-medium text-ink">
+        <a href="#about" class="mobile-link py-3 hover:text-navy">Firm Profile</a>
+        <a href="#services" class="mobile-link py-3 hover:text-navy">Practice Areas</a>
+        <a href="#calendar" class="mobile-link py-3 hover:text-navy">Compliance Calendar</a>
+        <a href="#checklists" class="mobile-link py-3 hover:text-navy">Document Checklists</a>
+        <a href="#resources" class="mobile-link py-3 hover:text-navy">Resources</a>
+        <a href="#careers" class="mobile-link py-3 hover:text-navy">Careers</a>
+        <div class="pt-4">
+          <a href="#contact" class="mobile-link block w-full text-center bg-navy text-white text-xs font-medium tracking-[0.04em] py-3 rounded">
+            Contact Office
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =========================================================================
+         2. DIGNIFIED HERO SECTION (FACTUAL INSTITUTIONAL OVERVIEW)
+         ========================================================================= -->
+    <section class="bg-alabaster border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <div class="max-w-4xl">
+          <p class="text-[11px] font-semibold tracking-[0.22em] uppercase text-brass mb-5">
+            Chartered Accountants &bull; Established 2019 &bull; Noida
+          </p>
+
+          <h1 class="font-serif text-3xl sm:text-5xl lg:text-[52px] font-normal text-navy leading-[1.18] tracking-[-0.015em] mb-6">
+            Chartered Accountancy, Tax Compliance &amp; Corporate Advisory.
+          </h1>
+
+          <p class="text-base sm:text-lg text-muted leading-relaxed max-w-3xl mb-9">
+            Agarwal Agrawal &amp; Associates is a Chartered Accountants firm based in Sector 75, Noida, providing direct taxation, Goods &amp; Services Tax (GST) compliance, accounting, entity incorporation, and statutory representation for individuals, SMEs, and corporate entities.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+            <a
+              href="#services"
+              class="inline-flex items-center justify-center bg-navy hover:bg-navy-light text-white text-sm font-medium px-6 py-3.5 rounded transition-colors"
+            >
+              Explore Practice Areas
+            </a>
+            <a
+              href="#contact"
+              class="inline-flex items-center justify-center bg-paper hover:bg-slate-50 text-navy border border-slate-300 text-sm font-medium px-6 py-3.5 rounded transition-colors"
+            >
+              Request Office Appointment
+            </a>
+          </div>
+        </div>
+
+        <!-- Factual Firm Particulars Strip -->
+        <div class="mt-14 pt-10 border-t border-hairline">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border border-hairline bg-paper rounded overflow-hidden divide-y sm:divide-y-0 sm:divide-x divide-hairline">
+            <div class="p-5 sm:p-6">
+              <p class="text-[11px] uppercase tracking-[0.16em] text-brass font-semibold mb-1.5">Established</p>
+              <p class="font-mono text-sm font-medium text-navy">2019</p>
+            </div>
+            <div class="p-5 sm:p-6">
+              <p class="text-[11px] uppercase tracking-[0.16em] text-brass font-semibold mb-1.5">Location</p>
+              <p class="text-sm font-medium text-navy">Sector 75, Noida (NCR)</p>
+            </div>
+            <div class="p-5 sm:p-6">
+              <p class="text-[11px] uppercase tracking-[0.16em] text-brass font-semibold mb-1.5">Practice Focus</p>
+              <p class="text-sm font-medium text-navy">Direct Tax, GST, Audit &amp; Corporate Law</p>
+            </div>
+            <div class="p-5 sm:p-6">
+              <p class="text-[11px] uppercase tracking-[0.16em] text-brass font-semibold mb-1.5">Office Hours</p>
+              <p class="text-sm font-medium text-navy">Open 7 Days (10:00 AM Onwards)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         3. FIRM PROFILE (#about)
+         ========================================================================= -->
+    <section id="about" class="py-16 sm:py-24 bg-paper border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <!-- Left Editorial Column -->
+          <div class="lg:col-span-6">
+            <p class="text-[11px] font-semibold tracking-[0.2em] uppercase text-brass mb-3">Firm Profile</p>
+            <h2 class="font-serif text-2xl sm:text-3xl text-navy leading-snug mb-6">
+              Institutional Practice &amp; Engagement Sectors
+            </h2>
+            <div class="space-y-4 text-sm sm:text-[15px] text-muted leading-relaxed">
+              <p>
+                Established in 2019, Agarwal Agrawal &amp; Associates operates from Tower C, Spectrum Mall, Sector 75, Noida. The practice is structured to assist taxpayers, business owners, and corporate management with ongoing statutory compliance, financial reporting, and regulatory filings under Indian fiscal and corporate laws.
+              </p>
+              <p>
+                All professional engagements are conducted strictly within the regulatory framework and ethical standards prescribed by the Institute of Chartered Accountants of India (ICAI).
+              </p>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-hairline">
+              <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-navy mb-4">Core Engagement Sectors</h3>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-ink">
+                <li class="flex items-center gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-brass shrink-0"></span>
+                  <span>Salaried Individuals &amp; HNI Tax</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-brass shrink-0"></span>
+                  <span>Trading &amp; Manufacturing SMEs</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-brass shrink-0"></span>
+                  <span>Startups &amp; Private Limited Companies</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-brass shrink-0"></span>
+                  <span>Service &amp; Professional Enterprises</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right Structured Practice Particulars Table -->
+          <div class="lg:col-span-6">
+            <div class="border border-hairline rounded bg-alabaster overflow-hidden">
+              <div class="px-6 py-4 bg-paper border-b border-hairline">
+                <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-navy">Practice Particulars</h3>
+              </div>
+              <dl class="divide-y divide-hairline text-sm">
+                <div class="px-6 py-3.5 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                  <dt class="text-muted font-medium">Firm Name</dt>
+                  <dd class="sm:col-span-2 text-navy font-medium">Agarwal Agrawal &amp; Associates</dd>
+                </div>
+                <div class="px-6 py-3.5 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                  <dt class="text-muted font-medium">Profession</dt>
+                  <dd class="sm:col-span-2 text-ink">Chartered Accountants</dd>
+                </div>
+                <div class="px-6 py-3.5 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                  <dt class="text-muted font-medium">Year Established</dt>
+                  <dd class="sm:col-span-2 font-mono text-ink">2019</dd>
+                </div>
+                <div class="px-6 py-3.5 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                  <dt class="text-muted font-medium">Head Office</dt>
+                  <dd class="sm:col-span-2 text-ink">C-606A, 6th Floor, Tower C, Spectrum Mall, Sector 75, Noida, Uttar Pradesh – 201301</dd>
+                </div>
+                <div class="px-6 py-3.5 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                  <dt class="text-muted font-medium">Contact Telephone</dt>
+                  <dd class="sm:col-span-2 font-mono text-navy">
+                    <a href="tel:+919926557300" class="hover:underline">+91 99265 57300</a>
+                  </dd>
+                </div>
+                <div class="px-6 py-3.5 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                  <dt class="text-muted font-medium">Working Hours</dt>
+                  <dd class="sm:col-span-2 text-ink">Mon–Sat: 10:00 AM – 6:30 PM<br />Sun: 10:00 AM – 6:00 PM</dd>
+                </div>
+                <div class="px-6 py-3.5 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                  <dt class="text-muted font-medium">Practice Framework</dt>
+                  <dd class="sm:col-span-2 text-ink">Governed by the ICAI Code of Ethics</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         4. PRACTICE AREAS (#services) — ICAI PUSH VS. PULL DISTINCTION
+         ========================================================================= -->
+    <section id="services" class="py-16 sm:py-24 bg-alabaster border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12">
+          <p class="text-[11px] font-semibold tracking-[0.2em] uppercase text-brass mb-3">Practice Areas</p>
+          <h2 class="font-serif text-2xl sm:text-3xl text-navy leading-snug mb-3">
+            Advisory, Taxation &amp; Compliance Services
+          </h2>
+          <p class="text-sm sm:text-[15px] text-muted leading-relaxed">
+            Overview of core taxation, accounting, corporate secretarial, and statutory registration engagements undertaken by the firm.
+          </p>
+        </div>
+
+        <!-- Part A: 6 Clean Hairline-Bordered Cards (3x2 Grid) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Card 1 -->
+          <article class="bg-paper border border-hairline rounded p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <p class="font-mono text-xs text-brass mb-3">01</p>
+              <h3 class="font-serif text-lg font-bold text-navy mb-3">Direct Tax &amp; Income Tax Compliance</h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Income Tax Return (ITR) filing for individuals, firms, and companies; representation in tax assessments; TDS/TCS return compliance; and advance tax computation.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="bg-paper border border-hairline rounded p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <p class="font-mono text-xs text-brass mb-3">02</p>
+              <h3 class="font-serif text-lg font-bold text-navy mb-3">Goods &amp; Services Tax (GST)</h3>
+              <p class="text-sm text-muted leading-relaxed">
+                GST registration, monthly and quarterly GSTR-1 and GSTR-3B reconciliation, annual returns (GSTR-9 / 9C), and drafting responses to departmental notices.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="bg-paper border border-hairline rounded p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <p class="font-mono text-xs text-brass mb-3">03</p>
+              <h3 class="font-serif text-lg font-bold text-navy mb-3">Accounting &amp; Financial Reporting</h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Structured bookkeeping, preparation of financial statements in accordance with applicable accounting standards, balance sheet review, and periodic MIS reporting.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="bg-paper border border-hairline rounded p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <p class="font-mono text-xs text-brass mb-3">04</p>
+              <h3 class="font-serif text-lg font-bold text-navy mb-3">Entity Incorporation &amp; Corporate Secretarial</h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Formation of Private Limited Companies, One Person Companies (OPC), LLPs, and Partnership Firms; annual ROC filings (AOC-4, MGT-7); and maintenance of statutory registers.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="bg-paper border border-hairline rounded p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <p class="font-mono text-xs text-brass mb-3">05</p>
+              <h3 class="font-serif text-lg font-bold text-navy mb-3">Business &amp; Financial Advisory</h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Preparation of project reports and Credit Monitoring Arrangement (CMA) data, capital structure reviews, and assessment of internal financial controls.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="bg-paper border border-hairline rounded p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <p class="font-mono text-xs text-brass mb-3">06</p>
+              <h3 class="font-serif text-lg font-bold text-navy mb-3">Statutory Registrations &amp; Compliance</h3>
+              <p class="text-sm text-muted leading-relaxed">
+                MSME / Udyam registration, Professional Tax, PAN/TAN applications, Startup India documentation, and FEMA / Non-Resident Indian (NRI) tax compliance.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Part B: Audit & Assurance Services (ICAI Pull-Mode Disclosure) -->
+        <div class="mt-10 bg-paper border border-hairline rounded p-6 sm:p-8">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div class="max-w-3xl">
+              <p class="text-[11px] font-semibold tracking-[0.18em] uppercase text-brass mb-2">Pull-Mode Disclosure</p>
+              <h3 class="font-serif text-xl font-bold text-navy mb-2">Statutory, Tax &amp; Internal Audit Practice</h3>
+              <p class="text-sm text-muted leading-relaxed">
+                In accordance with the ICAI Code of Ethics (2026) Website Guidelines, information regarding attest and assurance functions reserved exclusively for Chartered Accountants is furnished on a specific user request (pull basis).
+              </p>
+            </div>
+            <div class="shrink-0">
+              <button
+                id="audit-toggle-btn"
+                type="button"
+                aria-expanded="false"
+                aria-controls="audit-scope-panel"
+                class="w-full md:w-auto inline-flex items-center justify-center gap-2 bg-navy hover:bg-navy-light text-white text-xs font-medium tracking-[0.04em] px-5 py-3 rounded transition-colors"
+              >
+                <span id="audit-btn-label">View Audit &amp; Assurance Scope</span>
+                <svg id="audit-btn-chevron" class="w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Hidden Pull-Mode Panel -->
+          <div id="audit-scope-panel" class="hidden mt-8 pt-8 border-t border-hairline">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div class="p-5 bg-alabaster border border-hairline rounded">
+                <h4 class="font-serif text-base font-bold text-navy mb-2">Statutory Audit (Companies Act, 2013)</h4>
+                <p class="text-sm text-muted leading-relaxed">
+                  Independent examination of financial statements of corporate entities to report on true and fair view in compliance with Auditing Standards and CARO reporting requirements.
+                </p>
+              </div>
+              <div class="p-5 bg-alabaster border border-hairline rounded">
+                <h4 class="font-serif text-base font-bold text-navy mb-2">Tax Audit (Section 44AB of Income-tax Act)</h4>
+                <p class="text-sm text-muted leading-relaxed">
+                  Audit of books of account and furnishing of Form 3CA/3CB and Form 3CD for eligible business and professional assessees exceeding statutory turnover thresholds.
+                </p>
+              </div>
+              <div class="p-5 bg-alabaster border border-hairline rounded">
+                <h4 class="font-serif text-base font-bold text-navy mb-2">Internal &amp; Concurrent Audit</h4>
+                <p class="text-sm text-muted leading-relaxed">
+                  Periodic evaluation of internal control systems, operational compliance, inventory controls, and transaction verification for management oversight.
+                </p>
+              </div>
+              <div class="p-5 bg-alabaster border border-hairline rounded">
+                <h4 class="font-serif text-base font-bold text-navy mb-2">GST Audit &amp; Reconciliation Review</h4>
+                <p class="text-sm text-muted leading-relaxed">
+                  Detailed review of outward supplies, Input Tax Credit (ITC) claims, books-to-return reconciliation, and certification support for Form GSTR-9C.
+                </p>
+              </div>
+            </div>
+
+            <div class="mt-6 flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-hairline">
+              <p class="text-xs text-muted">
+                Displayed upon user request in compliance with ICAI Website Guidelines.
+              </p>
+              <div class="flex items-center gap-3">
+                <button
+                  id="audit-enquire-btn"
+                  type="button"
+                  class="text-xs font-medium text-navy border border-navy hover:bg-navy hover:text-white px-4 py-2 rounded transition-colors"
+                >
+                  Submit Audit Information Enquiry
+                </button>
+                <button
+                  id="audit-close-btn"
+                  type="button"
+                  class="text-xs font-medium text-muted hover:text-navy px-3 py-2"
+                >
+                  Close Section
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         5. INTERACTIVE STATUTORY COMPLIANCE CALENDAR (#calendar)
+         ========================================================================= -->
+    <section id="calendar" class="py-16 sm:py-24 bg-paper border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+          <div class="max-w-2xl">
+            <p class="text-[11px] font-semibold tracking-[0.2em] uppercase text-brass mb-3">Statutory Reference</p>
+            <h2 class="font-serif text-2xl sm:text-3xl text-navy leading-snug mb-2">
+              Statutory Compliance Calendar
+            </h2>
+            <p class="text-sm text-muted">
+              Standard Indian statutory due dates across direct tax, indirect tax, and corporate filings.
+            </p>
+          </div>
+
+          <!-- Filter Tabs -->
+          <div id="calendar-tabs" class="flex flex-wrap gap-2" role="tablist" aria-label="Filter compliance deadlines">
+            <button type="button" data-cat="All" class="cal-tab px-3.5 py-2 text-xs font-medium rounded border border-navy bg-navy text-white transition-colors">All Deadlines</button>
+            <button type="button" data-cat="GST" class="cal-tab px-3.5 py-2 text-xs font-medium rounded border border-hairline bg-paper text-muted hover:border-navy hover:text-navy transition-colors">GST</button>
+            <button type="button" data-cat="TDS / TCS" class="cal-tab px-3.5 py-2 text-xs font-medium rounded border border-hairline bg-paper text-muted hover:border-navy hover:text-navy transition-colors">TDS / TCS</button>
+            <button type="button" data-cat="Income Tax" class="cal-tab px-3.5 py-2 text-xs font-medium rounded border border-hairline bg-paper text-muted hover:border-navy hover:text-navy transition-colors">Income Tax</button>
+            <button type="button" data-cat="ROC / MCA" class="cal-tab px-3.5 py-2 text-xs font-medium rounded border border-hairline bg-paper text-muted hover:border-navy hover:text-navy transition-colors">ROC / MCA</button>
+          </div>
+        </div>
+
+        <!-- Corporate Table -->
+        <div class="border border-hairline rounded overflow-x-auto">
+          <table class="w-full text-left border-collapse min-w-[640px]">
+            <thead>
+              <tr class="bg-alabaster border-b border-hairline text-[11px] uppercase tracking-[0.14em] text-muted font-semibold">
+                <th class="py-3.5 px-5 w-44">Due Date</th>
+                <th class="py-3.5 px-5 w-36">Category</th>
+                <th class="py-3.5 px-5">Compliance Form / Filing</th>
+                <th class="py-3.5 px-5">Applicability</th>
+              </tr>
+            </thead>
+            <tbody id="calendar-tbody" class="divide-y divide-hairline text-sm"></tbody>
+          </table>
+        </div>
+
+        <p class="mt-4 text-xs text-muted">
+          Note: Statutory due dates listed above are for general reference and remain subject to extensions, amendments, or notifications issued by CBDT, CBIC, and MCA from time to time.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         6. INTERACTIVE CLIENT DOCUMENT CHECKLIST TOOL (#checklists)
+         ========================================================================= -->
+    <section id="checklists" class="py-16 sm:py-24 bg-alabaster border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-10">
+          <p class="text-[11px] font-semibold tracking-[0.2em] uppercase text-brass mb-3">Filing Preparation</p>
+          <h2 class="font-serif text-2xl sm:text-3xl text-navy leading-snug mb-2">
+            Client Document Checklists
+          </h2>
+          <p class="text-sm text-muted">
+            Select a compliance category to review standard documentation typically required prior to filing or registration.
+          </p>
+        </div>
+
+        <!-- Category Pill Tabs -->
+        <div id="checklist-tabs" class="flex flex-wrap gap-2.5 mb-8" role="tablist" aria-label="Document Checklist Categories">
+          <button type="button" data-key="itr" class="chk-tab px-4 py-2.5 text-xs font-medium rounded border border-navy bg-navy text-white transition-colors">Salaried / Individual ITR</button>
+          <button type="button" data-key="gst" class="chk-tab px-4 py-2.5 text-xs font-medium rounded border border-hairline bg-paper text-muted hover:border-navy hover:text-navy transition-colors">Business / GST Registration</button>
+          <button type="button" data-key="incorp" class="chk-tab px-4 py-2.5 text-xs font-medium rounded border border-hairline bg-paper text-muted hover:border-navy hover:text-navy transition-colors">Pvt Ltd / OPC Incorporation</button>
+          <button type="button" data-key="taxaudit" class="chk-tab px-4 py-2.5 text-xs font-medium rounded border border-hairline bg-paper text-muted hover:border-navy hover:text-navy transition-colors">Tax Audit (Sec 44AB)</button>
+        </div>
+
+        <!-- Interactive Checklist Card -->
+        <div class="bg-paper border border-hairline rounded p-6 sm:p-8">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-hairline">
+            <div>
+              <h3 id="checklist-title" class="font-serif text-xl font-bold text-navy">Salaried / Individual ITR</h3>
+              <p id="checklist-subtitle" class="text-xs text-muted mt-1">Standard records for annual income tax return preparation.</p>
+            </div>
+            <div class="flex items-center gap-3">
+              <span id="checklist-progress" class="font-mono text-xs font-medium text-navy bg-alabaster border border-hairline px-3 py-1.5 rounded">
+                0 of 8 documents ready
+              </span>
+            </div>
+          </div>
+
+          <ul id="checklist-items" class="grid grid-cols-1 md:grid-cols-2 gap-3.5 py-6"></ul>
+
+          <div class="pt-5 border-t border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="flex flex-wrap items-center gap-3">
+              <button
+                id="copy-checklist-btn"
+                type="button"
+                class="inline-flex items-center gap-2 border border-slate-300 bg-paper hover:bg-alabaster text-navy text-xs font-medium px-4 py-2.5 rounded transition-colors"
+              >
+                <span id="copy-checklist-label">Copy Checklist</span>
+              </button>
+              <button
+                id="enquire-checklist-btn"
+                type="button"
+                class="inline-flex items-center gap-2 bg-navy hover:bg-navy-light text-white text-xs font-medium px-4 py-2.5 rounded transition-colors"
+              >
+                Enquire Regarding This Filing
+              </button>
+            </div>
+            <span id="copy-feedback" class="text-xs text-brass font-medium hidden">Checklist copied to clipboard.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         7. REGULATORY BRIEFINGS & OFFICIAL PORTALS (#resources)
+         ========================================================================= -->
+    <section id="resources" class="py-16 sm:py-24 bg-paper border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-10">
+          <p class="text-[11px] font-semibold tracking-[0.2em] uppercase text-brass mb-3">Knowledge &amp; Portals</p>
+          <h2 class="font-serif text-2xl sm:text-3xl text-navy leading-snug mb-2">
+            Regulatory Briefings &amp; Official Portals
+          </h2>
+          <p class="text-sm text-muted">
+            Factual informational notes on statutory compliance procedures and direct links to official regulatory websites.
+          </p>
+        </div>
+
+        <!-- 3 Knowledge Notes -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-14" id="briefings-grid"></div>
+
+        <!-- Official Regulatory & Statutory Portals Strip -->
+        <div class="bg-alabaster border border-hairline rounded p-6 sm:p-7">
+          <p class="text-[11px] font-semibold tracking-[0.18em] uppercase text-navy mb-4">
+            Official Regulatory &amp; Statutory Portals
+          </p>
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+            <a href="https://www.icai.org" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-3 bg-paper border border-hairline rounded text-xs font-medium text-navy hover:border-navy transition-colors">
+              <span>ICAI</span>
+              <span class="text-muted">&nearr;</span>
+            </a>
+            <a href="https://www.incometax.gov.in" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-3 bg-paper border border-hairline rounded text-xs font-medium text-navy hover:border-navy transition-colors">
+              <span>Income Tax Portal</span>
+              <span class="text-muted">&nearr;</span>
+            </a>
+            <a href="https://www.gst.gov.in" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-3 bg-paper border border-hairline rounded text-xs font-medium text-navy hover:border-navy transition-colors">
+              <span>GST Portal</span>
+              <span class="text-muted">&nearr;</span>
+            </a>
+            <a href="https://www.mca.gov.in" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-3 bg-paper border border-hairline rounded text-xs font-medium text-navy hover:border-navy transition-colors">
+              <span>MCA Portal</span>
+              <span class="text-muted">&nearr;</span>
+            </a>
+            <a href="https://www.rbi.org.in" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-3 bg-paper border border-hairline rounded text-xs font-medium text-navy hover:border-navy transition-colors">
+              <span>RBI</span>
+              <span class="text-muted">&nearr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         8. CAREERS & ARTICLESHIP (#careers)
+         ========================================================================= -->
+    <section id="careers" class="py-14 sm:py-16 bg-alabaster border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-paper border border-hairline rounded p-6 sm:p-9 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div class="max-w-3xl">
+            <p class="text-[11px] font-semibold tracking-[0.2em] uppercase text-brass mb-2">Careers &amp; Articleship</p>
+            <h2 class="font-serif text-xl sm:text-2xl text-navy mb-2">
+              Opportunities for Qualified Professionals &amp; ICAI Articleship Trainees
+            </h2>
+            <p class="text-sm text-muted leading-relaxed">
+              The firm invites applications from Qualified Chartered Accountants, Accounts &amp; Tax Executives, and eligible ICAI Articleship Trainees interested in direct taxation, GST compliance, accounting, and audit engagements at our Sector 75, Noida office.
+            </p>
+          </div>
+          <div class="shrink-0">
+            <button
+              id="careers-apply-btn"
+              type="button"
+              class="w-full lg:w-auto inline-flex items-center justify-center bg-navy hover:bg-navy-light text-white text-xs font-medium tracking-[0.04em] px-6 py-3.5 rounded transition-colors"
+            >
+              Submit Application Enquiry
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         9. OFFICE LOCATION & CLIENT ENQUIRY (#contact)
+         ========================================================================= -->
+    <section id="contact" class="py-16 sm:py-24 bg-paper">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <p class="text-[11px] font-semibold tracking-[0.2em] uppercase text-brass mb-3">Office &amp; Communication</p>
+          <h2 class="font-serif text-2xl sm:text-3xl text-navy leading-snug mb-2">
+            Office Location &amp; Appointment Request
+          </h2>
+          <p class="text-sm text-muted">
+            Visitors may schedule an in-office appointment or telephonic discussion during working hours.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <!-- Left Column: Address, Hours, Parking & Map -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="border border-hairline rounded p-6 bg-alabaster space-y-5 text-sm">
+              <div>
+                <p class="text-[11px] uppercase tracking-[0.16em] text-brass font-semibold mb-1.5">Office Address</p>
+                <p class="text-navy font-medium leading-relaxed">
+                  Agarwal Agrawal &amp; Associates<br />
+                  C-606A, 6th Floor, Tower C, Spectrum Mall,<br />
+                  Sector 75, Noida, Uttar Pradesh – 201301
+                </p>
+              </div>
+
+              <div class="pt-4 border-t border-hairline">
+                <p class="text-[11px] uppercase tracking-[0.16em] text-brass font-semibold mb-1.5">Telephone</p>
+                <a href="tel:+919926557300" class="font-mono text-navy font-medium hover:underline">
+                  +91 99265 57300
+                </a>
+              </div>
+
+              <div class="pt-4 border-t border-hairline">
+                <p class="text-[11px] uppercase tracking-[0.16em] text-brass font-semibold mb-1.5">Office Hours</p>
+                <p class="text-ink">Monday – Saturday: 10:00 AM – 6:30 PM</p>
+                <p class="text-ink">Sunday: 10:00 AM – 6:00 PM</p>
+              </div>
+
+              <div class="pt-4 border-t border-hairline">
+                <p class="text-[11px] uppercase tracking-[0.16em] text-brass font-semibold mb-1.5">Visitor Access &amp; Parking</p>
+                <p class="text-muted text-xs leading-relaxed">
+                  Accessible via Tower C elevators at Spectrum Mall, Sector 75 (near Sector 50 Metro Station). Dedicated mall parking is available for visitors.
+                </p>
+              </div>
+            </div>
+
+            <!-- Embedded Google Maps Iframe -->
+            <div class="border border-hairline rounded overflow-hidden h-64 bg-alabaster">
+              <iframe
+                title="Agarwal Agrawal &amp; Associates Office Location — Spectrum Mall, Sector 75, Noida"
+                src="https://maps.google.com/maps?q=Spectrum+Mall+Sector+75+Noida+Uttar+Pradesh+201301&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                class="w-full h-full border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+
+          <!-- Right Column: Office Enquiry / Appointment Request Form -->
+          <div class="lg:col-span-7">
+            <form id="enquiry-form" class="border border-hairline rounded p-6 sm:p-8 bg-alabaster space-y-5" novalidate>
+              <div class="border-b border-hairline pb-4">
+                <h3 class="font-serif text-xl font-bold text-navy">Submit an Enquiry / Request an Appointment</h3>
+                <p class="text-xs text-muted mt-1">All fields marked with * are required.</p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="enq-name" class="block text-xs font-medium text-navy mb-1.5">Full Name *</label>
+                  <input id="enq-name" type="text" required placeholder="Enter your full name" class="w-full px-3.5 py-2.5 text-sm bg-paper border border-slate-300 rounded focus:outline-none focus:border-navy" />
+                </div>
+                <div>
+                  <label for="enq-entity" class="block text-xs font-medium text-navy mb-1.5">Organization / Entity Type</label>
+                  <select id="enq-entity" class="w-full px-3.5 py-2.5 text-sm bg-paper border border-slate-300 rounded focus:outline-none focus:border-navy">
+                    <option value="Individual">Individual</option>
+                    <option value="Proprietorship / Partnership">Proprietorship / Partnership</option>
+                    <option value="Private Limited / LLP">Private Limited / LLP</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="enq-phone" class="block text-xs font-medium text-navy mb-1.5">Phone Number *</label>
+                  <input id="enq-phone" type="tel" required placeholder="10-digit mobile number" class="w-full px-3.5 py-2.5 text-sm bg-paper border border-slate-300 rounded focus:outline-none focus:border-navy" />
+                </div>
+                <div>
+                  <label for="enq-nature" class="block text-xs font-medium text-navy mb-1.5">Nature of Enquiry</label>
+                  <select id="enq-nature" class="w-full px-3.5 py-2.5 text-sm bg-paper border border-slate-300 rounded focus:outline-none focus:border-navy">
+                    <option value="Direct Tax &amp; ITR Compliance">Direct Tax &amp; ITR Compliance</option>
+                    <option value="GST Registration &amp; Returns">GST Registration &amp; Returns</option>
+                    <option value="Accounting &amp; Financial Reporting">Accounting &amp; Financial Reporting</option>
+                    <option value="Entity Incorporation &amp; ROC">Entity Incorporation &amp; ROC</option>
+                    <option value="Audit Information Request">Audit Information Request</option>
+                    <option value="Careers / Articleship">Careers / Articleship</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="enq-mode" class="block text-xs font-medium text-navy mb-1.5">Preferred Mode of Communication</label>
+                <select id="enq-mode" class="w-full px-3.5 py-2.5 text-sm bg-paper border border-slate-300 rounded focus:outline-none focus:border-navy">
+                  <option value="In-Office Visit (Sector 75, Noida)">In-Office Visit (Sector 75, Noida)</option>
+                  <option value="Telephonic Call">Telephonic Call</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="enq-query" class="block text-xs font-medium text-navy mb-1.5">Brief Query / Particulars</label>
+                <textarea id="enq-query" rows="3" placeholder="Briefly state the nature of your compliance or appointment requirement..." class="w-full px-3.5 py-2.5 text-sm bg-paper border border-slate-300 rounded focus:outline-none focus:border-navy"></textarea>
+              </div>
+
+              <div id="enq-error" class="hidden text-xs text-red-700 bg-red-50 border border-red-200 rounded px-4 py-3"></div>
+
+              <button
+                type="submit"
+                class="w-full bg-navy hover:bg-navy-light text-white text-sm font-medium py-3.5 px-6 rounded transition-colors"
+              >
+                Submit Enquiry
+              </button>
+
+              <p class="text-[11px] text-muted leading-relaxed">
+                Confidentiality Notice: Information submitted through this form is used solely to respond to your enquiry and does not establish a client-accountant relationship until formally engaged.
+              </p>
+
+              <!-- Confirmation Summary Box (Desktop Fallback & Copyable Reference) -->
+              <div id="enq-confirmation" class="hidden mt-4 p-5 bg-paper border border-navy/30 rounded space-y-3">
+                <div class="flex items-center justify-between gap-2">
+                  <p class="text-xs font-semibold uppercase tracking-[0.12em] text-navy">Enquiry Summary Prepared</p>
+                  <button type="button" id="copy-ref-btn" class="text-xs font-medium text-brass hover:underline">
+                    Copy Reference Text
+                  </button>
+                </div>
+                <pre id="enq-ref-text" class="text-xs font-mono text-ink bg-alabaster p-3.5 rounded border border-hairline whitespace-pre-wrap leading-relaxed"></pre>
+                <div class="flex flex-wrap items-center gap-3 pt-1">
+                  <a
+                    id="enq-wa-direct"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center bg-navy hover:bg-navy-light text-white text-xs font-medium px-4 py-2 rounded transition-colors"
+                  >
+                    Open in WhatsApp &nearr;
+                  </a>
+                  <span id="ref-copy-status" class="text-xs text-brass hidden">Reference copied.</span>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       10. FOOTER & ICAI INFORMATIONAL DISCLAIMER
+       ========================================================================= -->
+  <footer class="bg-navy text-slate-300 pt-14 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-navy-light">
+        <div class="md:col-span-5">
+          <p class="font-serif text-xl font-bold text-white">Agarwal Agrawal &amp; Associates</p>
+          <p class="text-[10px] font-semibold tracking-[0.24em] uppercase text-slate-400 mt-1 mb-4">
+            Chartered Accountants
+          </p>
+          <p class="text-xs text-slate-300 leading-relaxed max-w-sm">
+            C-606A, 6th Floor, Tower C, Spectrum Mall,<br />
+            Sector 75, Noida, Uttar Pradesh – 201301<br />
+            Telephone: <a href="tel:+919926557300" class="font-mono text-white hover:underline">+91 99265 57300</a>
+          </p>
+        </div>
+
+        <div class="md:col-span-3 text-xs space-y-2.5">
+          <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-400 mb-3">Navigation</p>
+          <ul class="space-y-2">
+            <li><a href="#about" class="hover:text-white transition-colors">Firm Profile</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Practice Areas</a></li>
+            <li><a href="#calendar" class="hover:text-white transition-colors">Compliance Calendar</a></li>
+            <li><a href="#checklists" class="hover:text-white transition-colors">Document Checklists</a></li>
+            <li><a href="#careers" class="hover:text-white transition-colors">Careers &amp; Articleship</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">Contact Office</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 text-xs space-y-2.5">
+          <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-400 mb-3">Official Portals</p>
+          <ul class="space-y-2">
+            <li><a href="https://www.icai.org" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Institute of Chartered Accountants of India (ICAI)</a></li>
+            <li><a href="https://www.incometax.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Income Tax Department, India</a></li>
+            <li><a href="https://www.gst.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Goods and Services Tax (GST) Portal</a></li>
+            <li><a href="https://www.mca.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Ministry of Corporate Affairs (MCA)</a></li>
+            <li><a href="https://www.rbi.org.in" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Reserve Bank of India (RBI)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Mandatory ICAI Informational Disclaimer -->
+      <div class="py-6 border-b border-navy-light">
+        <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-400 mb-2">Regulatory Disclaimer</p>
+        <p class="text-xs text-slate-300 leading-relaxed">
+          This website is maintained strictly for informational purposes in accordance with the Code of Ethics and Website Guidelines issued by the Institute of Chartered Accountants of India (ICAI). Nothing contained herein constitutes an advertisement, personal communication, solicitation, or professional advice.
+        </p>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+        <p>&copy; 2026 Agarwal Agrawal &amp; Associates, Chartered Accountants. All rights reserved.</p>
+        <p>Established 2019 &bull; Sector 75, Noida</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       KNOWLEDGE BRIEFING MODAL READER
+       ========================================================================= -->
+  <div
+    id="briefing-modal"
+    class="hidden fixed inset-0 z-50 bg-navy/60 backdrop-blur-xs p-4 sm:p-6 items-center justify-center"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="briefing-modal-title"
+  >
+    <div class="bg-paper border border-hairline rounded w-full max-w-2xl max-h-[88vh] flex flex-col overflow-hidden shadow-2xl">
+      <div class="px-6 py-4 bg-alabaster border-b border-hairline flex items-center justify-between gap-4">
+        <p id="briefing-modal-cat" class="text-[11px] font-semibold uppercase tracking-[0.16em] text-brass"></p>
+        <button
+          id="briefing-modal-close"
+          type="button"
+          class="text-muted hover:text-navy p-1 rounded"
+          aria-label="Close briefing"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="p-6 sm:p-8 overflow-y-auto space-y-4">
+        <h3 id="briefing-modal-title" class="font-serif text-xl sm:text-2xl font-bold text-navy leading-snug"></h3>
+        <div id="briefing-modal-body" class="text-sm text-ink leading-relaxed space-y-3"></div>
+        <p class="pt-4 border-t border-hairline text-[11px] text-muted">
+          Note: This summary is provided strictly for general informational reference and does not constitute a formal tax or legal opinion.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       JAVASCRIPT: INTERACTIVE UTILITIES & CONFIGURATION
+       ========================================================================= -->
+  <script>
+    /**
+     * Centralized Firm Configuration
+     * Update WhatsApp number or office details in one place.
+     */
+    const FIRM_CONFIG = {
+      name: 'Agarwal Agrawal & Associates',
+      whatsappNumber: '919926557300',
+      phoneDisplay: '+91 99265 57300',
+      address: 'C-606A, 6th Floor, Tower C, Spectrum Mall, Sector 75, Noida, UP – 201301',
+    };
+
+    /* -------------------------------------------------------------------------
+       Helper: Safe Clipboard Copy (works inside iframes)
+       ------------------------------------------------------------------------- */
+    function copyTextFallback(text) {
+      try {
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.setAttribute('readonly', '');
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        document.execCommand('copy');
+        document.body.removeChild(textarea);
+        return true;
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function scrollToContactAndPrefill(natureValue, queryText) {
+      const natureSelect = document.getElementById('enq-nature');
+      const queryField = document.getElementById('enq-query');
+      if (natureSelect && natureValue) {
+        natureSelect.value = natureValue;
+      }
+      if (queryField && queryText) {
+        queryField.value = queryText;
+      }
+      const contactEl = document.getElementById('contact');
+      if (contactEl) {
+        contactEl.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    /* -------------------------------------------------------------------------
+       1. Mobile Navigation Drawer
+       ------------------------------------------------------------------------- */
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIconOpen = document.getElementById('menu-icon-open');
+    const menuIconClose = document.getElementById('menu-icon-close');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuIconOpen.classList.toggle('hidden');
+      menuIconClose.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isOpen));
+    });
+
+    document.querySelectorAll('.mobile-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIconOpen.classList.remove('hidden');
+        menuIconClose.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    /* -------------------------------------------------------------------------
+       2. Audit & Assurance Pull-Mode Disclosure Toggle
+       ------------------------------------------------------------------------- */
+    const auditToggleBtn = document.getElementById('audit-toggle-btn');
+    const auditCloseBtn = document.getElementById('audit-close-btn');
+    const auditEnquireBtn = document.getElementById('audit-enquire-btn');
+    const auditScopePanel = document.getElementById('audit-scope-panel');
+    const auditBtnLabel = document.getElementById('audit-btn-label');
+    const auditBtnChevron = document.getElementById('audit-btn-chevron');
+
+    function setAuditPanelState(open) {
+      if (open) {
+        auditScopePanel.classList.remove('hidden');
+        auditBtnLabel.textContent = 'Hide Audit & Assurance Scope';
+        auditBtnChevron.classList.add('rotate-180');
+        auditToggleBtn.setAttribute('aria-expanded', 'true');
+      } else {
+        auditScopePanel.classList.add('hidden');
+        auditBtnLabel.textContent = 'View Audit & Assurance Scope';
+        auditBtnChevron.classList.remove('rotate-180');
+        auditToggleBtn.setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    auditToggleBtn.addEventListener('click', () => {
+      setAuditPanelState(auditScopePanel.classList.contains('hidden'));
+    });
+
+    auditCloseBtn.addEventListener('click', () => setAuditPanelState(false));
+
+    auditEnquireBtn.addEventListener('click', () => {
+      scrollToContactAndPrefill(
+        'Audit Information Request',
+        'Requesting information regarding Statutory / Tax / Internal Audit scope and engagement process.'
+      );
+    });
+
+    /* -------------------------------------------------------------------------
+       3. Interactive Statutory Compliance Calendar
+       ------------------------------------------------------------------------- */
+    const COMPLIANCE_DATES = [
+      { date: '7th of every month', category: 'TDS / TCS', form: 'TDS / TCS Deposit (Challan 281)', scope: 'All deductors / collectors (except March: 30th April)' },
+      { date: '11th of every month', category: 'GST', form: 'Form GSTR-1 (Monthly)', scope: 'Registered taxpayers under monthly filing scheme' },
+      { date: '13th of every month', category: 'GST', form: 'GSTR-1 (QRMP) / IFF', scope: 'Taxpayers opted into Quarterly Return Monthly Payment scheme' },
+      { date: '20th of every month', category: 'GST', form: 'Form GSTR-3B (Monthly)', scope: 'Summary return and tax payment for monthly filers' },
+      { date: '15th Jun / Sep / Dec / Mar', category: 'Income Tax', form: 'Advance Tax Installments', scope: 'Assessees with estimated tax liability of ₹10,000 or more' },
+      { date: '31st July (Annual)', category: 'Income Tax', form: 'Income Tax Return (Non-Audit)', scope: 'Individuals, HUFs, and entities not subject to statutory audit' },
+      { date: '30th September (Annual)', category: 'Income Tax', form: 'Tax Audit Report (Form 3CA/3CB-3CD)', scope: 'Assessees liable for Tax Audit under Section 44AB' },
+      { date: '31st October (Annual)', category: 'Income Tax', form: 'Income Tax Return (Audit Cases)', scope: 'Companies and assessees requiring Tax / Statutory Audit' },
+      { date: '30th Oct / 29th Nov', category: 'ROC / MCA', form: 'Form AOC-4 & Form MGT-7 / 7A', scope: 'Annual financial statements & annual return for Companies' },
+      { date: '31st December (Annual)', category: 'GST', form: 'Form GSTR-9 & Form GSTR-9C', scope: 'Annual GST Return & Reconciliation Statement (applicable thresholds)' },
+    ];
+
+    const calendarTbody = document.getElementById('calendar-tbody');
+
+    function renderCalendar(category = 'All') {
+      const rows = category === 'All'
+        ? COMPLIANCE_DATES
+        : COMPLIANCE_DATES.filter((item) => item.category === category);
+
+      calendarTbody.innerHTML = rows.map((row) => `
+        <tr class="hover:bg-alabaster/70 transition-colors">
+          <td class="py-3.5 px-5 font-mono text-xs font-medium text-navy whitespace-nowrap">${row.date}</td>
+          <td class="py-3.5 px-5">
+            <span class="inline-block text-[11px] font-medium px-2.5 py-0.5 rounded bg-alabaster border border-hairline text-navy whitespace-nowrap">${row.category}</span>
+          </td>
+          <td class="py-3.5 px-5 font-medium text-ink">${row.form}</td>
+          <td class="py-3.5 px-5 text-muted text-xs leading-relaxed">${row.scope}</td>
+        </tr>
+      `).join('');
+    }
+
+    document.querySelectorAll('.cal-tab').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.cal-tab').forEach((t) => {
+          t.className = 'cal-tab px-3.5 py-2 text-xs font-medium rounded border border-hairline bg-paper text-muted hover:border-navy hover:text-navy transition-colors';
+        });
+        tab.className = 'cal-tab px-3.5 py-2 text-xs font-medium rounded border border-navy bg-navy text-white transition-colors';
+        renderCalendar(tab.dataset.cat);
+      });
+    });
+
+    renderCalendar('All');
+
+    /* -------------------------------------------------------------------------
+       4. Interactive Client Document Checklist Tool
+       ------------------------------------------------------------------------- */
+    const CHECKLISTS = {
+      itr: {
+        title: 'Salaried / Individual ITR',
+        subtitle: 'Standard records for annual income tax return preparation.',
+        enquiryNature: 'Direct Tax & ITR Compliance',
+        items: [
+          'PAN Card & Aadhaar Card (linked status)',
+          'Form 16 (Part A & Part B) from employer(s)',
+          'Annual Information Statement (AIS) & Form 26AS',
+          'Bank statements & interest certificates (Savings / FD)',
+          'Capital gains statements from brokers / mutual funds',
+          'Home loan interest & principal repayment certificate',
+          'Deduction proofs (80C, 80D, 80G, NPS — if under Old Regime)',
+          'Details of foreign assets or directorships (if applicable)',
+        ],
+      },
+      gst: {
+        title: 'Business / GST Registration',
+        subtitle: 'Standard KYC and premises records for new GSTIN application.',
+        enquiryNature: 'GST Registration & Returns',
+        items: [
+          'PAN of the Business / Proprietor / Firm / Company',
+          'Aadhaar & Passport-size photograph of Proprietor / Partners / Directors',
+          'Certificate of Incorporation / Partnership Deed (as applicable)',
+          'Principal place of business proof (Electricity bill / Property tax receipt)',
+          'Rent Agreement & No Objection Certificate (NOC) if premises are rented',
+          'Cancelled cheque or latest bank account statement',
+          'Board Resolution / Letter of Authorization for Authorised Signatory',
+          'List of primary goods/services with HSN / SAC codes',
+        ],
+      },
+      incorp: {
+        title: 'Pvt Ltd / OPC Incorporation',
+        subtitle: 'Preliminary documentation for MCA SPICe+ company registration.',
+        enquiryNature: 'Entity Incorporation & ROC',
+        items: [
+          'PAN & Aadhaar of all proposed Directors and Shareholders',
+          'Address proof of Directors (Bank statement / Utility bill < 2 months old)',
+          'Passport-size photographs & Digital Signature Certificate (DSC) details',
+          'Proposed Company Names (2 preferences) & Main Business Objectives',
+          'Registered office address proof (Utility bill < 2 months old)',
+          'Rent Agreement & Owner NOC for registered office premises',
+          'Authorized & Paid-up Share Capital distribution details',
+          'Nominee consent (Form INC-3) — required for One Person Company (OPC)',
+        ],
+      },
+      taxaudit: {
+        title: 'Tax Audit (Sec 44AB)',
+        subtitle: 'Core books and statutory reconciliations for Form 3CD verification.',
+        enquiryNature: 'Audit Information Request',
+        items: [
+          'Finalized Trial Balance, Profit & Loss Account, and Balance Sheet',
+          'Books of account backup (Tally / accounting software data)',
+          'Bank statements and closing reconciliation for all business accounts',
+          'GST returns (GSTR-1, 3B, 2B) reconciled with sales & purchase ledgers',
+          'Quarterly TDS returns (24Q / 26Q) and challan payment proofs',
+          'Fixed assets register with purchase invoices for additions',
+          'Closing stock valuation statement & quantitative details',
+          'Loan statements, MSME creditor ageing, and prior year Tax Audit Report',
+        ],
+      },
+    };
+
+    let activeChecklistKey = 'itr';
+    const checklistState = { itr: {}, gst: {}, incorp: {}, taxaudit: {} };
+
+    const checklistTitle = document.getElementById('checklist-title');
+    const checklistSubtitle = document.getElementById('checklist-subtitle');
+    const checklistProgress = document.getElementById('checklist-progress');
+    const checklistItemsEl = document.getElementById('checklist-items');
+    const copyChecklistBtn = document.getElementById('copy-checklist-btn');
+    const copyFeedback = document.getElementById('copy-feedback');
+    const enquireChecklistBtn = document.getElementById('enquire-checklist-btn');
+
+    function updateChecklistProgress() {
+      const data = CHECKLISTS[activeChecklistKey];
+      const checkedCount = Object.values(checklistState[activeChecklistKey]).filter(Boolean).length;
+      checklistProgress.textContent = `${checkedCount} of ${data.items.length} documents ready`;
+    }
+
+    function renderChecklist(key) {
+      activeChecklistKey = key;
+      const data = CHECKLISTS[key];
+      checklistTitle.textContent = data.title;
+      checklistSubtitle.textContent = data.subtitle;
+
+      checklistItemsEl.innerHTML = data.items.map((item, idx) => {
+        const isChecked = Boolean(checklistState[key][idx]);
+        return `
+          <li>
+            <label class="flex items-start gap-3 p-3.5 rounded border border-hairline bg-alabaster/60 hover:border-slate-300 cursor-pointer transition-colors">
+              <input
+                type="checkbox"
+                data-idx="${idx}"
+                ${isChecked ? 'checked' : ''}
+                class="doc-checkbox mt-0.5 w-4 h-4 accent-navy rounded shrink-0"
+              />
+              <span class="text-sm text-ink leading-snug">${item}</span>
+            </label>
+          </li>
+        `;
+      }).join('');
+
+      checklistItemsEl.querySelectorAll('.doc-checkbox').forEach((cb) => {
+        cb.addEventListener('change', (e) => {
+          checklistState[key][e.target.dataset.idx] = e.target.checked;
+          updateChecklistProgress();
+        });
+      });
+
+      updateChecklistProgress();
+    }
+
+    document.querySelectorAll('.chk-tab').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.chk-tab').forEach((t) => {
+          t.className = 'chk-tab px-4 py-2.5 text-xs font-medium rounded border border-hairline bg-paper text-muted hover:border-navy hover:text-navy transition-colors';
+        });
+        tab.className = 'chk-tab px-4 py-2.5 text-xs font-medium rounded border border-navy bg-navy text-white transition-colors';
+        renderChecklist(tab.dataset.key);
+      });
+    });
+
+    copyChecklistBtn.addEventListener('click', () => {
+      const data = CHECKLISTS[activeChecklistKey];
+      const lines = [
+        `${data.title} — Document Checklist (${FIRM_CONFIG.name})`,
+        ...data.items.map((item, idx) => `${checklistState[activeChecklistKey][idx] ? '[x]' : '[ ]'} ${item}`),
+      ].join('\n');
+
+      if (copyTextFallback(lines)) {
+        copyFeedback.classList.remove('hidden');
+        setTimeout(() => copyFeedback.classList.add('hidden'), 2500);
+      }
+    });
+
+    enquireChecklistBtn.addEventListener('click', () => {
+      const data = CHECKLISTS[activeChecklistKey];
+      const checkedCount = Object.values(checklistState[activeChecklistKey]).filter(Boolean).length;
+      scrollToContactAndPrefill(
+        data.enquiryNature,
+        `Enquiry regarding ${data.title}. Currently ${checkedCount} of ${data.items.length} checklist documents are ready.`
+      );
+    });
+
+    renderChecklist('itr');
+
+    /* -------------------------------------------------------------------------
+       5. Regulatory Briefings Modal Reader
+       ------------------------------------------------------------------------- */
+    const BRIEFINGS = [
+      {
+        id: 'itr-regime',
+        category: 'Direct Tax Note',
+        title: 'Income Tax Regime Comparison: Key Documentation for FY 2026–27',
+        summary: 'Key evidentiary records required when evaluating the New Tax Regime versus the Old Tax Regime prior to annual return filing.',
+        paragraphs: [
+          'Individual and HUF taxpayers evaluating the default New Tax Regime against the Old Tax Regime should assemble complete income and deduction records prior to the statutory due date.',
+          'Under the Old Tax Regime, claims under Chapter VI-A (Sections 80C, 80D, 80G), House Rent Allowance (HRA), and self-occupied home loan interest require supporting receipts, landlord PAN details where applicable, and lender certificates.',
+          'Regardless of the regime selected, taxpayers should reconcile Form 16, Form 26AS, and the Annual Information Statement (AIS) / Taxpayer Information Summary (TIS) to prevent processing mismatches under Section 143(1).',
+        ],
+      },
+      {
+        id: 'gst-itc',
+        category: 'Indirect Tax Note',
+        title: 'GST Input Tax Credit (ITC) & GSTR-2B Reconciliation Checklist',
+        summary: 'Monthly reconciliation steps between purchase registers and auto-drafted Form GSTR-2B to maintain compliant credit claims.',
+        paragraphs: [
+          'Under Section 16(2)(aa) of the CGST Act, Input Tax Credit (ITC) can be availed only to the extent invoices and debit notes are furnished by suppliers in Form GSTR-1 and reflected in the recipient’s auto-drafted Form GSTR-2B.',
+          'Before filing Form GSTR-3B each month, businesses should reconcile invoice numbers, taxable values, GSTINs, and tax heads (CGST/SGST/IGST) against their accounting purchase register.',
+          'Blocked credits under Section 17(5) and ineligible credits should be segregated at the accounting entry stage, and supplier follow-ups should be documented for missing invoices prior to the annual cut-off date under Section 16(4).',
+        ],
+      },
+      {
+        id: 'roc-annual',
+        category: 'Corporate Law Note',
+        title: 'Annual ROC Compliance Essentials for Private Limited Companies & OPCs',
+        summary: 'Overview of recurring statutory filings, board meetings, and annual forms under the Companies Act, 2013.',
+        paragraphs: [
+          'Every Private Limited Company and One Person Company (OPC) registered under the Companies Act, 2013 is required to maintain statutory registers and file annual financial statements (Form AOC-4) and annual returns (Form MGT-7 / MGT-7A) with the Registrar of Companies (ROC).',
+          'Directors must complete annual DIR-3 KYC verification by 30th September each year to prevent DIN deactivation, and companies must file Form DPT-3 for return of deposits or exempted borrowings by 30th June.',
+          'Timely convening of Board Meetings and Annual General Meetings (AGMs) with properly signed minutes ensures continuous statutory standing on the MCA portal.',
+        ],
+      },
+    ];
+
+    const briefingsGrid = document.getElementById('briefings-grid');
+    const briefingModal = document.getElementById('briefing-modal');
+    const briefingModalClose = document.getElementById('briefing-modal-close');
+    const briefingModalCat = document.getElementById('briefing-modal-cat');
+    const briefingModalTitle = document.getElementById('briefing-modal-title');
+    const briefingModalBody = document.getElementById('briefing-modal-body');
+
+    briefingsGrid.innerHTML = BRIEFINGS.map((b) => `
+      <article class="bg-alabaster border border-hairline rounded p-6 flex flex-col justify-between">
+        <div>
+          <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-brass mb-2.5">${b.category}</p>
+          <h3 class="font-serif text-base font-bold text-navy leading-snug mb-3">${b.title}</h3>
+          <p class="text-xs text-muted leading-relaxed mb-5">${b.summary}</p>
+        </div>
+        <div>
+          <button
+            type="button"
+            data-briefing="${b.id}"
+            class="open-briefing-btn text-xs font-medium text-navy hover:text-brass underline underline-offset-4 transition-colors"
+          >
+            Read Briefing Note &rarr;
+          </button>
+        </div>
+      </article>
+    `).join('');
+
+    function openBriefing(id) {
+      const b = BRIEFINGS.find((item) => item.id === id);
+      if (!b) return;
+      briefingModalCat.textContent = b.category;
+      briefingModalTitle.textContent = b.title;
+      briefingModalBody.innerHTML = b.paragraphs.map((p) => `<p>${p}</p>`).join('');
+      briefingModal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeBriefing() {
+      briefingModal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('.open-briefing-btn').forEach((btn) => {
+      btn.addEventListener('click', () => openBriefing(btn.dataset.briefing));
+    });
+
+    briefingModalClose.addEventListener('click', closeBriefing);
+    briefingModal.addEventListener('click', (e) => {
+      if (e.target === briefingModal) closeBriefing();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !briefingModal.classList.contains('hidden')) closeBriefing();
+    });
+
+    /* -------------------------------------------------------------------------
+       6. Careers Button Pre-fill
+       ------------------------------------------------------------------------- */
+    document.getElementById('careers-apply-btn').addEventListener('click', () => {
+      scrollToContactAndPrefill(
+        'Careers / Articleship',
+        'Application enquiry for Qualified CA / Accounts & Tax Executive / ICAI Articleship Trainee position.'
+      );
+    });
+
+    /* -------------------------------------------------------------------------
+       7. Office Enquiry Form & WhatsApp Handoff
+       ------------------------------------------------------------------------- */
+    const enquiryForm = document.getElementById('enquiry-form');
+    const enqError = document.getElementById('enq-error');
+    const enqConfirmation = document.getElementById('enq-confirmation');
+    const enqRefText = document.getElementById('enq-ref-text');
+    const enqWaDirect = document.getElementById('enq-wa-direct');
+    const copyRefBtn = document.getElementById('copy-ref-btn');
+    const refCopyStatus = document.getElementById('ref-copy-status');
+
+    enquiryForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      enqError.classList.add('hidden');
+
+      const name = document.getElementById('enq-name').value.trim();
+      const entity = document.getElementById('enq-entity').value;
+      const phone = document.getElementById('enq-phone').value.trim();
+      const nature = document.getElementById('enq-nature').value;
+      const mode = document.getElementById('enq-mode').value;
+      const query = document.getElementById('enq-query').value.trim() || 'Not specified';
+
+      if (!name || phone.replace(/\D/g, '').length < 10) {
+        enqError.textContent = 'Please provide your full name and a valid 10-digit telephone number.';
+        enqError.classList.remove('hidden');
+        return;
+      }
+
+      const formattedMessage = [
+        `Office Enquiry — ${FIRM_CONFIG.name}`,
+        `Name: ${name}`,
+        `Entity Type: ${entity}`,
+        `Phone: ${phone}`,
+        `Nature of Enquiry: ${nature}`,
+        `Preferred Mode: ${mode}`,
+        `Brief Query: ${query}`,
+      ].join('\n');
+
+      const waUrl = `https://wa.me/${FIRM_CONFIG.whatsappNumber}?text=${encodeURIComponent(formattedMessage)}`;
+
+      enqRefText.textContent = formattedMessage;
+      enqWaDirect.href = waUrl;
+      enqConfirmation.classList.remove('hidden');
+
+      // Open WhatsApp in a new tab while keeping the desktop fallback summary visible
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+    });
+
+    copyRefBtn.addEventListener('click', () => {
+      if (copyTextFallback(enqRefText.textContent)) {
+        refCopyStatus.classList.remove('hidden');
+        setTimeout(() => refCopyStatus.classList.add('hidden'), 2500);
+      }
+    });
+  </script>
+</body>
+</html>
